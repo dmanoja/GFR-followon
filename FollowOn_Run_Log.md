@@ -803,3 +803,49 @@ STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over 
   it does not prove it: 10 nodes and 5 classes is not 20 nodes and 20 classes, and the bound's looseness grew
   from at most 2.71% (8 routers) to 4 to 8% here, so it may grow again.
   STEP 5 GATE: NOT PASSED. Conditions (1) and (2) fail in every problem tested. No GFlowNet is built.
+
+2026-12-24 13:47 IST A SECOND OUTSIDE REVIEW of the progress report arrived (pasted by the author). Its regression list names two
+  behaviours my matrix does not cover: identical requests on the SAME path (my cases C and D use two different
+  paths for the same pair), and memory expiry as a variable of its own (every case runs at 0.1 s coherence).
+  ADDITIONS TO THE REGRESSION MATRIX, with expectations written before cases C and D have been read:
+   K  0-2-3-4:5 twice, same path, identical requests, no offset, both ends with an application
+   L  the same with the 1,000 ps offset
+   M  2-3:5, start application only, coherence 0.05 s (to be run after the present jobs finish, because it needs
+      a new option in route_capacity.py and that file must not change while episodes are still being started)
+  Expectations. 1.0.0: K second request delivers nothing, first 380-460 (80%); L both deliver 380-460 each (75%).
+  1.3.1: K both deliver (65%); L both deliver (85%). M on both versions: 100 +- 3 counted pairs, twice case B,
+  because the cap is memories x window / coherence time (85%).
+
+2026-12-24 13:49 IST CORRECTIONS AND ANSWERS after the second outside review. No result changed; wording and records did.
+  1. TOO BROAD, WITHDRAWN. In my progress message I wrote that "in every problem tested, a classical method is
+     within about 1% of a proven optimum". At 20 nodes there is no proven optimum. Correct wording: wherever an
+     exact optimum was computed, the strongest classical method was within about 1.3% of it at the median
+     (static plans: relax and round, at most 1.34% by setting, worst instance 9.15%; stochastic window: re-plan
+     each slot, at most 0.10%, worst instance 4.47%; changing network at 10 nodes: state-dependent bid prices,
+     at most 0.77%, worst instance 3.13%). At 20 nodes the best classical policy is 0.6 to 10.7% below an UPPER
+     BOUND and its distance from the optimum is not known.
+  2. That a bound is never below the exact optimum is a check that my code is right. It says nothing about how
+     tight the bound is. The two figures to keep apart: bound above optimum (8 routers 0 to 2.71%; 10 nodes
+     4.40 to 7.98% at the median); classical policy below optimum (10 nodes 0.09 to 0.77% at the median).
+  3. MANIFEST. "Only the index differs" was true of the 123 files the 22 December manifest lists. The 24 December
+     manifest has 264; 139 of the extra files date from 22 December and had no earlier checksum. Recorded in
+     protocol/PROVENANCE_2026-12-24.md.
+  4. Processor times recorded today are not benchmarks (up to 40 episodes on 18 cores). The 126.4 s against
+     80.1 s for case B on the two versions says nothing about the versions.
+  5. The review's "read the 23-plan replay against the six criteria" mixes two things. The six criteria K1-K6
+     belong to part A (planning model) and were read. Part B has five expectations RP1-RP5. The 23 plans are not
+     a sample: they are EVERY distinct plan (each first-come order, greedy, relax and round, the two exact
+     plans) of four instances I built by hand to make memory scarce, all fixed in the pre-specification.
+  6. THE REVIEW'S MAIN QUESTION: is the 0.10% of step 3 measured against a certified optimum? Yes, in this
+     sense: for each of the 720 instances the reference is computed by backward induction over every state
+     (slot, pairs still needed by each customer), taking the maximum over EVERY feasible joint action; no
+     search, no solver tolerance, no sampling. Limits: it is the optimum of the MODEL and of its action set
+     (each customer on one of its two shortest routes per slot, 0 to 5 memories); it is computed in floating
+     point; its correctness rests on the five checks of test_stoch_model.py, written by the same hand as the
+     model. The re-planner works within the same action set.
+  7. The review says the bid-price policy "performed better than expected". I had expected it to be best (D3, 60%);
+     the surprise was the reserve rule.
+  GATE B (for sizes with no exact optimum) written and hashed, nothing run under it:
+     protocol/Step5_Gate_B_Scalable_PreSpecification_2026-12-24.md  sha256 870283d0e0e443649482d8f73df0a0034f14814b0b1d1c109308f090a25feaa6
+     One change to the review's proposal: "the learner shows incremental value" cannot be a condition for
+     BUILDING a learner; it is kept as the condition for CLAIMING anything (Gate B2).
