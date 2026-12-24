@@ -915,3 +915,16 @@ STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over 
    - H: pairs are counted on 1.3.1 and none on 1.0.0. Expectation (H changes) HELD.
    - J: pairs are counted on 1.3.1 and none on 1.0.0. Expectation (J unchanged) CONTRADICTED.
   The cause of H and J is not established by these counts; the event trace is running.
+
+2026-12-24 14:20 IST TIME PER DECISION of the classical methods (measured on this machine while other jobs were running, so these
+  are upper figures, not benchmarks): state-dependent bid prices 4.8 microseconds per arrival at 20 nodes and
+  20 classes, after 2.4 s of preparation once per network; first come with fallback 0.6 microseconds;
+  re-planning by listing every joint choice 0.10 ms per slot with 3 customers (1,331 choices) and 0.21 ms with
+  4 (14,641). The number of joint choices is 11 to the power of the number of customers: 1.77 million at six,
+  25.9 billion at ten. So for the changing-network problem there is no speed case for a learner; for the
+  stochastic window the listing re-planner stops being possible somewhere above six customers, and what a
+  non-listing classical re-planner achieves there has not been tested.
+GATE B VERSION 2 written and hashed; the first version is kept unchanged. No threshold changed.
+     protocol/Step5_Gate_B_v2_Build_and_Evidence_2026-12-24.md  sha256 1541c1dfa1446ea1c26f3d167b9de5f9bcf2aa4a0dd43021b6aeb005f864dc3d
+     Status recorded there: 20-node changing network "not passed; not fully evaluated"; stochastic window with
+     more customers "not evaluated". Neither is evidence about GFlowNets in general.
