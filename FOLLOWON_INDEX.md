@@ -1,0 +1,100 @@
+# Follow-on study: where everything is kept
+
+Opened 22 December 2026 on the author's word ("a follow on to this thesis"). **Outside the dissertation.** Nothing
+here changes Chapters 1 to 3, hypotheses H1 to H4, revision 7 or any thesis result. Folder:
+`GFR_Implementation/followon/`. Not in the GitHub repository (the repository tracks a named list of folders, and
+this is not on it); nothing is committed without the author's word.
+
+Everything in this folder was produced by an AI assistant. Literature notes are an **AI reading**: nothing in them
+may be cited until the author has read the passage in the paper.
+
+## Start here
+
+| If you want | Read |
+|---|---|
+| The questions asked so far and the answers, including the 40% and 90% figures and the practical numbers | `notes/FollowOn_Questions_and_Answers_2026-12-22.md` |
+| The twelve papers in plain words, how they change the approach, where room might be | `notes/Step1_Literature_in_Plain_Words_2026-12-22.md` |
+| What the simulator audit found (including the destination-application fault) | `notes/Step2_Simulator_Audit_Result_2026-12-22.md` |
+| The exact solution and the headroom gate | `notes/Step3_Headroom_Gate_Result_2026-12-22.md` |
+| Which problem to take up, and the decision asked of the author | `notes/Step4_Problem_Choice_2026-12-22.md` |
+| Conditional hypotheses, comparators, seeds, sample size, habits (steps 5 and 6) | `protocol/FollowOn_PreSpecification_v1_2026-12-22.md` |
+| The business strand: break-even rule, draft panel questions | `notes/Step7_Business_Strand_2026-12-22.md` |
+| The dated record of every run, with predictions written first and outcomes beside them | `FollowOn_Run_Log.md` |
+
+## The seven steps: state on 22 December 2026
+
+| Step | State | Where |
+|---|---|---|
+| 1 Read first | Done for twelve open-access papers (AI reading). Four papers unread; library databases not searched | `literature/` |
+| 2 Audit the simulator, measure with no router | Done on one network, two customers, two seeds | `sim_check/`, note above |
+| 3 Solve exactly, headroom gate | Done. **Gate not passed** | `step3/`, note above |
+| 4 Choose a problem | Evidence and a recommendation written. **The choice is the author's** | note above |
+| 5 Conditional hypotheses, comparators | Written. Three comparators do not exist yet. No learner built | `protocol/` |
+| 6 Late habits from day one | In place except version control and an independent check | `protocol/` |
+| 7 Business strand | Break-even rule and draft questions written. No price known. Panel needs chair and ethics clearance | `business/`, note above |
+
+## Every file
+
+### Notes (plain language)
+
+**Added 24 December 2026:** `notes/Validation_of_Outside_Assessment_2026-12-24.md`: each claim and each step of an outside assessment checked; it also corrects the scope of the candidate A downgrade in the critical-review note of the same day.
+
+**Added 24 December 2026:** `notes/Critical_Review_and_Remaining_Scope_2026-12-24.md`: critical review of the follow-on notes and the thesis record; audit of the hypothesis thresholds; three anchors for setting a threshold; where scope remains; how the thesis could be shaped. It supersedes the step 4 note on one point (candidate A is downgraded). Results that touch the thesis are in chair report section 162.
+- `notes/FollowOn_Questions_and_Answers_2026-12-22.md`
+- `notes/Step1_Literature_in_Plain_Words_2026-12-22.md`
+- `notes/Step2_Simulator_Audit_Result_2026-12-22.md`
+- `notes/Step3_Headroom_Gate_Result_2026-12-22.md`
+- `notes/Step4_Problem_Choice_2026-12-22.md`
+- `notes/Step7_Business_Strand_2026-12-22.md`
+
+### Log
+- `FollowOn_Run_Log.md`: dated, append-only. Forecasts are allowed here and nowhere chair-facing.
+
+### Step 1, literature
+- `literature/reading_notes_verified_2026-12-22.md`: the detailed notes on the twelve papers, with corrections
+  to the first pass and a closing synthesis.
+- `literature/reading_notes_2026-12-22.md`: the first-pass notes, kept unchanged for comparison.
+- `literature/search_2026-12-22/`: the search script, the search log, 677 records, the screening files.
+
+### Step 2, simulator
+- `sim_check/contention_check.py`, `sim_check/out/`: simulator check 1 (two customers; the identical-request
+  collision). Pair counts there are the capped figures (see the step 2 note).
+- `sim_check/route_capacity.py`, `sim_check/out_step2/`: 34 episodes; those whose label ends in `r` have the
+  destination application on.
+
+### Step 3, exact solution and gate
+- `step3/alloc_model.py`: the planning model, the integer programs, the rules.
+- `step3/mdp_dynamic.py`: the exact dynamic programme for the changing network.
+- `step3/test_alloc_model.py`: checks against enumeration and the Erlang B formula.
+- `step3/headroom_static.py`, `timing_scan.py`, `timing_scan_dense.py`, `dynamic_headroom.py`,
+  `check_reward_structure.py`, `analyse_step3.py`.
+- `step3/rates_from_step2.json`: the measured rates the model uses.
+- `step3/out/`: result files and `analysis_step3.txt`; first-pass copies are kept as `*_firstpass*`.
+
+### Steps 5 and 6, protocol
+- `protocol/FollowOn_PreSpecification_v1_2026-12-22.md` (its SHA-256 is in the log).
+- `protocol/seeds.json`: development and held-out seeds.
+- `protocol/requirements_lock_2026-12-22.txt`: the exact package versions.
+- `protocol/MANIFEST_sha256_2026-12-22.txt`: checksums of every script and result file.
+
+### Step 7, business
+- `business/break_even.py`, `business/break_even_table.csv`.
+
+## Pointers kept outside this folder
+
+- `GFR_Implementation/GFR_Run_Log.md`: one dated pointer entry per day of follow-on work.
+- `GFR_Implementation/GFR_Progress_Report_for_Chair.md`, sections 160 and 161: pointers and results only, no
+  forecasts.
+- The assistant's memory file for the follow-on (so a later session starts from the current state).
+
+## Open items that only the author or the chair can close
+
+1. The choice in the step 4 note.
+2. Check whether the destination-application fault affected any thesis number (step 2 note, finding 1).
+3. The author's own reading of the papers before anything is cited; library database searches; the four unread
+   papers.
+4. Permission to download RELiQ's code, if it is to be a comparator.
+5. Whether to place the follow-on under version control (a commit needs the author's word).
+6. The expert panel: chair's decision and ethics clearance.
+7. Citation checks listed in the literature notes (RELiQ's year; one author name; venues; one placeholder DOI;
+   the 40 to 71% range attributed to Jain et al.).

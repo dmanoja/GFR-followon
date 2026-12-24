@@ -1,0 +1,866 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/7OmojuF5CRTyekpXS8+lFk9nslM</id>
+  <title>arXiv Query: search_query=abs:"traffic engineering" AND (abs:"deep learning" OR abs:"reinforcement learning" OR abs:"graph neural" OR abs:"neural network") AND (abs:"linear programming" OR abs:multicommodity OR abs:"multi-commodity" OR abs:"optimization solver" OR abs:"optimality")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:23:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22traffic+engineering%22+AND+((abs:%22deep+learning%22+OR+(abs:%22reinforcement+learning%22+OR+(abs:%22graph+neural%22+OR+abs:%22neural+network%22)))+AND+(abs:%22linear+programming%22+OR+(abs:multicommodity+OR+(abs:%22multi-commodity%22+OR+(abs:%22optimization+solver%22+OR+abs:%22optimality%22)))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>28</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2303.18157v1</id>
+    <title>MAGNNETO: A Graph Neural Network-based Multi-Agent system for Traffic Engineering</title>
+    <updated>2023-03-31T15:47:49Z</updated>
+    <link href="https://arxiv.org/abs/2303.18157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.18157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current trends in networking propose the use of Machine Learning (ML) for a wide variety of network optimization tasks. As such, many efforts have been made to produce ML-based solutions for Traffic Engineering (TE), which is a fundamental problem in ISP networks. Nowadays, state-of-the-art TE optimizers rely on traditional optimization techniques, such as Local search, Constraint Programming, or Linear programming. In this paper, we present MAGNNETO, a distributed ML-based framework that leverages Multi-Agent Reinforcement Learning and Graph Neural Networks for distributed TE optimization. MAGNNETO deploys a set of agents across the network that learn and communicate in a distributed fashion via message exchanges between neighboring agents. Particularly, we apply this framework to optimize link weights in OSPF, with the goal of minimizing network congestion. In our evaluation, we compare MAGNNETO against several state-of-the-art TE optimizers in more than 75 topologies (up to 153 nodes and 354 links), including realistic traffic loads. Our experimental results show that, thanks to its distributed nature, MAGNNETO achieves comparable performance to state-of-the-art TE optimizers with significantly lower execution times. Moreover, our ML-based solution demonstrates a strong generalization capability to successfully operate in new networks unseen during training.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-31T15:47:49Z</published>
+    <arxiv:comment>IEEE Transactions on Cognitive Communications and Networking (2023). arXiv admin note: text overlap with arXiv:2109.01445</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Guillermo Bernárdez</name>
+    </author>
+    <author>
+      <name>José Suárez-Varela</name>
+    </author>
+    <author>
+      <name>Albert López</name>
+    </author>
+    <author>
+      <name>Xiang Shi</name>
+    </author>
+    <author>
+      <name>Shihan Xiao</name>
+    </author>
+    <author>
+      <name>Xiangle Cheng</name>
+    </author>
+    <author>
+      <name>Pere Barlet-Ros</name>
+    </author>
+    <author>
+      <name>Albert Cabellos-Aparicio</name>
+    </author>
+    <arxiv:doi>10.1109/TCCN.2023.3235719</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TCCN.2023.3235719" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.01445v1</id>
+    <title>Is Machine Learning Ready for Traffic Engineering Optimization?</title>
+    <updated>2021-09-03T11:10:14Z</updated>
+    <link href="https://arxiv.org/abs/2109.01445v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.01445v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traffic Engineering (TE) is a basic building block of the Internet. In this paper, we analyze whether modern Machine Learning (ML) methods are ready to be used for TE optimization. We address this open question through a comparative analysis between the state of the art in ML and the state of the art in TE. To this end, we first present a novel distributed system for TE that leverages the latest advancements in ML. Our system implements a novel architecture that combines Multi-Agent Reinforcement Learning (MARL) and Graph Neural Networks (GNN) to minimize network congestion. In our evaluation, we compare our MARL+GNN system with DEFO, a network optimizer based on Constraint Programming that represents the state of the art in TE. Our experimental results show that the proposed MARL+GNN solution achieves equivalent performance to DEFO in a wide variety of network scenarios including three real-world network topologies. At the same time, we show that MARL+GNN can achieve significant reductions in execution time (from the scale of minutes with DEFO to a few seconds with our solution).</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-03T11:10:14Z</published>
+    <arxiv:comment>To appear at IEEE ICNP 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Guillermo Bernárdez</name>
+    </author>
+    <author>
+      <name>José Suárez-Varela</name>
+    </author>
+    <author>
+      <name>Albert López</name>
+    </author>
+    <author>
+      <name>Bo Wu</name>
+    </author>
+    <author>
+      <name>Shihan Xiao</name>
+    </author>
+    <author>
+      <name>Xiangle Cheng</name>
+    </author>
+    <author>
+      <name>Pere Barlet-Ros</name>
+    </author>
+    <author>
+      <name>Albert Cabellos-Aparicio</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.13763v4</id>
+    <title>Teal: Learning-Accelerated Optimization of WAN Traffic Engineering</title>
+    <updated>2024-05-20T00:49:22Z</updated>
+    <link href="https://arxiv.org/abs/2210.13763v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.13763v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid expansion of global cloud wide-area networks (WANs) has posed a challenge for commercial optimization engines to efficiently solve network traffic engineering (TE) problems at scale. Existing acceleration strategies decompose TE optimization into concurrent subproblems but realize limited parallelism due to an inherent tradeoff between run time and allocation performance.
+  We present Teal, a learning-based TE algorithm that leverages the parallel processing power of GPUs to accelerate TE control. First, Teal designs a flow-centric graph neural network (GNN) to capture WAN connectivity and network flows, learning flow features as inputs to downstream allocation. Second, to reduce the problem scale and make learning tractable, Teal employs a multi-agent reinforcement learning (RL) algorithm to independently allocate each traffic demand while optimizing a central TE objective. Finally, Teal fine-tunes allocations with ADMM (Alternating Direction Method of Multipliers), a highly parallelizable optimization algorithm for reducing constraint violations such as overutilized links.
+  We evaluate Teal using traffic matrices from Microsoft's WAN. On a large WAN topology with &gt;1,700 nodes, Teal generates near-optimal flow allocations while running several orders of magnitude faster than the production optimization engine. Compared with other TE acceleration schemes, Teal satisfies 6--32% more traffic demand and yields 197--625x speedups.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-25T04:46:30Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Zhiying Xu</name>
+    </author>
+    <author>
+      <name>Francis Y. Yan</name>
+    </author>
+    <author>
+      <name>Rachee Singh</name>
+    </author>
+    <author>
+      <name>Justin T. Chiu</name>
+    </author>
+    <author>
+      <name>Alexander M. Rush</name>
+    </author>
+    <author>
+      <name>Minlan Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.00735v2</id>
+    <title>A Deep Learning Perspective on Network Routing</title>
+    <updated>2023-03-05T10:19:11Z</updated>
+    <link href="https://arxiv.org/abs/2303.00735v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.00735v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Routing is, arguably, the most fundamental task in computer networking, and the most extensively studied one. A key challenge for routing in real-world environments is the need to contend with uncertainty about future traffic demands. We present a new approach to routing under demand uncertainty: tackling this challenge as stochastic optimization, and employing deep learning to learn complex patterns in traffic demands. We show that our method provably converges to the global optimum in well-studied theoretical models of multicommodity flow. We exemplify the practical usefulness of our approach by zooming in on the real-world challenge of traffic engineering (TE) on wide-area networks (WANs). Our extensive empirical evaluation on real-world traffic and network topologies establishes that our approach's TE quality almost matches that of an (infeasible) omniscient oracle, outperforming previously proposed approaches, and also substantially lowers runtimes.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-01T18:50:59Z</published>
+    <arxiv:comment>To appear at NSDI 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yarin Perry</name>
+    </author>
+    <author>
+      <name>Felipe Vieira Frujeri</name>
+    </author>
+    <author>
+      <name>Chaim Hoch</name>
+    </author>
+    <author>
+      <name>Srikanth Kandula</name>
+    </author>
+    <author>
+      <name>Ishai Menache</name>
+    </author>
+    <author>
+      <name>Michael Schapira</name>
+    </author>
+    <author>
+      <name>Aviv Tamar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.10883v3</id>
+    <title>ENERO: Efficient Real-Time WAN Routing Optimization with Deep Reinforcement Learning</title>
+    <updated>2022-08-02T11:32:59Z</updated>
+    <link href="https://arxiv.org/abs/2109.10883v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.10883v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wide Area Networks (WAN) are a key infrastructure in today's society. During the last years, WANs have seen a considerable increase in network's traffic and network applications, imposing new requirements on existing network technologies (e.g., low latency and high throughput). Consequently, Internet Service Providers (ISP) are under pressure to ensure the customer's Quality of Service and fulfill Service Level Agreements. Network operators leverage Traffic Engineering (TE) techniques to efficiently manage network's resources. However, WAN's traffic can drastically change during time and the connectivity can be affected due to external factors (e.g., link failures). Therefore, TE solutions must be able to adapt to dynamic scenarios in real-time. In this paper we propose Enero, an efficient real-time TE solution based on a two-stage optimization process. In the first one, Enero leverages Deep Reinforcement Learning (DRL) to optimize the routing configuration by generating a long-term TE strategy. To enable efficient operation over dynamic network scenarios (e.g., when link failures occur), we integrated a Graph Neural Network into the DRL agent. In the second stage, Enero uses a Local Search algorithm to improve DRL's solution without adding computational overhead to the optimization process. The experimental results indicate that Enero is able to operate in real-world dynamic network topologies in 4.5 seconds on average for topologies up to 100 edges.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-22T17:53:30Z</published>
+    <arxiv:comment>12 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Paul Almasan</name>
+    </author>
+    <author>
+      <name>Shihan Xiao</name>
+    </author>
+    <author>
+      <name>Xiangle Cheng</name>
+    </author>
+    <author>
+      <name>Xiang Shi</name>
+    </author>
+    <author>
+      <name>Pere Barlet-Ros</name>
+    </author>
+    <author>
+      <name>Albert Cabellos-Aparicio</name>
+    </author>
+    <arxiv:doi>10.1016/j.comnet.2022.109166</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.comnet.2022.109166" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.11986v1</id>
+    <title>CFR-RL: Traffic Engineering with Reinforcement Learning in SDN</title>
+    <updated>2020-04-24T20:46:54Z</updated>
+    <link href="https://arxiv.org/abs/2004.11986v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.11986v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional Traffic Engineering (TE) solutions can achieve the optimal or near-optimal performance by rerouting as many flows as possible. However, they do not usually consider the negative impact, such as packet out of order, when frequently rerouting flows in the network. To mitigate the impact of network disturbance, one promising TE solution is forwarding the majority of traffic flows using Equal-Cost Multi-Path (ECMP) and selectively rerouting a few critical flows using Software-Defined Networking (SDN) to balance link utilization of the network. However, critical flow rerouting is not trivial because the solution space for critical flow selection is enormous. Moreover, it is impossible to design a heuristic algorithm for this problem based on fixed and simple rules, since rule-based heuristics are unable to adapt to the changes of the traffic matrix and network dynamics. In this paper, we propose CFR-RL (Critical Flow Rerouting-Reinforcement Learning), a Reinforcement Learning-based scheme that learns a policy to select critical flows for each given traffic matrix automatically. CFR-RL then reroutes these selected critical flows to balance link utilization of the network by formulating and solving a simple Linear Programming (LP) problem. Extensive evaluations show that CFR-RL achieves near-optimal performance by rerouting only 10%-21.3% of total traffic.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-24T20:46:54Z</published>
+    <arxiv:comment>This article has been accepted for inclusion in a future issue of IEEE Journal on Selected Areas in Communications Special Issue on Advances in Artificial Intelligence and Machine Learning for Networking</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Junjie Zhang</name>
+    </author>
+    <author>
+      <name>Minghao Ye</name>
+    </author>
+    <author>
+      <name>Zehua Guo</name>
+    </author>
+    <author>
+      <name>Chen-Yu Yen</name>
+    </author>
+    <author>
+      <name>H. Jonathan Chao</name>
+    </author>
+    <arxiv:doi>10.1109/JSAC.2020.3000371</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/JSAC.2020.3000371" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.11155v2</id>
+    <title>Robust Path Selection in Software-defined WANs using Deep Reinforcement Learning</title>
+    <updated>2022-12-22T04:45:15Z</updated>
+    <link href="https://arxiv.org/abs/2212.11155v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.11155v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the context of an efficient network traffic engineering process where the network continuously measures a new traffic matrix and updates the set of paths in the network, an automated process is required to quickly and efficiently identify when and what set of paths should be used. Unfortunately, the burden of finding the optimal solution for the network updating process in each given time interval is high since the computation complexity of optimization approaches using linear programming increases significantly as the size of the network increases. In this paper, we use deep reinforcement learning to derive a data-driven algorithm that does the path selection in the network considering the overhead of route computation and path updates. Our proposed scheme leverages information about past network behavior to identify a set of robust paths to be used for multiple future time intervals to avoid the overhead of updating the forwarding behavior of routers frequently. We compare the results of our approach to other traffic engineering solutions through extensive simulations across real network topologies. Our results demonstrate that our scheme fares well by a factor of 40% with respect to reducing link utilization compared to traditional TE schemes such as ECMP. Our scheme provides a slightly higher link utilization (around 25%) compared to schemes that only minimize link utilization and do not care about path updating overhead.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-21T16:08:47Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Shahrooz Pouryousef</name>
+    </author>
+    <author>
+      <name>Lixin Gao</name>
+    </author>
+    <author>
+      <name>Don Towsley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.10380v1</id>
+    <title>Fast Traffic Engineering by Gradient Descent with Learned Differentiable Routing</title>
+    <updated>2022-09-21T14:16:23Z</updated>
+    <link href="https://arxiv.org/abs/2209.10380v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.10380v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Emerging applications such as the metaverse, telesurgery or cloud computing require increasingly complex operational demands on networks (e.g., ultra-reliable low latency). Likewise, the ever-faster traffic dynamics will demand network control mechanisms that can operate at short timescales (e.g., sub-minute). In this context, Traffic Engineering (TE) is a key component to efficiently control network traffic according to some performance goals (e.g., minimize network congestion).
+  This paper presents Routing By Backprop (RBB), a novel TE method based on Graph Neural Networks (GNN) and differentiable programming. Thanks to its internal GNN model, RBB builds an end-to-end differentiable function of the target TE problem (MinMaxLoad). This enables fast TE optimization via gradient descent. In our evaluation, we show the potential of RBB to optimize OSPF-based routing ($\approx$25\% of improvement with respect to default OSPF configurations). Moreover, we test the potential of RBB as an initializer of computationally-intensive TE solvers. The experimental results show promising prospects for accelerating this type of solvers and achieving efficient online TE optimization.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-21T14:16:23Z</published>
+    <arxiv:comment>NOTE:This work has been accepted for presentation in the International Conference on Network and Service Management (CNSM)</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Krzysztof Rusek</name>
+    </author>
+    <author>
+      <name>Paul Almasan</name>
+    </author>
+    <author>
+      <name>José Suárez-Varela</name>
+    </author>
+    <author>
+      <name>Piotr Chołda</name>
+    </author>
+    <author>
+      <name>Pere Barlet-Ros</name>
+    </author>
+    <author>
+      <name>Albert Cabellos-Aparicio</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.19153v1</id>
+    <title>FERN: Leveraging Graph Attention Networks for Failure Evaluation and Robust Network Design</title>
+    <updated>2023-05-30T15:56:25Z</updated>
+    <link href="https://arxiv.org/abs/2305.19153v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.19153v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robust network design, which aims to guarantee network availability under various failure scenarios while optimizing performance/cost objectives, has received significant attention. Existing approaches often rely on model-based mixed-integer optimization that is hard to scale or employ deep learning to solve specific engineering problems yet with limited generalizability. In this paper, we show that failure evaluation provides a common kernel to improve the tractability and scalability of existing solutions. By providing a neural network function approximation of this common kernel using graph attention networks, we develop a unified learning-based framework, FERN, for scalable Failure Evaluation and Robust Network design. FERN represents rich problem inputs as a graph and captures both local and global views by attentively performing feature extraction from the graph. It enables a broad range of robust network design problems, including robust network validation, network upgrade optimization, and fault-tolerant traffic engineering that are discussed in this paper, to be recasted with respect to the common kernel and thus computed efficiently using neural networks and over a small set of critical failure scenarios. Extensive experiments on real-world network topologies show that FERN can efficiently and accurately identify key failure scenarios for both OSPF and optimal routing scheme, and generalizes well to different topologies and input traffic patterns. It can speed up multiple robust network design problems by more than 80x, 200x, 10x, respectively with negligible performance gap.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-30T15:56:25Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <arxiv:journal_ref>IEEE/ACM Transactions on Networking 2023</arxiv:journal_ref>
+    <author>
+      <name>Chenyi Liu</name>
+    </author>
+    <author>
+      <name>Vaneet Aggarwal</name>
+    </author>
+    <author>
+      <name>Tian Lan</name>
+    </author>
+    <author>
+      <name>Nan Geng</name>
+    </author>
+    <author>
+      <name>Yuan Yang</name>
+    </author>
+    <author>
+      <name>Mingwei Xu</name>
+    </author>
+    <author>
+      <name>Qing Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.06294v1</id>
+    <title>Deep Reinforcement Learning for Adaptive Traffic Signal Control</title>
+    <updated>2019-11-14T18:31:50Z</updated>
+    <link href="https://arxiv.org/abs/1911.06294v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.06294v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many existing traffic signal controllers are either simple adaptive controllers based on sensors placed around traffic intersections, or optimized by traffic engineers on a fixed schedule. Optimizing traffic controllers is time consuming and usually require experienced traffic engineers. Recent research has demonstrated the potential of using deep reinforcement learning (DRL) in this context. However, most of the studies do not consider realistic settings that could seamlessly transition into deployment. In this paper, we propose a DRL-based adaptive traffic signal control framework that explicitly considers realistic traffic scenarios, sensors, and physical constraints. In this framework, we also propose a novel reward function that shows significantly improved traffic performance compared to the typical baseline pre-timed and fully-actuated traffic signals controllers. The framework is implemented and validated on a simulation platform emulating real-life traffic scenarios and sensor data streams.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-14T18:31:50Z</published>
+    <arxiv:comment>ASME 2019 Dynamic Systems and Control Conference (DSCC), October 9-11, Park City, Utah, USA</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Kai Liang Tan</name>
+    </author>
+    <author>
+      <name>Subhadipto Poddar</name>
+    </author>
+    <author>
+      <name>Anuj Sharma</name>
+    </author>
+    <author>
+      <name>Soumik Sarkar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.01831v1</id>
+    <title>MATE: Multi-Agent Traffic Engineering for Topology-Aware Distributed SRv6 Scheduling under Bursty Traffic</title>
+    <updated>2026-11-01T12:00:59Z</updated>
+    <link href="https://arxiv.org/abs/2611.01831v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01831v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As network traffic becomes increasingly dynamic and bursty, conventional centralized traffic engineering (TE) suffers from long control-loop delays caused by network-state aggregation, centralized computation, and policy distribution. In this paper, we propose MATE, a multi-agent TE method for proactive distributed scheduling in hybrid networks with partial deployment of Segment Routing over IPv6 (SRv6). MATE uses historical traffic stability to characterize the burst risk of each traffic demand and path sensitivity to quantify the ability of candidate paths to accommodate additional traffic, thereby enabling differentiated proactive scheduling tailored to heterogeneous traffic characteristics. MATE adopts an offline-centralized training and online-distributed execution architecture. During training, a shared global critic evaluates joint actions under a reward combining maximum link utilization (MLU) with variability-weighted path sensitivity, while counterfactual difference rewards provide agent-specific credit for actor learning. During online execution, edge agents generate traffic-splitting policies from local observations and apply them through SRv6, avoiding centralized optimization in each scheduling interval. Experiments on the China Environment for Network Innovations (CENI) testbed and simulations on the Sanet topology show that MATE outperforms a multi-agent reinforcement learning (MARL) ablation baseline without agent-specific credit assignment, COPE, and TEAL in most evaluated scenarios and approaches centralized FIGRET on measured traffic traces. On CENI-Abilene, MATE achieves MLU within 10% of the linear-programming optimum in up to 90.1% of test instances. MATE also achieves lower median normalized MLU than FIGRET in most tested failure scenarios, with mean neural-inference times of 2.05--3.14~ms.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-01T12:00:59Z</published>
+    <arxiv:comment>16 pages, 15 figures, 5 tables, and submitted to IEEE journal for potential publication</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yuang Chen</name>
+    </author>
+    <author>
+      <name>Shuyi Liu</name>
+    </author>
+    <author>
+      <name>Chengdi Lu</name>
+    </author>
+    <author>
+      <name>Fengqian Guo</name>
+    </author>
+    <author>
+      <name>Hancheng Lu</name>
+    </author>
+    <author>
+      <name>Chang Wen Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.00360v1</id>
+    <title>Accelerating Deep Reinforcement Learning for Digital Twin Network Optimization with Evolutionary Strategies</title>
+    <updated>2022-02-01T11:56:55Z</updated>
+    <link href="https://arxiv.org/abs/2202.00360v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.00360v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent growth of emergent network applications (e.g., satellite networks, vehicular networks) is increasing the complexity of managing modern communication networks. As a result, the community proposed the Digital Twin Networks (DTN) as a key enabler of efficient network management. Network operators can leverage the DTN to perform different optimization tasks (e.g., Traffic Engineering, Network Planning). Deep Reinforcement Learning (DRL) showed a high performance when applied to solve network optimization problems. In the context of DTN, DRL can be leveraged to solve optimization problems without directly impacting the real-world network behavior. However, DRL scales poorly with the problem size and complexity. In this paper, we explore the use of Evolutionary Strategies (ES) to train DRL agents for solving a routing optimization problem. The experimental results show that ES achieved a training time speed-up of 128 and 6 for the NSFNET and GEANT2 topologies respectively.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-01T11:56:55Z</published>
+    <arxiv:comment>5 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Carlos Güemes-Palau</name>
+      <arxiv:affiliation>Barcelona Neural Networking Center, Universitat Politècnica de Catalunya, Spain</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Paul Almasan</name>
+      <arxiv:affiliation>Barcelona Neural Networking Center, Universitat Politècnica de Catalunya, Spain</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shihan Xiao</name>
+      <arxiv:affiliation>Network Technology Lab., Huawei Technologies Co., Ltd</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xiangle Cheng</name>
+      <arxiv:affiliation>Network Technology Lab., Huawei Technologies Co., Ltd</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xiang Shi</name>
+      <arxiv:affiliation>Network Technology Lab., Huawei Technologies Co., Ltd</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pere Barlet-Ros</name>
+      <arxiv:affiliation>Barcelona Neural Networking Center, Universitat Politècnica de Catalunya, Spain</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Albert Cabellos-Aparicio</name>
+      <arxiv:affiliation>Barcelona Neural Networking Center, Universitat Politècnica de Catalunya, Spain</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.28155v1</id>
+    <title>Temporal Hyperbolic Graph Representation Learning for Scale-Free Internet Routing and Delay Prediction</title>
+    <updated>2026-05-27T08:39:47Z</updated>
+    <link href="https://arxiv.org/abs/2605.28155v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.28155v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Predicting Internet round-trip time (RTT) is critical for routing optimization, quality-of-service (QoS) provisioning, and traffic engineering, yet remains challenging due to long-term temporal dependencies, evolving routing dynamics, and heavy-tailed latency distributions. While Temporal Graph Neural Networks (TGNNs) can model evolving network topologies, most existing approaches operate in Euclidean space, which poorly captures the hierarchical and scale-free structure of Internet routing graphs. Hyperbolic geometry provides a more suitable representation space.
+  We propose HERMIT (Hyperbolic Edge-aware RTT Modeling via Integrated Topology), a hybrid framework combining a hyperbolic manifold-preserving temporal GNN with a Random Forest regressor for joint link prediction and RTT prediction. Built on HMPTGN, HERMIT introduces RTT-aware edge features and a learnable edge encoder to improve modeling of evolving link states and routing behavior. The resulting hyperbolic node representations are combined with historical RTT statistics for robust latency prediction.
+  We evaluate HERMIT on a large-scale real Internet dataset spanning 2015-2024. HERMIT consistently outperforms a strong Random Forest baseline using only historical RTT statistics, achieving a 6% RMSE improvement while reducing large errors on heavy-tailed samples. It also surpasses prior hyperbolic TGNN models, including HMPTGN and HTGN, in link prediction performance. These results demonstrate that combining hyperbolic temporal graph learning with tree-based regression provides a scalable solution for RTT prediction in real-world Internet topologies.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-27T08:39:47Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yi-Ling Kuo</name>
+    </author>
+    <author>
+      <name>Hao-Yu Tien</name>
+    </author>
+    <author>
+      <name>Shih-Yu Tsai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1801.05757v1</id>
+    <title>Experience-driven Networking: A Deep Reinforcement Learning based Approach</title>
+    <updated>2018-01-17T17:09:01Z</updated>
+    <link href="https://arxiv.org/abs/1801.05757v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1801.05757v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern communication networks have become very complicated and highly dynamic, which makes them hard to model, predict and control. In this paper, we develop a novel experience-driven approach that can learn to well control a communication network from its own experience rather than an accurate mathematical model, just as a human learns a new skill (such as driving, swimming, etc). Specifically, we, for the first time, propose to leverage emerging Deep Reinforcement Learning (DRL) for enabling model-free control in communication networks; and present a novel and highly effective DRL-based control framework, DRL-TE, for a fundamental networking problem: Traffic Engineering (TE). The proposed framework maximizes a widely-used utility function by jointly learning network environment and its dynamics, and making decisions under the guidance of powerful Deep Neural Networks (DNNs). We propose two new techniques, TE-aware exploration and actor-critic-based prioritized experience replay, to optimize the general DRL framework particularly for TE. To validate and evaluate the proposed framework, we implemented it in ns-3, and tested it comprehensively with both representative and randomly generated network topologies. Extensive packet-level simulation results show that 1) compared to several widely-used baseline methods, DRL-TE significantly reduces end-to-end delay and consistently improves the network utility, while offering better or comparable throughput; 2) DRL-TE is robust to network changes; and 3) DRL-TE consistently outperforms a state-ofthe-art DRL method (for continuous control), Deep Deterministic Policy Gradient (DDPG), which, however, does not offer satisfying performance.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-01-17T17:09:01Z</published>
+    <arxiv:comment>9 pages, 12 figures, paper is accepted as a conference paper at IEEE Infocom 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Zhiyuan Xu</name>
+    </author>
+    <author>
+      <name>Jian Tang</name>
+    </author>
+    <author>
+      <name>Jingsong Meng</name>
+    </author>
+    <author>
+      <name>Weiyi Zhang</name>
+    </author>
+    <author>
+      <name>Yanzhi Wang</name>
+    </author>
+    <author>
+      <name>Chi Harold Liu</name>
+    </author>
+    <author>
+      <name>Dejun Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.12862v1</id>
+    <title>NeuroRisk: Physics-Informed Neural Optimization for Risk-Aware Traffic Engineering</title>
+    <updated>2026-05-13T01:17:45Z</updated>
+    <link href="https://arxiv.org/abs/2605.12862v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.12862v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In production Wide-Area Networks (WANs), correlated failures dominate availability losses, forcing operators to reserve large safety margins that leave substantial capacity underutilized. Achieving high utilization under strict availability targets therefore requires risk-aware Traffic Engineering (TE) over dozens to hundreds of probabilistic failure scenarios-yet solving this problem at operational timescales remains elusive. We demonstrate that existing risk-aware formulations can be unified under an embedded Sort-and-Select structure, exposing a fundamental trade-off between expressiveness and tractability: classical optimizers either restrict scenario selection for efficiency or incur prohibitive decomposition costs. While deep learning appears promising, prior Deep TE methods mainly target maximum link utilization and rely on scaling-based feasibility, which fundamentally breaks under explicit capacity constraints and scenario-dependent risk. We present NeuroRisk, a physics-informed deep unrolled optimizer that exploits the structure of Sort-and-Select. NeuroRisk enforces feasibility via gated edge-local reservations and represents scenario sets through permutation-invariant, gradient-aligned cues. Evaluations on production-style WANs show that NeuroRisk achieves small optimality gaps relative to the solver with orders of magnitude speedup $(10^2- 10^5 \times)$ on risk objectives, while outperforming neural baselines on nominal throughput.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-13T01:17:45Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yingming Mao</name>
+    </author>
+    <author>
+      <name>Ximeng Liu</name>
+    </author>
+    <author>
+      <name>Jingyi Cheng</name>
+    </author>
+    <author>
+      <name>Xiyuan Liu</name>
+    </author>
+    <author>
+      <name>Jiashuai Liu</name>
+    </author>
+    <author>
+      <name>Yike Liu</name>
+    </author>
+    <author>
+      <name>Zhen Yao</name>
+    </author>
+    <author>
+      <name>Yuzhou Zhou</name>
+    </author>
+    <author>
+      <name>Siyuan Feng</name>
+    </author>
+    <author>
+      <name>Qiaozhu Zhai</name>
+    </author>
+    <author>
+      <name>Shizhen Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.15922v1</id>
+    <title>Distributed Traffic Engineering in Hybrid Software Defined Networks: A Multi-agent Reinforcement Learning Framework</title>
+    <updated>2023-07-29T07:39:55Z</updated>
+    <link href="https://arxiv.org/abs/2307.15922v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.15922v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traffic Engineering (TE) is an efficient technique to balance network flows and thus improves the performance of a hybrid Software Defined Network (SDN). Previous TE solutions mainly leverage heuristic algorithms to centrally optimize link weight setting or traffic splitting ratios under the static traffic demand. Note that as the network scale becomes larger and network management gains more complexity, it is notably that the centralized TE methods suffer from a high computation overhead and a long reaction time to optimize routing of flows when the network traffic demand dynamically fluctuates or network failures happen. To enable adaptive and efficient routing in TE, we propose a Multi-agent Reinforcement Learning method CMRL that divides the routing optimization of a large network into multiple small-scale routing decisionmaking problems. To coordinate the multiple agents for achieving a global optimization goal, we construct an interactive environment for training the routing agents that own partial link utilization observations. To optimize credit assignment of multi-agent, we introduce the difference reward assignment mechanism for encouraging agents to take better action. Extensive simulations conducted on the real traffic traces demonstrate the superiority of CMRL in improving TE performance, especially when traffic demands change or network failures happen.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-29T07:39:55Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yingya Guo</name>
+    </author>
+    <author>
+      <name>Qi Tang</name>
+    </author>
+    <author>
+      <name>Yulong Ma</name>
+    </author>
+    <author>
+      <name>Han Tian</name>
+    </author>
+    <author>
+      <name>Kai Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.08046v1</id>
+    <title>Differentiable Hybrid Traffic Simulation</title>
+    <updated>2022-10-14T18:20:15Z</updated>
+    <link href="https://arxiv.org/abs/2210.08046v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.08046v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a novel differentiable hybrid traffic simulator, which simulates traffic using a hybrid model of both macroscopic and microscopic models and can be directly integrated into a neural network for traffic control and flow optimization. This is the first differentiable traffic simulator for macroscopic and hybrid models that can compute gradients for traffic states across time steps and inhomogeneous lanes. To compute the gradient flow between two types of traffic models in a hybrid framework, we present a novel intermediate conversion component that bridges the lanes in a differentiable manner as well. We also show that we can use analytical gradients to accelerate the overall process and enhance scalability. Thanks to these gradients, our simulator can provide more efficient and scalable solutions for complex learning and control problems posed in traffic engineering than other existing algorithms. Refer to https://sites.google.com/umd.edu/diff-hybrid-traffic-sim for our project.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-14T18:20:15Z</published>
+    <arxiv:comment>13 pages, Siggraph Asia 2022 Journal Paper</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Sanghyun Son</name>
+    </author>
+    <author>
+      <name>Yi-Ling Qiao</name>
+    </author>
+    <author>
+      <name>Jason Sewall</name>
+    </author>
+    <author>
+      <name>Ming C. Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.23640v2</id>
+    <title>Geminet: Learning the Duality-based Iterative Process for Lightweight Traffic Engineering in Changing Topologies</title>
+    <updated>2026-04-15T07:06:40Z</updated>
+    <link href="https://arxiv.org/abs/2506.23640v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.23640v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, researchers have explored ML-based Traffic Engineering (TE), leveraging neural networks to solve TE problems traditionally addressed by optimization. However, existing ML-based TE schemes remain impractical: they either fail to handle topology changes or suffer from poor scalability due to excessive computational and memory overhead. To overcome these limitations, we propose Geminet, a lightweight and scalable ML-based TE framework that can handle changing topologies. Geminet is built upon two key insights: (i) a methodology that decouples neural networks from topology by learning an iterative gradient-descent-based adjustment process, as the update rule of gradient descent is topology-agnostic, relying only on a few gradient-related quantities; (ii) shifting optimization from path-level routing weights to edge-level dual variables, reducing memory consumption by leveraging the fact that edges are far fewer than paths. Evaluations on WAN and data center datasets show that Geminet significantly improves scalability. Its neural network size is only 0.04% to 7% of existing schemes, while handling topology variations as effectively as HARP, a state-of-the-art ML-based TE approach, without performance degradation. When trained on large-scale topologies, Geminet consumes under 10 GiB of memory, more than eight times less than the 80-plus GiB required by HARP, while achieving 5.45 times faster convergence speed, demonstrating its potential for large-scale deployment.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T09:09:50Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Ximeng Liu</name>
+    </author>
+    <author>
+      <name>Zhuoran Liu</name>
+    </author>
+    <author>
+      <name>Yingming Mao</name>
+    </author>
+    <author>
+      <name>Yatao Li</name>
+    </author>
+    <author>
+      <name>Shizhen Zhao</name>
+    </author>
+    <author>
+      <name>Xinbing Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.11397v1</id>
+    <title>When Machine Learning Meets Congestion Control: A Survey and Comparison</title>
+    <updated>2020-10-22T03:03:45Z</updated>
+    <link href="https://arxiv.org/abs/2010.11397v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.11397v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine learning (ML) has seen a significant surge and uptake across many diverse applications. The high flexibility, adaptability and computing capabilities it provides extends traditional approaches used in multiple fields including network operation and management. Numerous surveys have explored ML in the context of networking, such as traffic engineering, performance optimization and network security. Many ML approaches focus on clustering, classification, regression and reinforcement learning (RL). The innovation of this research and contribution of this paper lies in the detailed summary and comparison of learning-based congestion control (CC) approaches. Compared with traditional CC algorithms which are typically rule-based, capabilities to learn from historical experience are highly desirable. From the literature, it is observed that RL is a crucial trend among learning-based CC algorithms. In this paper, we explore the performance of RL-based CC algorithms and present current problems with RL-based CC algorithms. We outline challenges and trends related to learning-based CC algorithms.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-22T03:03:45Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Huiling Jiang</name>
+    </author>
+    <author>
+      <name>Qing Li</name>
+    </author>
+    <author>
+      <name>Yong Jiang</name>
+    </author>
+    <author>
+      <name>Gengbiao Shen</name>
+    </author>
+    <author>
+      <name>Richard Sinnott</name>
+    </author>
+    <author>
+      <name>Chen Tian</name>
+    </author>
+    <author>
+      <name>Mingwei Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.12665v7</id>
+    <title>Antifragile perimeter control: Thriving on disruptions through reinforcement learning</title>
+    <updated>2026-09-24T08:23:22Z</updated>
+    <link href="https://arxiv.org/abs/2402.12665v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.12665v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The optimal operation of transportation systems is often susceptible to unexpected disruptions. Many established control strategies reliant on mathematical models can struggle with real-world disruptions, leading to significant divergence from their anticipated efficiency. This study integrates the cutting-edge concept of antifragility with learning-based traffic control strategies to optimize urban road network operations under disruptions. Antifragile systems not only withstand and recover from stressors but also thrive and enhance performance in the presence of such adversarial events. Incorporating antifragile modules composed of traffic state derivatives and redundancy, a deep reinforcement learning algorithm is developed. Subsequently, it is evaluated in a cordon-shaped transportation network and a case study with real-world data. Promising results highlight that the proposed algorithm provides: (i) superior performance achieving up to 27.6% and 41.9% performance gain over baselines under increasing demand and supply disruptions, (ii) lower distribution skewness under disruptions, demonstrating its relative antifragility against baselines, (iii) effectiveness under limited observability due to real-world data availability constraints, and (iv) the robustness and transferability to be combined with various state-of-the-art RL frameworks. The proposed antifragile methodology is generalizable and holds potential for applications beyond traffic engineering, offering integration into control systems exposed to disruptions across various disciplines.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-20T02:28:57Z</published>
+    <arxiv:comment>36 pages, 17 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>Reliability Engineering &amp; System Safety. 277 (2027) 113194</arxiv:journal_ref>
+    <author>
+      <name>Linghang Sun</name>
+    </author>
+    <author>
+      <name>Michail A. Makridis</name>
+    </author>
+    <author>
+      <name>Alexander Genser</name>
+    </author>
+    <author>
+      <name>Cristian Axenie</name>
+    </author>
+    <author>
+      <name>Margherita Grossi</name>
+    </author>
+    <author>
+      <name>Anastasios Kouvelas</name>
+    </author>
+    <arxiv:doi>10.1016/j.ress.2026.113194</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ress.2026.113194" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.13599v1</id>
+    <title>Unified Optimization of Traffic Signal and Lane Channelization for an Isolated Intersection Using Reinforcement Learning</title>
+    <updated>2026-11-10T05:21:10Z</updated>
+    <link href="https://arxiv.org/abs/2611.13599v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13599v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimizing traffic signal control has been a long-lasting critical issue in traffic engineering, and a number of robust methodologies have emerged to solve the problem so far. On the other hand, the road design for lane channelization is a static problem that is difficult to solve jointly with the real-time traffic signal control. If traffic volume does not vary, it is possible that both problems can be solved in an integrated manner as a single static optimization problem. Recently, researchers have devised a mixed integer linear problem (MILP) to jointly determine the traffic signal and road width designs. However, this joint optimization problem must be solved repeatedly whenever the traffic flow pattern varies. Solving the MILP may also take impractical computing time as the problem size gets larger. We present a robust methodology for solving the joint optimization problem using reinforcement learning (RL) on a real-time basis. Abrupt changes in lane markings with an incompatible signal phase can jeopardize drivers. To sidestep such a dangerous action change, we train a model with human feedback to filter infeasible action transitions in a rule-based manner. We devised a deep Q-network that can accommodate joint actions for traffic signal and lane marking plans. To ensure the implementation of the proposed operation, a variable sign for lane markings is necessary at each stop line of an intersection. The experimental results confirm that the proposed methodology enhances the intersection performance by increasing throughput.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T05:21:10Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jiwon Kang</name>
+    </author>
+    <author>
+      <name>Jiyoung Kim</name>
+    </author>
+    <author>
+      <name>Hyunseok Jun</name>
+    </author>
+    <author>
+      <name>Keemin Sohn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.04027v3</id>
+    <title>A Fast Solver-Free Algorithm for Traffic Engineering in Large-Scale Data Center Network</title>
+    <updated>2025-12-22T09:04:13Z</updated>
+    <link href="https://arxiv.org/abs/2504.04027v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.04027v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rapid growth of data center networks (DCNs) poses significant challenges for large-scale traffic engineering (TE). Existing acceleration strategies, which rely on commercial solvers or deep learning, face scalability issues and struggle with degrading performance or long computational time. Unlike existing algorithms adopting parallel strategies, we propose Sequential Source-Destination Optimization (SSDO), a sequential solver-free algorithm for TE. SSDO decomposes the problem into subproblems, each focused on adjusting the split ratios for a specific source-destination (SD) demand while keeping others fixed. To enhance the efficiency of subproblem optimization, we design a Balanced Binary Search Method (BBSM), which identifies the most balanced split ratios among multiple solutions that minimize Maximum Link Utilization (MLU). SSDO dynamically updates the sequence of SDs based on real-time utilization, which accelerates convergence and enhances solution quality. We evaluate SSDO on Meta DCNs and two wide-area networks. In a Meta topology, SSDO achieves a 65\% and 60\% reduction in normalized MLU compared to TEAL and POP, two state-of-the-art TE acceleration methods, while delivering a $12\times$ speedup over POP. These results demonstrate the superior performance of SSDO in large-scale TE.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-05T02:43:37Z</published>
+    <arxiv:comment>Accepted by 23rd USENIX Symposium on Network Systems Design and Implementation (NSDI '26), to be held in Seattle on May 4-6, 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yingming Mao</name>
+    </author>
+    <author>
+      <name>Qiaozhu Zhai</name>
+    </author>
+    <author>
+      <name>Ximeng Liu</name>
+    </author>
+    <author>
+      <name>Zhen Yao</name>
+    </author>
+    <author>
+      <name>Xia Zhu</name>
+    </author>
+    <author>
+      <name>Yuzhou Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.04624v1</id>
+    <title>Framework for Integrating Machine Learning Methods for Path-Aware Source Routing</title>
+    <updated>2025-01-08T17:10:18Z</updated>
+    <link href="https://arxiv.org/abs/2501.04624v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.04624v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Since the advent of software-defined networking (SDN), Traffic Engineering (TE) has been highlighted as one of the key applications that can be achieved through software-controlled protocols (e.g. PCEP and MPLS). Being one of the most complex challenges in networking, TE problems involve difficult decisions such as allocating flows, either via splitting them among multiple paths or by using a reservation system, to minimize congestion. However, creating an optimized solution is cumbersome and difficult as traffic patterns vary and change with network scale, capacity, and demand. AI methods can help alleviate this by finding optimized TE solutions for the best network performance. SDN-based TE tools such as Teal, Hecate and more, use classification techniques or deep reinforcement learning to find optimal network TE solutions that are demonstrated in simulation. Routing control conducted via source routing tools, e.g., PolKA, can help dynamically divert network flows. In this paper, we propose a novel framework that leverages Hecate to practically demonstrate TE on a real network, collaborating with PolKA, a source routing tool. With real-time traffic statistics, Hecate uses this data to compute optimal paths that are then communicated to PolKA to allocate flows. Several contributions are made to show a practical implementation of how this framework is tested using an emulated ecosystem mimicking a real P4 testbed scenario. This work proves valuable for truly engineered self-driving networks helping translate theory to practice.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-08T17:10:18Z</published>
+    <arxiv:comment>10 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <arxiv:journal_ref>Published in The 11th Annual International Workshop on Innovating the Network for Data-Intensive Science (INDIS 2024) in conjunction with Super Computing 2024 conference</arxiv:journal_ref>
+    <author>
+      <name>Anees Al-Najjar</name>
+    </author>
+    <author>
+      <name>Domingos Paraiso</name>
+    </author>
+    <author>
+      <name>Mariam Kiran</name>
+    </author>
+    <author>
+      <name>Cristina Dominicini</name>
+    </author>
+    <author>
+      <name>Everson Borges</name>
+    </author>
+    <author>
+      <name>Rafael Guimaraes</name>
+    </author>
+    <author>
+      <name>Magnos Martinello</name>
+    </author>
+    <author>
+      <name>Harvey Newman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.11759v1</id>
+    <title>TUBO: A Tailored ML Framework for Reliable Network Traffic Forecasting</title>
+    <updated>2026-02-12T09:35:51Z</updated>
+    <link href="https://arxiv.org/abs/2602.11759v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.11759v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traffic forecasting based network operation optimization and management offers enormous promise but also presents significant challenges from traffic forecasting perspective. While deep learning models have proven to be relatively more effective than traditional statistical methods for time series forecasting, their reliability is not satisfactory due to their inability to effectively handle unique characteristics of network traffic. In particular, the burst and complex traffic patterns makes the existing models less reliable, as each type of deep learning model has limited capability in capturing traffic patterns. To address this issue, we introduce TUBO, a novel machine learning framework custom designed for reliable network traffic forecasting. TUBO features two key components: burst processing for handling significant traffic fluctuations and model selection for adapting to varying traffic patterns using a pool of models. A standout feature of TUBO is its ability to provide deterministic predictions along with quantified uncertainty, which serves as a cue for identifying the most reliable forecasts. Evaluations on three real-world network demand matrix (DM) datasets (Abilene, GEANT, and CERNET) show that TUBO significantly outperforms existing methods on forecasting accuracy (by 4 times), and also achieves up to 94% accuracy in burst occurrence forecasting. Furthermore, we also consider traffic demand forecasting based proactive traffic engineering (TE) as a downstream use case. Our results show that compared to reactive approaches and proactive TE using the best existing DM forecasting methods, proactive TE powered by TUBO improves aggregated throughput by 9 times and 3 times, respectively.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-12T09:35:51Z</published>
+    <arxiv:comment>Short version of this paper is presented at ICDCS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhihang Yuan</name>
+    </author>
+    <author>
+      <name>Leyang Xue</name>
+    </author>
+    <author>
+      <name>Waleed Ahsan</name>
+    </author>
+    <author>
+      <name>Mahesh K. Marina</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.03703v1</id>
+    <title>Explainable Reinforcement Learning for Adaptive Traffic Signal Control</title>
+    <updated>2026-07-04T04:45:54Z</updated>
+    <link href="https://arxiv.org/abs/2607.03703v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.03703v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reinforcement Learning (RL) has emerged as a powerful paradigm for adaptive traffic signal control. However, in safety-critical infrastructure like traffic control, the opaque, black-box nature of deep RL models poses challenges for transportation agency acceptance, regulatory compliance, operational trust, troubleshooting, and fine-tuning. To bridge this gap between high-performance optimization and human-comprehensible interpretability, this effort introduces a novel, explainable entity centric RL framework for safe and transparent traffic signal control. Rather than processing traffic states through monolithic, flat vectors, the proposed architecture disaggregates real-time intersection observations into distinct, high-dimensional lane entities and phase temporal configurations to inherently preserve the structural topology and geometric configurations of the intersection. Relational dependencies and inter-lane conflicts are dynamically extracted via a dual-stage attention network featuring sequential multi-head cross-attention and self-attention blocks. This design yields a real time affinity matrix that quantifies the direct influence of signal phases on specific approach volumes and queues, providing full visual and analytical interpretability. To ensure strict operational reliability, a deterministic action-masking interface is integrated directly into the Proximal Policy Optimization pipeline, explicitly blocking invalid phase transitions to guarantee absolute compliance with established signal timing and safety constraints. Evaluated in a microscopic simulation environment, outperforms state-of-the-art baselines in delay minimization. More importantly, the emergent attention weights align precisely with established traffic engineering principles, offering an auditable, trust-enabling, and deployable architecture for next-generation adaptive traffic control systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-04T04:45:54Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Dickens Kwesiga</name>
+    </author>
+    <author>
+      <name>Nishu Choudhary</name>
+    </author>
+    <author>
+      <name>Angshuman Guin</name>
+    </author>
+    <author>
+      <name>Michael Hunter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.00941v1</id>
+    <title>LMTE: Putting the "Reasoning" into WAN Traffic Engineering with Language Models</title>
+    <updated>2026-01-31T23:56:34Z</updated>
+    <link href="https://arxiv.org/abs/2602.00941v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.00941v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid expansion of modern wide-area networks (WANs) has made traffic engineering (TE) increasingly challenging, as traditional solvers struggle to keep pace. Although existing offline ML-driven approaches accelerate TE optimization with deep neural networks (DNNs), they often lack sufficient expressiveness and generalization on unseen traffic patterns or topologies, limiting their practicality. Inspired by the success of large language models (LMs), for the first time, this paper investigates their potential as general-purpose traffic planners. Our contributions are two-fold: (i) Theoretically, we show that pre-trained LMs can simulate the sequential decision processes underlying TE and, crucially, exhibit parallel reasoning capabilities, making them well-suited for the task; (ii) Practically, we present LMTE, a novel LM-driven TE framework that embraces these insights through efficient multimodal alignment and lightweight configuration generation, all while preserving the model's original abilities. Extensive experiments demonstrate that fold matches top-tier performance on five datasets, achieving up to 15\% better maximum link utilization (MLU) and consistently lower performance degradation across diverse scenarios, e.g., less than 5\% with high traffic dynamics and link failures. Moreover, it achieves 10 to 100 times speedups over traditional TE solvers. To aid future works, our codebase is available at https://github.com/Y-debug-sys/LMTE.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-31T23:56:34Z</published>
+    <arxiv:comment>Accepted as a conference paper at IEEE INFOCOM 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Xinyu Yuan</name>
+    </author>
+    <author>
+      <name>Yan Qiao</name>
+    </author>
+    <author>
+      <name>Zonghui Wang</name>
+    </author>
+    <author>
+      <name>Meng Li</name>
+    </author>
+    <author>
+      <name>Wenzhi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.04501v2</id>
+    <title>A Study of Deep Learning for Network Traffic Data Forecasting</title>
+    <updated>2019-09-12T08:15:22Z</updated>
+    <link href="https://arxiv.org/abs/1909.04501v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.04501v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a study of deep learning applied to the domain of network traffic data forecasting. This is a very important ingredient for network traffic engineering, e.g., intelligent routing, which can optimize network performance, especially in large networks. In a nutshell, we wish to predict, in advance, the bit rate for a transmission, based on low-dimensional connection metadata ("flows") that is available whenever a communication is initiated. Our study has several genuinely new points: First, it is performed on a large dataset (~50 million flows), which requires a new training scheme that operates on successive blocks of data since the whole dataset is too large for in-memory processing. Additionally, we are the first to propose and perform a more fine-grained prediction that distinguishes between low, medium and high bit rates instead of just "mice" and "elephant" flows. Lastly, we apply state-of-the-art visualization and clustering techniques to flow data and show that visualizations are insightful despite the heterogeneous and non-metric nature of the data. We developed a processing pipeline to handle the highly non-trivial acquisition process and allow for proper data preprocessing to be able to apply DNNs to network traffic data. We conduct DNN hyper-parameter optimization as well as feature selection experiments, which clearly show that fine-grained network traffic forecasting is feasible, and that domain-dependent data enrichment and augmentation strategies can improve results. An outlook about the fundamental challenges presented by network traffic analysis (high data throughput, unbalanced and dynamic classes, changing statistics, outlier detection) concludes the article.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-10T14:09:31Z</published>
+    <arxiv:comment>16 pages, 12 figures, 28th International Conference on Artificial Neural Networks (ICANN 2019)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Benedikt Pfülb</name>
+    </author>
+    <author>
+      <name>Christoph Hardegen</name>
+    </author>
+    <author>
+      <name>Alexander Gepperth</name>
+    </author>
+    <author>
+      <name>Sebastian Rieger</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-030-30490-4_40</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-030-30490-4_40" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.07584v1</id>
+    <title>PHaul: A PPO-based forwarding agent for Sub6 enhanced Integrated Access and Backhaul networks</title>
+    <updated>2026-07-08T16:06:22Z</updated>
+    <link href="https://arxiv.org/abs/2607.07584v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.07584v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>3GPP Integrated Access and Backhaul (IAB) allows operators to deploy outdoor mm-wave access networks in a cost-efficient manner, by reusing the same spectrum in access and backhaul. In IAB networks the performance bottleneck is the wireless backhaul segment, where efficient forwarding strategies are needed to effectively use the available capacity. In addition, the performance of the mm-wave IAB backhaul segment is contingent on the availability of line of sight (LoS) conditions in the selected deployment sites. To mitigate LoS dependence, in this paper, we propose to complement the mm-wave backhaul segment of IAB networks with additional Sub6 backhaul links, which contribute to the capacity and robustness of the backhaul network. We refer to IAB networks combining Sub6 and mm-wave links in the backhaul as Sub6 enhanced IAB networks. In this context, the main contribution of this paper is PHaul, a forwarding engine for Sub6 enhanced IAB networks that accomodates different traffic engineering criteria, and combines an offline path selection heuristic with an online Deep Reinforcement Learning (DRL) agent based on Proximal Policy Optimization (PPO). By leveraging a network digital twin of the IAB wireless backhaul, PHaul periodically samples the input traffic of the backhaul network and updates flow to path mappings, with execution times below 10 seconds in realistic backhaul topologies. We present an exhaustive performance evaluation, where we demonstrate that PHaul can achieve gains of up to 36\% in throughput efficiency and of up to 20\% in fairness, when compared against two alternative heuristics in a wide range of network configurations. We also demonstrate that PHaul is robust to differences between the network topologies considered in the training and inference phases, which can occur in practice due to link failures.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-08T16:06:22Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <arxiv:journal_ref>IEEE Transactions on Network and Service Management, 2024</arxiv:journal_ref>
+    <author>
+      <name>Jorge Pueyo</name>
+    </author>
+    <author>
+      <name>Daniel Camps-Mur and</name>
+    </author>
+    <author>
+      <name>Miguel Catalan-Cid</name>
+    </author>
+    <arxiv:doi>10.1109/TNSM.2024.3435505</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TNSM.2024.3435505" title="doi"/>
+  </entry>
+</feed>

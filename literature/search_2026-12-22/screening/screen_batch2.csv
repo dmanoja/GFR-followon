@@ -1,0 +1,114 @@
+id,class,facets,exact_reference,learned_vs_classical,note
+114,B,G,no,none,Proposes spatial-superposition forwarding for entanglement routing; analytic fidelity proof confirmed with the Q2NS simulator; no competing requests or learned method.
+115,X,,no,none,Analytic study of two-spin entanglement in an XY spin chain; not about network routing or allocation.
+116,X,,no,none,Derives entanglement polygon inequalities for multipartite qudit systems; not about networks.
+117,X,,no,none,Derives tightened monogamy and polygamy inequalities for multipartite entanglement; no routing or allocation.
+118,X,,no,none,Studies state transfer and entanglement in spin networks under dissipation and dephasing; no routing or allocation.
+119,X,,no,none,Demonstrates a semiconductor chip source of broadband polarization-entangled photons; hardware only.
+120,X,,no,none,Demonstrates an on-chip entangled photon source and a four-user wavelength-multiplexed network over fibre; hardware only.
+121,X,,no,none,Classifies four-qubit pure states into nine entanglement families under SLOCC.
+122,X,,no,none,Reports multiplexed fibre-based entangled photon sources for multi-user distribution; hardware only.
+123,X,,no,none,Studies entanglement distribution in disordered XY spin chains with correlated disorder.
+124,X,,no,none,Introduces connectivity metrics for quantum networks based on average pairwise connection quality; no routing or allocation method.
+125,X,,no,none,Demonstrates an all-fibre telecom entangled photon source with tomography results; hardware only.
+126,X,,no,none,Studies multipartite entanglement of Dirac field modes for accelerated observers and curved spacetimes.
+127,U,,unclear,none,No abstract in the record.
+128,A,A;B,no,wins,"Actor-critic scheduler DQRS for delay-constrained entanglement requests under limited qubits; reports up to 44% gain over traditional methods, 4% over DRL benchmarks."
+129,A,B;C,yes,wins,"DRL with graph neural network for entanglement allocation, routing and scheduling; reports gains over integer linear programming, greedy and rule-based methods; competing customers not explicit."
+130,A,A;B,no,none,"DQRA: deep reinforcement agent observes network state to schedule multiple demands per window; reports above 80% routed requests, polynomial time; no baseline comparison stated."
+131,B,B,no,none,Quantum reinforcement learning for resource allocation in vehicular edge computing secured by QKD; B not X because allocation involves key generation rate.
+132,A,A;B;C,yes,mixed,"MILP and DQN, PPO, SAC schedulers for concurrent purification requests; RL beats MILP by up to 6% success; MILP wins fairness and pair consumption."
+133,X,,no,none,Quantum-empowered reinforcement learning for task offloading in mobile edge computing; not quantum-network routing or allocation.
+134,B,B;C,yes,mixed,"QPLAN combines multi-agent DRL with an ILP solver warm-start for network planning; near-optimal, better scalability; B because planning, not online routing."
+135,A,A;B;C,yes,wins,"QuRA: deep Q-learning picks request then route hop by hop; reports up to 90% success, 79% execution-time gains; names shortest-path and LP as prior approaches."
+136,B,B,no,none,Reinforcement learning for data-aggregation scheduling using local network information; says it maximizes throughput; no comparator stated.
+137,B,B,no,wins,"Genetic-algorithm and DRL solvers for entanglement resource allocation both beat static heuristics, DRL best; B because no exact reference or explicit competing customers."
+138,A,A;B,no,none,QoS-aware RL routing under bursty Erlang and ON/OFF traffic with priorities and deadlines; compared with DQRA and Proactive RL baselines only.
+139,A,A;B;G,no,wins,"Offline RL decision transformer with graph attention schedules end-to-end requests; on NetSquid, four topologies, beats a rule-based method and an offline RL baseline."
+140,B,B,no,wins,Actor-critic routing and scheduling with Bi-LSTM fidelity prediction; reports gains over classical HWFR and DMPQS; B because competing customers and exact reference not explicit.
+141,B,A;B,no,none,"Proposes QuDQN, a DQN-based adaptive entanglement routing framework considering fidelity, capacity and request demands; abstract reports no results."
+142,A,A;B,no,wins,MDP with double DQN and message-passing networks for simultaneous entanglement requests; 100% success at up to 71% lower link probability than heuristics; LLM heuristic similar.
+143,B,A;B,no,none,"Zenodo copy of the id 142 abstract, truncated before results, with an appended author and platform line; B because no result is stated."
+144,B,B,no,none,Proposes a memory system with RL job scheduling and decoherence control; states a polynomial-time fidelity formulation; no comparator named.
+145,B,B;C,no,none,"Survey of entanglement routing, QKD and qubit management covering integer programming and reinforcement learning approaches."
+146,B,B;G,no,none,QTest simulation testbed with DRL circuit partitioning and network scheduling; reports GPU runtime speedups; validation concerns runtime only.
+147,B,B,no,wins,QESDRO combines quantum-inspired evolutionary optimization with DRL for routing and allocation; reports reliability and latency gains over conventional optimization approaches.
+148,B,A;B,no,none,"Promotional restatement of the id 142 study, truncated before results, with appended author and platform line; B because no result is stated."
+149,B,B,no,none,Q-MESH UAV architecture for QKD networks with RL-based resource allocation; reports higher key rates than flat topologies.
+150,X,,no,none,Cloud-native topological quantum computing framework over photonic networks with analytic error modelling; not routing or allocation; abstract carries reference-list text.
+151,B,C,yes,none,"Optimal remote entanglement distribution protocols via linear programs and a closed-form maximum rate for homogeneous chains; B because single pair, no competing requests."
+152,A,A;C,unclear,none,Formulates multi-pair entanglement routing as two sequential integer programs maximizing served pairs and throughput; algorithms with analysed performance bounds outperform existing solutions.
+153,A,A;C,unclear,none,"Journal version of id 152 content: two sequential integer programs for multi-pair routing, algorithms with performance bounds, outperforming existing solutions."
+154,B,C,yes,none,"MILP for multipartite GHZ routing with probabilistic operations, proved NP-hard, heuristic for large scale; B because one multiparty request, not competing customers."
+155,B,C,yes,none,"MILP model maximizing success probability of GHZ distribution to requesting users; B because one multiparty request, not competing customers."
+156,B,C,yes,none,Conference version of id 151 content: LP-based optimal entanglement distribution and closed-form chain rate; B because single pair.
+157,A,A;C;G,yes,none,ILP maximizing number of routed demands under fidelity; two relaxation algorithms with provable approximation ratios and a path-length heuristic; tested on a simulator.
+158,B,A;C,unclear,none,Mixed-integer program plus genetic heuristic for joint tree selection and rate allocation across user groups; B because multipartite and no results reported.
+159,B,A;C,yes,none,"ILP for optimal satellite-to-ground transmission scheduling across ground-station pairs, offered as a benchmark tool; B because satellite downlink setting."
+160,B,C,yes,none,"Dynamic satellite network converted to a static logical graph; greedy algorithm evaluated against an ILP optimal baseline; B because satellite setting, competition not explicit."
+161,B,C,unclear,none,"MILP for joint path selection and generation rates in satellite-aerial-terrestrial networks, solved by Benders decomposition; B because no comparator stated."
+162,A,A;C,yes,none,ILP and heuristic minimizing Bell pairs needed per adjacent pair under incoming requests; heuristic reported comparable to the optimal solution in all cases.
+163,B,C,unclear,none,Online entanglement routing combining game-theoretic analysis with LP primal-dual; beats baselines by up to 90%; B because competing customers and baselines not specified.
+164,B,A;C,unclear,none,ILP with relaxation and rounding for joint routing and photon-source assignment across SD pairs with fairness; B because focus is source assignment and optical switching.
+165,A,A;C,yes,none,Linear program maximizing throughput across user pairs with fairness constraints for flow-multiplexed distribution; reports higher throughput than existing schemes.
+166,B,C,yes,none,"Dynamic LEO network model; two greedy algorithms with an ILP benchmark; B because satellite setting, competition not explicit."
+167,B,A;C,no,none,"MINLP for source placement and fair distribution plan solved by block coordinate descent; beats a baseline; B because placement focus, no exact reference."
+168,B,A;C,no,none,MINLP for source placement and equitable photon-pair scheduling; probability-based placement beats centroid placement in larger networks; B because placement focus.
+169,B,A;C,no,none,Purification-aware rate maximization over base-station associations using LP and QUBO alternating optimization; abstract reports no results; B because wireless association setting.
+170,B,C,yes,none,"Exact MILP and dynamic program for throughput in repeater chains with purification; proves feasibility bounds; B because single chains, no competing requests."
+171,B,A;C,no,none,"Wavelength allocation scheme and multi-objective LP for multi-user entanglement distribution networks; B because wavelength assignment, not routing under changing state."
+172,U,,unclear,none,No abstract in the record.
+173,B,C,unclear,none,Integer program with submodularity and a greedy algorithm for satellite-to-ground pair assignment using inter-satellite links; B because satellite setting.
+174,B,A;C,yes,none,"ILP scheduling of satellite-to-ground pair assignments with fairness and rate objectives, offered as a benchmark tool; B because satellite setting."
+175,B,C,yes,none,"ILP for link-disjoint entanglement path provisioning to survive link failure; higher survivability than baselines; B because provisioning, no competing customers stated."
+176,A,A;C,yes,none,"JTPR: time-indexed ILP jointly choosing paths, purification and timing for all requests under contention; reduces makespan 50-62% against adapted baselines."
+177,U,,unclear,none,No abstract in the record.
+178,A,A;C,unclear,none,"Path-based purification with ILP for small networks, greedy heuristic for large; Poisson request arrivals with deadlines; path-based beats link-based on blocking ratio."
+179,B,C,yes,none,"Journal version of id 175: ILP, NP-completeness proof, up to 11.8% higher survivability, maximum computation time 4.1 seconds; B because advance provisioning."
+180,A,A;C;G,yes,none,Dynamic programming and hypergraph-flow LP for purification-aware distribution across multiple demands with discretization bounds; NetSquid shows average 160% rate gain over prior approaches.
+181,A,A;C,yes,none,"Multicommodity-flow LP computing maximum total entanglement rate for multiple source-destination pairs under a fidelity constraint in polynomial time, with path extraction."
+182,B,C,yes,none,MDP theory of near-term quantum networks; memory-cutoff policy optimal for elementary links; LPs give optimal steady-state policies; B because no competing customers.
+183,B,D,no,none,Formalizes generalization for GFlowNets and designs length-generalization experiments.
+184,B,D,no,none,Theory extending GFlowNets to continuous and hybrid state spaces; strong results against non-GFlowNet baselines.
+185,B,D,no,none,"Energy-based GFlowNets for discrete probabilistic modelling, amortizing MCMC exploration."
+186,B,D,yes,none,Graph benchmark with exactly computable target distribution tests GFlowNet generalization; finds sensitivity to offline and off-policy training.
+187,A,D;F,no,wins,GFlowNet samples computation-graph schedules proportional to a proxy; conditioning on the graph generalizes to unseen problems; pure optimization baselines do worse on target.
+188,B,D,no,none,"Theoretical properties of GFlowNets including conditional variants, partition-function estimation and links to reward-maximizing policies."
+189,B,D,no,none,GFlowNets for phylogenetic inference; competitive with prior work and closer fit than variational methods.
+190,B,D,no,none,GFlowNet-based amortized clustering with order invariance; outperforms existing clustering methods.
+191,B,D,no,none,"GFlowNets learn a posterior over dropout masks; application only, no solver comparison."
+192,B,D,no,none,First data-dependent generalization bounds for GFlowNets; state-space size hurts generalization; proposes distributed training.
+193,B,D,no,none,Logit scaling speeds training of temperature-conditional GFlowNets on biological and chemical tasks.
+194,B,D,no,none,Extends GFlowNet theory to non-acyclic and continuous spaces with new losses.
+195,B,D,no,none,"GFlowNet-based explainer generates subgraphs for GNN explanations, replacing combinatorial subgraph selection."
+196,B,D,no,none,Reward-free pre-training of outcome-conditioned GFlowNets with amortized fine-tuning to new rewards.
+197,B,D,no,none,Optimal-transport path regularization for GFlowNet exploration and generalization.
+198,B,D,no,none,GFlowNet generates counterfactual subgraphs explaining GNN predictions; application only.
+199,B,D,yes,none,One conditional GFlowNet trained over a family of risk-sensitive rewards for drug design; exact errors on enumerable worlds; on-policy training can degenerate.
+200,B,D,no,none,"Evaluation strategy and training improvements for GFlowNets, including prioritized replay and guided trajectory balance."
+201,B,D,no,none,Single GFlowNet approximates the joint posterior over Bayesian network structure and parameters.
+202,B,D,no,wins,Theory and algorithms for multi-agent GFlowNets; experiments report superiority over reinforcement learning and MCMC methods.
+203,B,D,no,none,Local search with backtracking improves GFlowNet rewards on biochemical tasks.
+204,B,D;F,no,none,Adversarial GFlowNet for CVRP and TSP surpasses construction-based neural solvers; B because no classical solver comparison stated.
+205,B,D;F,no,none,"GFlowNet prior combined with ant colony search on seven combinatorial problems; abstract says promising, names no comparator."
+206,B,D,no,none,Reward-conditional GFlowNets generate diverse Pareto-optimal candidates for multi-objective optimization.
+207,B,D,no,none,Contrastive loss enabling off-policy training of continuous GFlowNets.
+208,B,D,no,none,Thesis in French on modular generalization and GFlowNet training objectives including SubTB.
+209,B,D,no,none,Reparameterized state flow lets GFlowNets learn from incomplete trajectories using intermediate energies.
+210,B,D,no,none,Thompson-sampling exploration for GFlowNets gives faster convergence than earlier off-policy strategies.
+211,A,D,yes,mixed,"Shows GFlowNets recover the exact logit route-choice distribution under link-additive costs, via equivalence with MaxEnt RL and recursive logit; eight experiments."
+212,B,D;F,no,wins,"GFlowNet for DAG task scheduling in edge systems; better trade-offs than policy-gradient RL, more robust than greedy; B because no exact reference, non-quantum setting."
+213,B,D,no,none,GFlowNet-parameterized latent graphs for diverse conditional image generation; application only.
+214,B,D,no,none,Conditional GFlowNet with LLM priors for data-pipeline construction; outperforms multi-DQN baselines; no classical solver comparison.
+215,U,,unclear,none,No abstract in the record.
+216,B,D,unclear,none,"GFlowNet samples batches for active learning in one pass per point, near-optimal on toy regression, avoiding greedy approximations."
+217,B,D,no,none,GFlowNets for lead optimization in drug design; application only.
+218,B,D,no,none,Divergence-based training objectives for GFlowNets with variance reduction; often faster convergence.
+219,A,D;F,no,none,Designs MDPs and trains conditional GFlowNets on graph combinatorial problems; reports efficient high-quality solutions; no explicit solver comparison in abstract.
+220,U,,unclear,none,No abstract in the record.
+221,B,D,no,none,Global-order GFlowNets for multi-objective optimization resolve conflicts in order-preserving training.
+222,B,D,no,none,Analyses when GFlowNets sample correctly; GNN representation limits restrict learnable distributions over graphs; proposes an assessment metric.
+223,B,D,no,none,Fine-tunes vision-language models with GFlowNets; outperforms supervised and RL fine-tuning; application only.
+224,B,D,no,none,Studies generation order in GFlowNets and proposes learning the order to improve convergence.
+225,B,D,no,none,"Streaming GFlowNets update a posterior using only new data, faster than retraining from scratch."
+226,B,D,no,none,Distils a genetic algorithm into a GFlowNet policy for sample-efficient molecular optimization.

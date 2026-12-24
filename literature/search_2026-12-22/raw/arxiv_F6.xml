@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/r59dOXXgUWtFJY3Sh941qImGMLE</id>
+  <title>arXiv Query: search_query=(abs:"neural combinatorial optimization" OR abs:"machine learning for combinatorial optimization") AND (abs:"classical solver" OR abs:"classical solvers" OR abs:"classical algorithms" OR abs:"optimality gap") AND (abs:benchmark OR abs:comparison OR abs:comparing)&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:23:55Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22neural+combinatorial+optimization%22+OR+abs:%22machine+learning+for+combinatorial+optimization%22)+AND+((abs:%22classical+solver%22+OR+(abs:%22classical+solvers%22+OR+(abs:%22classical+algorithms%22+OR+abs:%22optimality+gap%22)))+AND+(abs:benchmark+OR+(abs:comparison+OR+abs:comparing)))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.06338v1</id>
+    <title>Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable</title>
+    <updated>2026-11-11T17:53:14Z</updated>
+    <link href="https://arxiv.org/abs/2612.06338v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.06338v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, improving combinatorial optimization with machine learning has become an active area of research and experimentation. The 2-Edge-Connectivity Augmentation problem, which asks for a minimum-cost subset of candidate edges to add to a graph so that it becomes 2-edge-connected, is a fundamental NP-hard problem with important applications in network reliability and infrastructure design. In this paper, we first improve upon an existing heuristic by integrating structural reductions directly into the solving process while also significantly reducing the time complexity of the reductions. We then introduce the first machine learning approach for this problem, training a lightweight Graph Neural Network (GNN) on 30-node graphs and using its outputs to guide this improved heuristic toward better edge selections. On the unweighted instances, our improved and GNN-guided heuristic reduces the average optimality gap by 68--100\% on out-of-distribution instances of varying sizes for which optima are known, and shows similarly strong empirical improvements over greedy baselines on graphs with millions of nodes. Tests on weighted instances using the reduction-based heuristic guided by the GNN have shown comparable qualitative improvements. We also derive an unsupervised loss function for use in both learning and per-instance optimization, further improving performance. This combination of learned guidance and an improved algorithm establishes a new state-of-the-art heuristic for the 2-Edge-Connectivity Augmentation problem. These results confirm the utility of machine learning in combinatorial optimization and motivate its continued application to classical algorithms.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-11T17:53:14Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>IEEE Access, vol. 14, pp. 191145-191163, 2026</arxiv:journal_ref>
+    <author>
+      <name>Kristijan Verović</name>
+    </author>
+    <author>
+      <name>Adrian Satja Kurdija</name>
+    </author>
+    <author>
+      <name>Stjepan Požgaj</name>
+    </author>
+    <author>
+      <name>Marin Šilić</name>
+    </author>
+    <arxiv:doi>10.1109/ACCESS.2026.3758417</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ACCESS.2026.3758417" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.10794v1</id>
+    <title>Transport, Don't Generate: Deterministic Geometric Flows for Combinatorial Optimization</title>
+    <updated>2026-02-11T12:38:12Z</updated>
+    <link href="https://arxiv.org/abs/2602.10794v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10794v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in Neural Combinatorial Optimization (NCO) have been dominated by diffusion models that treat the Euclidean Traveling Salesman Problem (TSP) as a stochastic $N \times N$ heatmap generation task. In this paper, we propose CycFlow, a framework that replaces iterative edge denoising with deterministic point transport. CycFlow learns an instance-conditioned vector field that continuously transports input 2D coordinates to a canonical circular arrangement, where the optimal tour is recovered from this $2N$ dimensional representation via angular sorting. By leveraging data-dependent flow matching, we bypass the quadratic bottleneck of edge scoring in favor of linear coordinate dynamics. This paradigm shift accelerates solving speed by up to three orders of magnitude compared to state-of-the-art diffusion baselines, while maintaining competitive optimality gaps.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-11T12:38:12Z</published>
+    <arxiv:comment>Preprint. 10 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Benjy Friedmann</name>
+    </author>
+    <author>
+      <name>Nadav Dym</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.00466v1</id>
+    <title>ASP: Learn a Universal Neural Solver!</title>
+    <updated>2023-03-01T12:47:14Z</updated>
+    <link href="https://arxiv.org/abs/2303.00466v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.00466v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Applying machine learning to combinatorial optimization problems has the potential to improve both efficiency and accuracy. However, existing learning-based solvers often struggle with generalization when faced with changes in problem distributions and scales. In this paper, we propose a new approach called ASP: Adaptive Staircase Policy Space Response Oracle to address these generalization issues and learn a universal neural solver. ASP consists of two components: Distributional Exploration, which enhances the solver's ability to handle unknown distributions using Policy Space Response Oracles, and Persistent Scale Adaption, which improves scalability through curriculum learning. We have tested ASP on several challenging COPs, including the traveling salesman problem, the vehicle routing problem, and the prize collecting TSP, as well as the real-world instances from TSPLib and CVRPLib. Our results show that even with the same model size and weak training signal, ASP can help neural solvers explore and adapt to unseen distributions and varying scales, achieving superior performance. In particular, compared with the same neural solvers under a standard training pipeline, ASP produces a remarkable decrease in terms of the optimality gap with 90.9% and 47.43% on generated instances and real-world instances for TSP, and a decrease of 19% and 45.57% for CVRP.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-01T12:47:14Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Chenguang Wang</name>
+    </author>
+    <author>
+      <name>Zhouliang Yu</name>
+    </author>
+    <author>
+      <name>Stephen McAleer</name>
+    </author>
+    <author>
+      <name>Tianshu Yu</name>
+    </author>
+    <author>
+      <name>Yaodong Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.16581v1</id>
+    <title>NCO4CVRP: Neural Combinatorial Optimization for the Capacitated Vehicle Routing Problem</title>
+    <updated>2026-04-17T14:28:50Z</updated>
+    <link href="https://arxiv.org/abs/2604.16581v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.16581v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural Combinatorial Optimization (NCO) has emerged as a powerful framework for solving combinatorial optimization problems by integrating deep learning-based models. This work focuses on improving existing inference techniques to enhance solution quality and generalization. Specifically, we modify the Random Re-Construct (RRC) approach of the Light Encoder Heavy Decoder (LEHD) model by incorporating Simulated Annealing (SA). Unlike the conventional RRC, which greedily replaces suboptimal segments, our SA-based modification introduces a probabilistic acceptance mechanism that allows the model to escape local optima and explore a more diverse solution space. Additionally, we enhance the Policy Optimization with Multiple Optima (POMO) approach by integrating Beam Search, enabling systematic exploration of multiple promising solutions while maintaining diversity in the search space. We further investigate different inference strategies, including Softmax Sampling, Greedy, Gumbel-Softmax, and Epsilon-Greedy, analyzing their impact on solution quality. Furthermore, we explore instance augmentation techniques, such as horizontal and vertical flipping and rotation-based augmentations, to improve model generalization across different CVRP instances. Our extensive experiments demonstrate that these modifications significantly reduce the optimality gap across various Capacitated Vehicle Routing Problem (CVRP) benchmarks, with Beam Search and SA-based RRC consistently yielding superior performance. By refining inference techniques and leveraging enhanced search strategies, our work contributes to the broader applicability of NCO models in real-world combinatorial optimization tasks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T14:28:50Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mahir Labib Dihan</name>
+    </author>
+    <author>
+      <name>Md. Ashrafur Rahman Khan</name>
+    </author>
+    <author>
+      <name>Wasif Jalal</name>
+    </author>
+    <author>
+      <name>Md. Roqunuzzaman Sojib</name>
+    </author>
+    <author>
+      <name>Mashroor Hasan Bhuiyan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.11187v1</id>
+    <title>Deep Learning--Accelerated Multi-Start Large Neighborhood Search for Real-time Freight Bundling</title>
+    <updated>2025-12-12T00:29:37Z</updated>
+    <link href="https://arxiv.org/abs/2512.11187v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.11187v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Online Freight Exchange Systems (OFEX) play a crucial role in modern freight logistics by facilitating real-time matching between shippers and carrier. However, efficient combinatorial bundling of transporation jobs remains a bottleneck. We model the OFEX combinatorial bundling problem as a multi-commodity one-to-one pickup-and-delivery selective traveling salesperson problem (m1-PDSTSP), which optimizes revenue-driven freight bundling under capacity, precedence, and route-length constraints. The key challenge is to couple combinatorial bundle selection with pickup-and-delivery routing under sub-second latency. We propose a learning--accelerated hybrid search pipeline that pairs a Transformer Neural Network-based constructive policy with an innovative Multi-Start Large Neighborhood Search (MSLNS) metaheuristic within a rolling-horizon scheme in which the platform repeatedly freezes the current marketplace into a static snapshot and solves it under a short time budget. This pairing leverages the low-latency, high-quality inference of the learning-based constructor alongside the robustness of improvement search; the multi-start design and plausible seeds help LNS to explore the solution space more efficiently. Across benchmarks, our method outperforms state-of-the-art neural combinatorial optimization and metaheuristic baselines in solution quality with comparable time, achieving an optimality gap of less than 2\% in total revenue relative to the best available exact baseline method. To our knowledge, this is the first work to establish that a Deep Neural Network-based constructor can reliably provide high-quality seeds for (multi-start) improvement heuristics, with applicability beyond the \textit{m1-PDSTSP} to a broad class of selective traveling salesperson problems and pickup and delivery problems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-12T00:29:37Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Haohui Zhang</name>
+    </author>
+    <author>
+      <name>Wouter van Heeswijk</name>
+    </author>
+    <author>
+      <name>Xinyu Hu</name>
+    </author>
+    <author>
+      <name>Neil Yorke-Smith</name>
+    </author>
+    <author>
+      <name>Martijn Mes</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.16011v3</id>
+    <title>POMO: Policy Optimization with Multiple Optima for Reinforcement Learning</title>
+    <updated>2021-07-13T05:20:17Z</updated>
+    <link href="https://arxiv.org/abs/2010.16011v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.16011v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In neural combinatorial optimization (CO), reinforcement learning (RL) can turn a deep neural net into a fast, powerful heuristic solver of NP-hard problems. This approach has a great potential in practical applications because it allows near-optimal solutions to be found without expert guides armed with substantial domain knowledge. We introduce Policy Optimization with Multiple Optima (POMO), an end-to-end approach for building such a heuristic solver. POMO is applicable to a wide range of CO problems. It is designed to exploit the symmetries in the representation of a CO solution. POMO uses a modified REINFORCE algorithm that forces diverse rollouts towards all optimal solutions. Empirically, the low-variance baseline of POMO makes RL training fast and stable, and it is more resistant to local minima compared to previous approaches. We also introduce a new augmentation-based inference method, which accompanies POMO nicely. We demonstrate the effectiveness of POMO by solving three popular NP-hard problems, namely, traveling salesman (TSP), capacitated vehicle routing (CVRP), and 0-1 knapsack (KP). For all three, our solver based on POMO shows a significant improvement in performance over all recent learned heuristics. In particular, we achieve the optimality gap of 0.14% with TSP100 while reducing inference time by more than an order of magnitude.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-30T00:57:50Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yeong-Dae Kwon</name>
+    </author>
+    <author>
+      <name>Jinho Choo</name>
+    </author>
+    <author>
+      <name>Byoungjip Kim</name>
+    </author>
+    <author>
+      <name>Iljoo Yoon</name>
+    </author>
+    <author>
+      <name>Youngjune Gwon</name>
+    </author>
+    <author>
+      <name>Seungjai Min</name>
+    </author>
+  </entry>
+</feed>

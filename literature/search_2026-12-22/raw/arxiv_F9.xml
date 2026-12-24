@@ -1,0 +1,778 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DRBElgDTIOkbfHCU9yl3fAdWiZk</id>
+  <title>arXiv Query: search_query=(abs:"quantum network simulator" OR abs:"quantum network simulators" OR abs:NetSquid OR abs:QuISP OR abs:"simulator of quantum network communication") AND (abs:validation OR abs:"cross-validation" OR abs:benchmark OR abs:concurrent OR abs:"multiple requests")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:24:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22quantum+network+simulator%22+OR+(abs:%22quantum+network+simulators%22+OR+(abs:NetSquid+OR+(abs:QuISP+OR+abs:%22simulator+of+quantum+network+communication%22))))+AND+(abs:validation+OR+(abs:%22cross-validation%22+OR+(abs:benchmark+OR+(abs:concurrent+OR+abs:%22multiple+requests%22))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>27</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2504.01290v1</id>
+    <title>Cross-Validating Quantum Network Simulators</title>
+    <updated>2025-04-02T01:48:37Z</updated>
+    <link href="https://arxiv.org/abs/2504.01290v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.01290v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a first cross-validation of two open-source quantum network simulators, QuISP and SeQUeNCe, focusing on basic networking tasks to ensure consistency and accuracy in simulation outputs. Despite very similar design objectives of both simulators, their differing underlying assumptions can lead to variations in simulation results. We highlight the discrepancies in how the two simulators handle connections, internal network node processing time, and classical communication, resulting in significant differences in the time required to perform basic network tasks such as elementary link generation and entanglement swapping. We devise common ground scenarios to compare both the time to complete resource distribution and the fidelity of the distributed resources. Our findings indicate that while the simulators differ in the time required to complete network tasks, a constant factor difference attributable to their respective connection models, they agree on the fidelity of the distributed resources under identical error parameters. This work demonstrates a crucial first step towards enhancing the reliability and reproducibility of quantum network simulations, as well as leading to full protocol development. Furthermore, our benchmarking methodology establishes a foundational set of tasks for the cross-validation of simulators to study future quantum networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-02T01:48:37Z</published>
+    <arxiv:comment>Accepted by The First Workshop on Quantum Networked Applications and Protocols (QuNAP) 2025, 6 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>IEEE INFOCOM 2025 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS), pp. 1-6</arxiv:journal_ref>
+    <author>
+      <name>Joaquin Chung</name>
+    </author>
+    <author>
+      <name>Michal Hajdušek</name>
+    </author>
+    <author>
+      <name>Naphan Benchasattabuse</name>
+    </author>
+    <author>
+      <name>Alexander Kolar</name>
+    </author>
+    <author>
+      <name>Ansh Singal</name>
+    </author>
+    <author>
+      <name>Kento Samuel Soon</name>
+    </author>
+    <author>
+      <name>Kentaro Teramoto</name>
+    </author>
+    <author>
+      <name>Allen Zang</name>
+    </author>
+    <author>
+      <name>Raj Kettimuthu</name>
+    </author>
+    <author>
+      <name>Rodney Van Meter</name>
+    </author>
+    <arxiv:doi>10.1109/INFOCOMWKSHPS65812.2025.11152951</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/INFOCOMWKSHPS65812.2025.11152951" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.09322v1</id>
+    <title>Cross-Validation of Open-Source Quantum Network Simulators</title>
+    <updated>2026-10-07T02:28:56Z</updated>
+    <link href="https://arxiv.org/abs/2610.09322v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.09322v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a comparative analysis of two open-source quantum network simulators, QuISP and SeQUeNCe, focusing on cross-validation of basic networking tasks to ensure consistency and accuracy in simulation outputs. Although both simulators are designed to study quantum network management policies and their dynamics under complex noise models, their differing underlying assumptions can lead to variations in simulation results. We highlight the discrepancies in how the two simulators handle connections, internal network node processing time, and classical communication, resulting in significant quantitative and qualitative differences in the time required to perform basic network tasks such as entanglement generation, purification, and swapping. We simulate common scenarios between the simulators to compare both the latency of resource distribution and the fidelity of the distributed resources. Our findings indicate that while the simulators differ in the time required to complete network tasks---a constant factor difference attributable to their respective connection models---they agree on the fidelity of the distributed resources under identical error parameters. This work demonstrates a crucial first step towards enhancing the reliability and reproducibility of quantum network simulations, as well as leading to full protocol development. Furthermore, our benchmarking methodology establishes a foundational set of tasks for the cross-validation of simulators to study future quantum networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-07T02:28:56Z</published>
+    <arxiv:comment>18 pages, 9 figures, journal, 1 appendix</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Joaquin Chung</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>University of Chicago</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Michal Hajdušek</name>
+      <arxiv:affiliation>Keio University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Naphan Benchasattabuse</name>
+      <arxiv:affiliation>Keio University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Robert J. Hayek</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>Northwestern University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexander Kolar</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>University of Chicago</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ansh Singal</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>Northwestern University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kento Samuel Soon</name>
+      <arxiv:affiliation>Keio University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kentaro Teramoto</name>
+      <arxiv:affiliation>Mercari Inc</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Allen Zang</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>University of Chicago</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Caitao Zhan</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Raj Kettimuthu</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>University of Chicago</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rodney Van Meter</name>
+      <arxiv:affiliation>Keio University</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.11606v1</id>
+    <title>Connecting Quantum Cities: Simulation of a Satellite-Based Quantum Network</title>
+    <updated>2023-07-21T14:22:29Z</updated>
+    <link href="https://arxiv.org/abs/2307.11606v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.11606v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present and analyse an architecture for a European-scale quantum network using satellite links to connect Quantum Cities, which are metropolitan quantum networks with minimal hardware requirements for the end users. Using NetSquid, a quantum network simulation tool based on discrete events, we assess and benchmark the performance of such a network linking distant locations in Europe in terms of quantum key distribution rates, considering realistic parameters for currently available or near-term technology. Our results highlight the key parameters and the limits of current satellite quantum communication links and can be used to assist the design of future missions. We also discuss the possibility of using high-altitude balloons as an alternative to satellites.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-21T14:22:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>New J. Phys. 26, 073015 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Raja Yehia</name>
+    </author>
+    <author>
+      <name>Matteo Schiavon</name>
+    </author>
+    <author>
+      <name>Valentina Marulanda Acosta</name>
+    </author>
+    <author>
+      <name>Tim Coopmans</name>
+    </author>
+    <author>
+      <name>Iordanis Kerenidis</name>
+    </author>
+    <author>
+      <name>David Elkouss</name>
+    </author>
+    <author>
+      <name>Eleni Diamanti</name>
+    </author>
+    <arxiv:doi>10.1088/1367-2630/ad5b13</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1367-2630/ad5b13" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.05854v1</id>
+    <title>Dynamic Scheduling in Fiber and Spaceborne Quantum Repeater Networks</title>
+    <updated>2025-10-07T12:23:46Z</updated>
+    <link href="https://arxiv.org/abs/2510.05854v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.05854v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of scheduling in quantum networks amounts to choosing which entanglement swapping operations to perform to better serve user demand. The choice can be carried out following a variety of criteria (e.g. ensuring all users are served equally vs. prioritizing specific critical applications, adopting heuristic or optimization-based algorithms...), requiring a method to compare different solutions and choose the most appropriate. We present a framework to mathematically formulate the scheduling problem over quantum networks and benchmark general quantum scheduling policies over arbitrary lossy quantum networks. By leveraging the framework, we apply Lyapunov drift minimization to derive a novel class of quadratic optimization based scheduling policies, which we then analyze and compare with a Max Weight inspired linear class. We then give an overview of the pre-existing fiber quantum simulation tools and report on the development of numerous extensions to QuISP, an established quantum network simulator focused on scalability and accuracy in modeling the underlying classical network infrastructure. To integrate satellite links in the discussion, we derive an analytical model for the entanglement distribution rates for satellite-to-ground and ground-satellite-ground links and discuss different quantum memory allocation policies for the dual link case. Our findings show that classical communication latency is a major limiting factor for satellite communication, and the effects of physical upper bounds such as the speed of light must be taken into account when designing quantum links, limiting the attainable rates to tens of kHz. We conclude by summarizing our findings and highlighting the challenges that still need to be overcome in order to study the quantum scheduling problem over fiber and satellite quantum networks. [Abridged abstract, see PDF for full version]</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-07T12:23:46Z</published>
+    <arxiv:comment>Paolo Fittipaldi's PhD Thesis, publicly defended on Sep 18, 2025</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Paolo Fittipaldi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.02857v1</id>
+    <title>An Extensible Quantum Network Simulator Built on ns-3: Q2NS Design and Evaluation</title>
+    <updated>2026-03-03T11:05:38Z</updated>
+    <link href="https://arxiv.org/abs/2603.02857v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.02857v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As quantum networking hardware remains costly and not yet widely accessible, simulation tools are essential for the design and evaluation of quantum network architectures and protocols. However, designing a scalable and computationally efficient quantum network simulator is intrinsically challenging: i) quantum dynamics must be emulated on classical computing platforms while capturing the stateful and non-local nature of entanglement, a quantum resource without any classical networking analog; ii) quantum networking is inherently hybrid, as protocol execution also fundamentally depends on classical signaling. This makes a tight and faithful co-simulation of quantum operations and classical message exchanges a core requirement. In this light, we present Q2NS, a modular and extensible quantum network simulator, built on top of ns-3, designed to seamlessly integrate quantum-network primitives with ns-3's established classical protocol stack. Q2NS adopts a modular architecture that decouples protocol control logic from node- and channel-level operations, enabling rapid prototyping and adaptation across heterogeneous and evolving Quantum Internet scenarios. Q2NS natively supports multiple quantum state representations through a unified interface, allowing interchangeable state-vector, density-matrix, and stabilizer backends. We validate Q2NS through realistic use-case studies and comprehensive benchmarks, demonstrating superior computational efficiency over representative state-of-the-art alternatives, while preserving modeling flexibility. Finally, we provide a dedicated visualization tool that jointly captures physical and entanglement-enabled connectivity and supports entangled-state manipulations, facilitating an intuitive interpretation of entanglement dynamics and protocol behavior. Q2NS offers a flexible, open, and scalable simulation platform for advancing Quantum Internet research.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T11:05:38Z</published>
+    <arxiv:comment>This work has been funded by the European Union under Horizon Europe ERC-CoG grant QNattyNet ("Quantum-Native Communication Networks: from Quantum Message to Quantum Functioning"), n.101169850. Details at https://qnattynet.quantuminternet.it</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Adam Pearson</name>
+    </author>
+    <author>
+      <name>Francesco Mazza</name>
+    </author>
+    <author>
+      <name>Marcello Caleffi</name>
+    </author>
+    <author>
+      <name>Angela Sara Cacciapuoti</name>
+    </author>
+    <arxiv:doi>10.1016/j.comnet.2026.112292</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.comnet.2026.112292" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.06823v1</id>
+    <title>Optimal Holding Times for Entanglement Swapping</title>
+    <updated>2026-11-04T17:32:52Z</updated>
+    <link href="https://arxiv.org/abs/2611.06823v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.06823v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We revisit the optimization of entanglement holding times in memory-based quantum repeaters for maximizing entanglement swapping throughput under different fidelity constraints - strict, probabilistic, and mean. We consider two heterogeneous quantum links that are equipped with single or multiple memories and differ in decoherence rates, memory capacities, entanglement attempt rates and success probabilities, as well as classical communication latencies. Efficient models are developed to estimate the expected entanglement throughput and the probability density functions of the conditional wait time to swap. The models are then used to satisfy different fidelity requirements by optimizing the maximum holding times for the two links. Finally, our proposed model and approach are validated with a discrete-event quantum network simulator.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-04T17:32:52Z</published>
+    <arxiv:comment>8 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Van Sy Mai</name>
+    </author>
+    <author>
+      <name>Richard J. La</name>
+    </author>
+    <author>
+      <name>Abdella Battou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.11993v1</id>
+    <title>Simulators for Quantum Network Modelling: A Comprehensive Review</title>
+    <updated>2024-08-21T21:07:46Z</updated>
+    <link href="https://arxiv.org/abs/2408.11993v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.11993v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum network research, is exploring new networking protocols, physics-based hardware and novel experiments to demonstrate how quantum distribution will work over large distances. Current work explores much of these concepts in simulations, that are developed to understand how quantum networking will be set up and researchers can experiment virtually. Exposing flaws in network designs, like unsustainable topologies, or develop protocols that efficiently utilize network resources, simulators can also help assess whether workloads are balanced across virtual machines in the network. However, much of these simulation models come without reliable verification methods, for testing performance in real deployments.
+  In this paper, we present a review of, to the best of our knowledge, currently used toolkits for modeling quantum networks. With these toolkits and standardized validation techniques, we can lay down the foundations for more accurate and reliable quantum network simulators.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-21T21:07:46Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Oceane Bel</name>
+    </author>
+    <author>
+      <name>Mariam Kiran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.18808v1</id>
+    <title>Efficient simulation of noisy entanglement generation</title>
+    <updated>2026-06-17T08:24:45Z</updated>
+    <link href="https://arxiv.org/abs/2606.18808v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.18808v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>End-to-end entanglement distribution is a key capability of upcoming quantum networks, enabling applications like distributed quantum computing, quantum sensor networks, and secure communications. Hence, its realistic and efficient simulation is crucial for quantum network design and for assessing the ability of a network to run certain applications. This work provides tools to scale-up and improve the realism of entanglement generation simulations in quantum networks. This is achieved by deriving analytical results that directly return the success probability, the output state and corresponding fidelity of a selected entanglement generation protocol, while accounting for a variety of noise sources affecting the protocol. These results are then integrated and streamlined in an upgraded version of SeQUeNCe, one of the most popular quantum network simulators. The resulting simulator features increased scalability by reducing computation time by more than 60%, while allowing for a variety of realistic noise sources, including imperfect mode matching, dark counts, and imperfect memory initialization. The simulator is also benchmarked with real experimental data and is capable of replicating the average entanglement generation time and the final state fidelity of a selected experiment. Altogether, the results can enhance current quantum network simulation capabilities towards large-scale networks, paving the way for the future quantum internet.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-17T08:24:45Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Advanced Quantum Technologies9, no. 6 (2026): e00870</arxiv:journal_ref>
+    <author>
+      <name>Lorenzo Brevi</name>
+    </author>
+    <author>
+      <name>Federico Grasselli</name>
+    </author>
+    <author>
+      <name>Alessandro Caraceni</name>
+    </author>
+    <author>
+      <name>Massimiliano Proietti</name>
+    </author>
+    <author>
+      <name>Massimiliano Dispenza</name>
+    </author>
+    <author>
+      <name>Enrico Prati</name>
+    </author>
+    <arxiv:doi>10.1002/qute.202500870</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/qute.202500870" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.11377v3</id>
+    <title>Simulation of Quantum Transduction Strategies for Quantum Networks</title>
+    <updated>2026-01-13T08:55:58Z</updated>
+    <link href="https://arxiv.org/abs/2411.11377v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.11377v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Quantum Internet would likely be composed of diverse qubit technologies that interact through a heterogeneous quantum network. Thus, quantum transduction has been identified as a key enabler of the Quantum Internet. To better study heterogeneous quantum networks, the integration of a quantum transducer component into quantum network simulators has become crucial. In this paper, we extend SeQUeNCe, an open-source, discrete-event simulator of quantum networks, with a quantum transduction component along with auxiliary hardware device models and protocols. Moreover, we explore two strategies for transmitting quantum information between superconducting nodes via optical channels, with a focus on the impact of quantum transduction on the transmission process. The performance of these strategies is analyzed and compared through simulations conducted using SeQUeNCe. Our results align with theoretical predictions, offering simulation-based validation of the strategies and providing a path to accurate, larger-scale simulations of heterogeneous quantum networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-18T08:47:11Z</published>
+    <arxiv:comment>Accepted manuscript for publication in IEEE Quantum Week. This work has been funded by the European Union under Horizon Europe ERC-CoG grant QNattyNet ("Quantum-Native Communication Networks: from Quantum Message to Quantum Functioning"), n.101169850. Details at at https://qnattynet.quantuminternet.it</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Laura d'Avossa</name>
+    </author>
+    <author>
+      <name>Caitao Zhan</name>
+    </author>
+    <author>
+      <name>Joaquin Chung</name>
+    </author>
+    <author>
+      <name>Rajkumar Kettimuthu</name>
+    </author>
+    <author>
+      <name>Angela Sara Cacciapuoti</name>
+    </author>
+    <author>
+      <name>Marcello Caleffi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.08956v1</id>
+    <title>Control Flow Adaption: An Efficient Simulation Method For Noisy Quantum Networks</title>
+    <updated>2024-12-12T05:37:55Z</updated>
+    <link href="https://arxiv.org/abs/2412.08956v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.08956v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum network research at both the software stack and hardware implementation level has become an exciting area of quantum information science. Although demonstrations of small-scale quantum networks have emerged in the past decade, quantum communication and computation hardware remain scarce resources today. As a result, the evaluation and validation of quantum network protocols primarily rely on classical simulators rather than real quantum networks. This paper introduces a novel quantum network simulation method called control flow adaptation, which enhances standard tensor network simulations. This method enables accurate and efficient simulations of many important quantum network protocols by carefully leveraging the control flow structures of them. Furthermore, we have developed a prototype quantum network simulator, qns-3, as a module for ns-3. This new module implements the control flow adaptation technique and applies it to a wide range of protocols. All related code is open-sourced. We believe the development of the control flow adaptation method and the qns-3 simulator represents a step forward in quantum network research, offering a versatile and scalable platform for testing and verifying quantum network protocols on classical computers.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-12T05:37:55Z</published>
+    <arxiv:comment>12 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Huiping Lin</name>
+    </author>
+    <author>
+      <name>Ruixuan Deng</name>
+    </author>
+    <author>
+      <name>Chris Z. Yao</name>
+    </author>
+    <author>
+      <name>Zhengfeng Ji</name>
+    </author>
+    <author>
+      <name>Mingsheng Ying</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.24437v1</id>
+    <title>Spatial Superposition as a Forwarding Primitive for Entanglement Routing</title>
+    <updated>2026-12-15T13:11:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.24437v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.24437v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement routing separates route selection, a control-plane task, from forwarding, the data-plane realization of the selected route. Conventional repeater-based forwarding provisions elementary entanglement on selected links and relies on repeater operations. This mode requires the selected route to be supported by operational capabilities for elementary-entanglement provisioning and entanglement-connection operations, which may be limiting in heterogeneous or capability-constrained quantum networks. This paper introduces spatial-superposition forwarding as a flexible data-plane primitive for implementing selected routes under such constraints. Rather than relying on homogeneous repeater capabilities at every forwarding stage, the proposed primitive uses coherent propagation through spatially superposed links, making the route itself part of the forwarding semantics. For correlated depolarizing channels, used as a quantum analogue of classical burst-error models, we analytically prove that the Bell-state fidelity of the routed entangled resource converges to unity with the number of forwarding stages at every non-zero noise level, including the zero-quantum-capacity point of the considered model. This shows that capability constraints along a route can be turned from blocking conditions into part of the forwarding mechanism itself. Simulations with the Q2NS quantum network simulator confirm rapid convergence of fidelity and concurrence, robustness to randomly heterogeneous channel parameters, and Bell-state identification from classical measurements.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-15T13:11:29Z</published>
+    <arxiv:comment>Accepted manuscript for publication in IEEE INFOCOM 2027. This work has been funded by the European Union under Horizon Europe ERC-CoG grant QNattyNet ("Quantum-Native Communication Networks: from Quantum Message to Quantum Functioning"), n.101169850. Details at https://qnattynet.quantuminternet.it</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Claudio Pellitteri</name>
+    </author>
+    <author>
+      <name>Adam Pearson</name>
+    </author>
+    <author>
+      <name>Francesco Mazza</name>
+    </author>
+    <author>
+      <name>Rajiuddin Sk</name>
+    </author>
+    <author>
+      <name>Marcello Caleffi</name>
+    </author>
+    <author>
+      <name>Angela Sara Cacciapuoti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.01165v1</id>
+    <title>A benchmarking procedure for quantum networks</title>
+    <updated>2021-03-01T18:03:54Z</updated>
+    <link href="https://arxiv.org/abs/2103.01165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.01165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose network benchmarking: a procedure to efficiently benchmark the quality of a quantum network link connecting quantum processors in a quantum network. This procedure is based on the standard randomized benchmarking protocol and provides an estimate for the fidelity of a quantum network link. We provide statistical analysis of the protocol as well as a simulated implementation inspired by NV-center systems using Netsquid, a special purpose simulator for noisy quantum networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-01T18:03:54Z</published>
+    <arxiv:comment>10 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jonas Helsen</name>
+    </author>
+    <author>
+      <name>Stephanie Wehner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.13220v2</id>
+    <title>Simulating Raman Scattering Impairments with Depolarization Noise in Quantum-Classical Links</title>
+    <updated>2025-03-18T18:25:25Z</updated>
+    <link href="https://arxiv.org/abs/2503.13220v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.13220v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We model spontaneous Raman scattering noise in polarization-encoded quantum communication channels co-propagating with classical signals using the depolarization channel. Utilizing NetSquid simulations, we validate the model against demonstrations of qubit transmission, entanglement distribution, and teleportation.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-17T14:30:01Z</published>
+    <arxiv:comment>This version has been removed by arXiv administrators as the submitter did not have the right to agree to the license at the time of submission</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jake Smith</name>
+    </author>
+    <author>
+      <name>Roberto Proietti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.12000v1</id>
+    <title>SeQUeNCe: A Customizable Discrete-Event Simulator of Quantum Networks</title>
+    <updated>2020-09-25T01:52:15Z</updated>
+    <link href="https://arxiv.org/abs/2009.12000v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.12000v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in quantum information science enabled the development of quantum communication network prototypes and created an opportunity to study full-stack quantum network architectures. This work develops SeQUeNCe, a comprehensive, customizable quantum network simulator. Our simulator consists of five modules: Hardware models, Entanglement Management protocols, Resource Management, Network Management, and Application. This framework is suitable for simulation of quantum network prototypes that capture the breadth of current and future hardware technologies and protocols. We implement a comprehensive suite of network protocols and demonstrate the use of SeQUeNCe by simulating a photonic quantum network with nine routers equipped with quantum memories. The simulation capabilities are illustrated in three use cases. We show the dependence of quantum network throughput on several key hardware parameters and study the impact of classical control message latency. We also investigate quantum memory usage efficiency in routers and demonstrate that redistributing memory according to anticipated load increases network capacity by 69.1% and throughput by 6.8%. We design SeQUeNCe to enable comparisons of alternative quantum network technologies, experiment planning, and validation and to aid with new protocol design. We are releasing SeQUeNCe as an open source tool and aim to generate community interest in extending it.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-25T01:52:15Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Science and Technology, Vol. 6. No. 4, 2021</arxiv:journal_ref>
+    <author>
+      <name>Xiaoliang Wu</name>
+    </author>
+    <author>
+      <name>Alexander Kolar</name>
+    </author>
+    <author>
+      <name>Joaquin Chung</name>
+    </author>
+    <author>
+      <name>Dong Jin</name>
+    </author>
+    <author>
+      <name>Tian Zhong</name>
+    </author>
+    <author>
+      <name>Rajkumar Kettimuthu</name>
+    </author>
+    <author>
+      <name>Martin Suchara</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ac22f6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ac22f6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.15728v1</id>
+    <title>A Modular, Topology-Aware Software Stack for Entanglement-Based Distributed Quantum Computing</title>
+    <updated>2026-09-14T15:24:47Z</updated>
+    <link href="https://arxiv.org/abs/2609.15728v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.15728v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed quantum computing (DQC) seeks to scale beyond the limits of monolithic processors by interconnecting multiple quantum processing units (QPUs) through entanglement-based links. Realizing this vision requires the co-design of hardware and software across the domains of quantum networking, compilation, and scheduling, yet existing tools remain fragmented between monolithic circuit compilers and long-distance quantum network simulators. We present an open-source, topology-informed framework for the compilation and scheduling of distributed quantum programs. Given an input circuit and a description of the target network, the framework partitions and reconstructs the circuit into a distributed program that respects the specified inter- and intra-QPU topology, covers cross-QPU operations through gate and state teleportation, and schedules the result under either deterministic or stochastic entanglement-generation models. By accepting and emitting standard OpenQASM, the framework interoperates with existing monolithic toolchains, and its standardized module interfaces allow partitioning and scheduling strategies to be interchanged and benchmarked. Using this framework, we show that the best-performing compilation strategy varies across the tested circuits and network configurations, and that both network topology and intra-QPU connectivity substantially affect the entanglement cost of execution. These findings underscore the need for a co-design approach to distributed quantum computing, which our framework is designed to support.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-14T15:24:47Z</published>
+    <arxiv:comment>20 pages, 15 figures, 5 tables. Code: https://github.com/memQGit/dqc ; archived at https://doi.org/10.5281/zenodo.22260966</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Luke Andreesen</name>
+    </author>
+    <author>
+      <name>Shobhit Gupta</name>
+    </author>
+    <author>
+      <name>Sean Sullivan</name>
+    </author>
+    <author>
+      <name>Manish Kumar Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.07589v2</id>
+    <title>Entanglement Swapping in Orbit: a Satellite Quantum Link Case Study</title>
+    <updated>2024-07-19T14:53:28Z</updated>
+    <link href="https://arxiv.org/abs/2405.07589v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.07589v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Satellite quantum communication is a promising way to build long distance quantum links, making it an essential complement to optical fiber for quantum internetworking beyond metropolitan scales. A satellite point to point optical link differs from the more common fiber links in many ways, both quantitative (higher latency, strong losses) and qualitative (nonconstant parameter values during satellite passage, intermittency of the link, impossibility to set repeaters between the satellite and the ground station). We study here the performance of a quantum link between two ground stations, using a quantum-memory-equipped satellite as a quantum repeater. In contrast with quantum key distribution satellite links, the number of available quantum memory slots m, together with the unavoidable round-trip communication latency t of at least a few milliseconds, severely reduces the effective average repetition rate to m/t -- at most a few kilohertz for foreseeable quantum memories. Our study uses two approaches, which validate each other: 1) a simple analytical model of the effective rate of the quantum link; 2) an event-based simulation using the open source Quantum Internet Simulation Package (QuISP). The important differences between satellite and fiber links led us to modify QuISP itself. This work paves the way to the study of hybrid satellite- and fiber-based quantum repeater networks interconnecting different metropolitan areas.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-13T09:52:50Z</published>
+    <arxiv:comment>7 pages, 6 figures. Accepted for presentation at the IEEE International Conference on Quantum Computing and Engineering 2024</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>2024 IEEE International Conference on Quantum Computing and Engineering (QCE), pp. 1924-1930 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Paolo Fittipaldi</name>
+    </author>
+    <author>
+      <name>Kentaro Teramoto</name>
+    </author>
+    <author>
+      <name>Naphan Benchasattabuse</name>
+    </author>
+    <author>
+      <name>Michal Hajdušek</name>
+    </author>
+    <author>
+      <name>Rodney Van Meter</name>
+    </author>
+    <author>
+      <name>Frédéric Grosshans</name>
+    </author>
+    <arxiv:doi>10.1109/QCE60285.2024.00222</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/QCE60285.2024.00222" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.11376v2</id>
+    <title>Analytical Performance Estimations for Quantum Repeater Network Scenarios</title>
+    <updated>2025-01-16T20:31:20Z</updated>
+    <link href="https://arxiv.org/abs/2407.11376v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.11376v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Quantum repeater chains will form the backbone of future quantum networks that distribute entanglement between network nodes. Therefore, it is important to understand the entanglement distribution performance of quantum repeater chains, especially their throughput and latency. By using Markov chains to model the stochastic dynamics in quantum repeater chains, we offer analytical estimations for long-run throughput and on-demand latency of continuous entanglement distribution. We first study single-link entanglement generation using general multiheralded protocols. We then model entanglement distribution with entanglement swapping over two links, using either a single- or a double-heralded entanglement generation protocol. We also demonstrate how the two-link results offer insights into the performance of general $2^k$-link nested repeater chains. Our results enrich the quantitative understanding of quantum repeater network performance, especially the dependence on system parameters. The analytical formulae themselves are valuable reference resources for the quantum networking community. They can serve as benchmarks for quantum network simulation validation or as examples of quantum network dynamics modeling using the Markov chain formalism.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-16T04:41:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>2024 IEEE International Conference on Quantum Computing and Engineering (QCE), vol. 1, pp. 1960-1966. IEEE, 2024</arxiv:journal_ref>
+    <author>
+      <name>Allen Zang</name>
+    </author>
+    <author>
+      <name>Joaquin Chung</name>
+    </author>
+    <author>
+      <name>Rajkumar Kettimuthu</name>
+    </author>
+    <author>
+      <name>Martin Suchara</name>
+    </author>
+    <author>
+      <name>Tian Zhong</name>
+    </author>
+    <arxiv:doi>10.1109/QCE60285.2024.00226</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/QCE60285.2024.00226" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.12891v1</id>
+    <title>SPARQ: Efficient Entanglement Distribution and Routing in Space-Air-Ground Quantum Networks</title>
+    <updated>2024-09-19T16:31:37Z</updated>
+    <link href="https://arxiv.org/abs/2409.12891v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.12891v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, a space-air-ground quantum (SPARQ) network is developed as a means for providing a seamless on-demand entanglement distribution. The node mobility in SPARQ poses significant challenges to entanglement routing. Existing quantum routing algorithms focus on stationary ground nodes and utilize link distance as an optimality metric, which is unrealistic for dynamic systems like SPARQ. Moreover, in contrast to the prior art that assumes homogeneous nodes, SPARQ encompasses heterogeneous nodes with different functionalities further complicates the entanglement distribution. To solve the entanglement routing problem, a deep reinforcement learning (RL) framework is proposed and trained using deep Q-network (DQN) on multiple graphs of SPARQ to account for the network dynamics. Subsequently, an entanglement distribution policy, third-party entanglement distribution (TPED), is proposed to establish entanglement between communication parties. A realistic quantum network simulator is designed for performance evaluation. Simulation results show that the TPED policy improves entanglement fidelity by 3% and reduces memory consumption by 50% compared with benchmark. The results also show that the proposed DQN algorithm improves the number of resolved teleportation requests by 39% compared with shortest path baseline and the entanglement fidelity by 2% compared with an RL algorithm that is based on long short-term memory (LSTM). It also improved entanglement fidelity by 6% and 9% compared with two state-of-the-art benchmarks. Moreover, the entanglement fidelity is improved by 15% compared with DQN trained on a snapshot of SPARQ. Additionally, SPARQ enhances the average entanglement fidelity by 23.5% compared with existing networks spanning only space and ground layers.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-19T16:31:37Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mohamed Shaban</name>
+    </author>
+    <author>
+      <name>Muhammad Ismail</name>
+    </author>
+    <author>
+      <name>Walid Saad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.12462v1</id>
+    <title>Learning Best Paths in Quantum Networks</title>
+    <updated>2025-06-14T12:01:16Z</updated>
+    <link href="https://arxiv.org/abs/2506.12462v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.12462v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks (QNs) transmit delicate quantum information across noisy quantum channels. Crucial applications, like quantum key distribution (QKD) and distributed quantum computation (DQC), rely on efficient quantum information transmission. Learning the best path between a pair of end nodes in a QN is key to enhancing such applications. This paper addresses learning the best path in a QN in the online learning setting. We explore two types of feedback: "link-level" and "path-level". Link-level feedback pertains to QNs with advanced quantum switches that enable link-level benchmarking. Path-level feedback, on the other hand, is associated with basic quantum switches that permit only path-level benchmarking. We introduce two online learning algorithms, BeQuP-Link and BeQuP-Path, to identify the best path using link-level and path-level feedback, respectively. To learn the best path, BeQuP-Link benchmarks the critical links dynamically, while BeQuP-Path relies on a subroutine, transferring path-level observations to estimate link-level parameters in a batch manner. We analyze the quantum resource complexity of these algorithms and demonstrate that both can efficiently and, with high probability, determine the best path. Finally, we perform NetSquid-based simulations and validate that both algorithms accurately and efficiently identify the best path.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-14T12:01:16Z</published>
+    <arxiv:comment>Accepted at INFOCOM 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Xuchuang Wang</name>
+    </author>
+    <author>
+      <name>Maoli Liu</name>
+    </author>
+    <author>
+      <name>Xutong Liu</name>
+    </author>
+    <author>
+      <name>Zhuohua Li</name>
+    </author>
+    <author>
+      <name>Mohammad Hajiesmaili</name>
+    </author>
+    <author>
+      <name>John C. S. Lui</name>
+    </author>
+    <author>
+      <name>Don Towsley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04767v2</id>
+    <title>Scheduling Concurrent Entanglement Requests in Quantum Networks</title>
+    <updated>2026-07-31T10:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.04767v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04767v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates resource allocation for entanglement distribution in multi-node, multi-channel quantum networks at the metropolitan scale. A multi-slot quantum network simulation framework is developed across physical and network layers, incorporating heterogeneous link characteristics, limited quantum memories, request queuing, retry mechanisms, and concurrent entanglement distribution. Based on this framework, a centralized scheduling architecture is proposed to coordinate quantum memories, communication channels, and routing paths for multiple simultaneous entanglement requests. Three classes of resource allocation strategies are evaluated: heuristic approaches, a mixed-integer linear programming (MILP) optimization method, and a Proximal Policy Optimization (PPO)-based reinforcement learning approach. The heuristic schemes reveal fundamental trade-offs between request delay and entanglement success rate: Dynamic Efficient minimizes delay, Success Enhancement improves success probability through adaptive multi-path allocation, and Static Efficient provides a balance between these objectives. The MILP approach achieves optimized resource allocation by jointly considering request handling and multi-path assignment, while the PPO-based method learns adaptive scheduling policies to improve overall performance. Simulation results demonstrate that these approaches provide different performance advantages in terms of request delay, entanglement success rate, capacity utilization, and request handling rate, highlighting the trade-offs between efficiency and reliability in metropolitan-scale quantum network scheduling.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-06T11:15:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gongyu Ni</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.09144v2</id>
+    <title>Quantum Simulation of Noisy Quantum Networks</title>
+    <updated>2025-09-29T10:02:36Z</updated>
+    <link href="https://arxiv.org/abs/2506.09144v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.09144v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Complex quantum networks are not only hard to establish, but also difficult to simulate due to the exponentially growing state space and noise-induced imperfections. In this work, we propose an alternative approach that leverage quantum computers and noisy intermediate-scale quantum (NISQ) devices as simulators for quantum networks, including noisy quantum devices, channels, and protocols. Rather than considering noise as an undesired property that needs to be mitigated, we demonstrate how imperfections in quantum hardware can be utilized to simulate real-world communication devices under realistic conditions beyond classical simulation capabilities. Our approach allows NISQ devices with modest noise to simulate devices with more significant imperfections enabling large-scale, detailed simulations of quantum networks, where exact error models can be treated. It also improves over direct implementation and benchmarking of real networks, as waiting times for information transmission, locality, and memory restrictions do not apply. This framework can offer advantages in flexibility, scalability, and precision, demonstrating that NISQ devices can serve as natural testbeds for complex quantum networks, and paving the way for more efficient quantum network simulations.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-10T18:01:10Z</published>
+    <arxiv:comment>20 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Sci. Technol. 11 035049 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Ferran Riera-Sàbat</name>
+    </author>
+    <author>
+      <name>Jorge Miguel-Ramiro</name>
+    </author>
+    <author>
+      <name>Wolfgang Dür</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ae8b1f</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ae8b1f" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.14712v3</id>
+    <title>Near-Optimal Techniques for Distributed Entanglement Generation and Purification</title>
+    <updated>2026-11-15T00:54:17Z</updated>
+    <link href="https://arxiv.org/abs/2503.14712v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.14712v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a purification-aware optimization framework for distributing high-fidelity entangled states over quantum networks. In repeater-based architectures, the framework jointly selects entanglement swapping, fusion or graph-state growth, and purification operations to maximize generation rate under a fidelity threshold. Different purification models can be incorporated through their fidelity-update, success-probability, and latency rules.
+  We introduce purification-augmented generation trees and dynamic programming (DP) algorithms for entangled-pair (EP) distribution. Hypergraph-flow linear programming (LP) formulations support level-based structures and concurrent generation across multiple trees and demands. We extend the framework to GHZ states and arbitrary graph states constructed from remote EP resources, introduce graph-state construction primitives, and derive closed-form fidelity-vector updates for GHZ fusion and purification and graph-state growth and purification. We provide optimal formulations under the adopted models, discretization, and purification bounds, together with efficient DP and LP heuristics. We bound fidelity- and rate-discretization errors and establish convergence for fixed constructions under stated regularity conditions.
+  NetSquid simulations of EP generation using our LP approach show an average 160% increase in generation rate over the compared prior approaches, with gains up to 330% in some scenarios. GHZ and graph-state simulations demonstrate the heuristics' effectiveness in balancing generation rate, output fidelity, and computational overhead.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-18T20:19:44Z</published>
+    <arxiv:comment>52 pages. Substantially expanded journal manuscript, extending the conference version in v1-v2 with arbitrary graph-state generation and purification, full fidelity-vector analysis, discretization bounds, additional proofs, and expanded evaluations. Title and author order updated</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yukun Yang</name>
+    </author>
+    <author>
+      <name>Xiaojie Fan</name>
+    </author>
+    <author>
+      <name>C. R. Ramakrishnan</name>
+    </author>
+    <author>
+      <name>Himanshu Gupta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.16373v2</id>
+    <title>Optimizing Entanglement Generation and Distribution Using Genetic Algorithms</title>
+    <updated>2020-11-02T17:18:29Z</updated>
+    <link href="https://arxiv.org/abs/2010.16373v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.16373v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-distance quantum communication via entanglement distribution is of great importance for the quantum internet. However, scaling up to such long distances has proved challenging due to the loss of photons, which grows exponentially with the distance covered. Quantum repeaters could in theory be used to extend the distances over which entanglement can be distributed, but in practice hardware quality is still lacking. Furthermore, it is generally not clear how an improvement in a certain repeater parameter, such as memory quality or attempt rate, impacts the overall network performance, rendering the path towards scalable quantum repeaters unclear. In this work we propose a methodology based on genetic algorithms and simulations of quantum repeater chains for optimization of entanglement generation and distribution. By applying it to simulations of several different repeater chains, including real-world fiber topology, we demonstrate that it can be used to answer questions such as what are the minimum viable quantum repeaters satisfying given network performance benchmarks. This methodology constitutes an invaluable tool for the development of a blueprint for a pan-European quantum internet. We have made our code, in the form of NetSquid simulations and the smart-stopos optimization tool, freely available for use either locally or on high-performance computing centers.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-30T17:09:34Z</published>
+    <arxiv:comment>Fixed typos</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>2021 Quantum Sci. Technol. 6 035007</arxiv:journal_ref>
+    <author>
+      <name>Francisco Ferreira da Silva</name>
+    </author>
+    <author>
+      <name>Ariana Torres-Knoop</name>
+    </author>
+    <author>
+      <name>Tim Coopmans</name>
+    </author>
+    <author>
+      <name>David Maier</name>
+    </author>
+    <author>
+      <name>Stephanie Wehner</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/abfc93</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/abfc93" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.02656v2</id>
+    <title>Hardware requirements for trapped-ion based verifiable blind quantum computing with a measurement-only client</title>
+    <updated>2024-09-13T10:57:00Z</updated>
+    <link href="https://arxiv.org/abs/2403.02656v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.02656v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In blind quantum computing, a user with a simple client device can perform a quantum computation on a remote quantum server such that the server cannot gain knowledge about the computation. Here, we numerically investigate hardware requirements for verifiable blind quantum computing using an ion trap as server and a distant measurement-only client. While the client has no direct access to quantum-computing resources, it can remotely execute quantum programs on the server by measuring photons emitted by the trapped ion. We introduce a numerical model for trapped-ion quantum devices in NetSquid, a discrete-event simulator for quantum networks. Using this, we determine the minimal hardware requirements on a per-parameter basis to perform the verifiable blind quantum computing protocol. We benchmark these for a five-qubit linear graph state, with which any single-qubit rotation can be performed, where client and server are separated by 50 km. Current state-of-the-art ion traps satisfy the minimal requirements on a per-parameter basis, but all current imperfections combined make it impossible to perform the blind computation securely over 50 km using existing technology. Using a genetic algorithm, we determine the set of hardware parameters that minimises the total improvements required, finding directions along which to improve hardware to reach our threshold error probability that would enable experimental demonstration. In this way, we lay a path for the near-term experimental progress required to realise the implementation of verifiable blind quantum computing over a 50 km distance.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-05T05:03:38Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Sci. Technol. 9 045031 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Janice van Dam</name>
+    </author>
+    <author>
+      <name>Guus Avis</name>
+    </author>
+    <author>
+      <name>Tzula B Propp</name>
+    </author>
+    <author>
+      <name>Francisco Ferreira da Silva</name>
+    </author>
+    <author>
+      <name>Joshua A Slater</name>
+    </author>
+    <author>
+      <name>Tracy E Northup</name>
+    </author>
+    <author>
+      <name>Stephanie Wehner</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ad6eb2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ad6eb2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.05854v1</id>
+    <title>On the Characterization of Quantum Flip Stars with Quantum Network Tomography</title>
+    <updated>2023-07-12T00:18:15Z</updated>
+    <link href="https://arxiv.org/abs/2307.05854v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.05854v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The experimental realization of quantum information systems will be difficult due to how sensitive quantum information is to noise. Overcoming this sensitivity is central to designing quantum networks capable of transmitting quantum information reliably over large distances. Moreover, the ability to characterize communication noise in quantum networks is crucial in developing network protocols capable of overcoming the effects of noise in quantum networks. In this context, quantum network tomography refers to the characterization of channel noise in a quantum network through end-to-end measurements. In this work, we propose network tomography protocols for quantum star networks formed by quantum channels characterized by a single, non-trivial Pauli operator. Our results further the end-to-end characterization of quantum bit-flip star networks by introducing tomography protocols where state distribution and measurements are designed separately. We build upon previously proposed quantum network tomography protocols, as well as provide novel methods for the unique characterization of bit-flip probabilities in stars. We introduce a theoretical benchmark based on the Quantum Fisher Information matrix to compare the efficiency of quantum network protocols. We apply our techniques to the protocols proposed, and provide an initial analysis on the potential benefits of entanglement for Quantum Network Tomography. Furthermore, we simulate the proposed protocols using NetSquid to assess the convergence properties of the estimators obtained for particular parameter regimes. Our findings show that the efficiency of protocols depend on parameter values and motivate the search for adaptive quantum network tomography protocols.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-12T00:18:15Z</published>
+    <arxiv:comment>12 pages, 3 figures. Accepted for publication in IEEE QCE23 proceedings</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Matheus Guedes de Andrade</name>
+    </author>
+    <author>
+      <name>Jake Navas</name>
+    </author>
+    <author>
+      <name>Inès Montaño</name>
+    </author>
+    <author>
+      <name>Don Towsley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.04869v1</id>
+    <title>Requirements for Teleportation in an Intercity Quantum Network</title>
+    <updated>2026-02-04T18:56:48Z</updated>
+    <link href="https://arxiv.org/abs/2602.04869v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04869v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the hardware requirements for quantum teleportation in an intercity-scale network topology consisting of two metropolitan-scale networks connected via a long-distance backbone link. Specifically, we identify the minimal improvements required beyond the state-of-the-art to achieve an end-to-end expected teleportation fidelity of $2/3$, which represents the classical limit. To this end, we formulate the hardware requirements computation as optimisation problems, where the hardware parameters representing the underlying device capabilities serve as decision variables. Assuming a simplified noise model, we derive closed-form analytical expressions for the teleportation fidelity and rate when the network is realised using heterogeneous quantum hardware, including a quantum repeater chain with a memory cut-off. Our derivations are based on events defined by the order statistics of link generation durations in both the metropolitan networks and the backbone, and the resulting expressions are validated through simulations on the NetSquid platform. The analytical expressions facilitate efficient exploration of the optimisation parameter space without resorting to computationally intensive simulations. We then apply this framework to a representative realisation in which the metropolitan nodes are based on trapped-ion processors and the backbone is composed of ensemble-based quantum memories. Our results suggest that teleportation across metropolitan distances is already achievable with state-of-the-art hardware when the data qubit is prepared after end-to-end entanglement has already been established, whereas extending teleportation to intercity scales requires additional, though plausibly achievable, improvements in hardware performance.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-04T18:56:48Z</published>
+    <arxiv:comment>72 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Soubhadra Maiti</name>
+    </author>
+    <author>
+      <name>Guus Avis</name>
+    </author>
+    <author>
+      <name>Sounak Kar</name>
+    </author>
+    <author>
+      <name>Stephanie Wehner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.38380v1</id>
+    <title>Priority-Aware Routing for Quantum Networks:Integrating Coherence-Time Constraints into Scheduling</title>
+    <updated>2026-09-29T18:36:17Z</updated>
+    <link href="https://arxiv.org/abs/2609.38380v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.38380v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks face a fundamental challenge absent in classical networks; finite memory coherence times mean that queuing delay directly degrades information quality, causing decoherence that has no classical analog. Existing routing protocols optimize for hop count or channel fidelity while treating scheduling delays as a secondary concern, leaving fidelity vulnerable to congestion-induced decoherence. We present a coherence-aware routing protocol that integrates decoherence constraints into path selection via a priority-modulated aging model derived analytically from Weighted Fair Queueing theory, where high-priority traffic receives compressed effective queue delay. We build a custom discrete-event simulator verified against NetSquid (across 104 states), and evaluate across two structurally diverse topology classes under identical physical parameters, isolating topology structure as the sole independent variable. In all experiments, our protocol is benchmarked against loss-only Dijkstra routing and FIFO scheduling as baselines. On topologies, P2 traffic achieves 96.08% fidelity under a 9x load increase with only 0.04 percentage point degradation, versus a 13.51 percentage point collapse for the loss-only baseline; P2 tail latency holds stable at 0.055 ms while Dijkstra degrades 5.5x. On Barabasi-Albert scale-free topologies, our protocol delivers a +4.12 percentage point fidelity advantage with 97.8% higher aggregate throughput at operational loads over the baseline, with a clearly characterized hub-saturation boundary at 160k QPS. FIFO scheduling provides negligible priority differentiation on both topology classes, providing strong evidence that coherence-aware routing-not scheduling alone is responsible for the observed QoS gains.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-29T18:36:17Z</published>
+    <arxiv:comment>10 pages and 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Sadhgun Ram Dasi</name>
+    </author>
+    <author>
+      <name>Aswath Babu H</name>
+    </author>
+  </entry>
+</feed>

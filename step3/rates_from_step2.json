@@ -1,0 +1,22 @@
+{
+ "_source": "sim_check/out_step2: h1r, h2r, m5r (destination application on; attenuation 3.0; 1 s; seeds 42, 43; 5 memories)",
+ "pairs": {
+  "1": [
+   553,
+   566
+  ],
+  "2": [
+   474,
+   487
+  ],
+  "3": [
+   423,
+   446
+  ]
+ },
+ "pairs_per_memory": {
+  "1": 111.9,
+  "2": 96.1,
+  "3": 86.9
+ }
+}

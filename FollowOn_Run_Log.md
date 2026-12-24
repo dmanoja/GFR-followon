@@ -1,0 +1,544 @@
+# Follow-on study: run log (dated, append-only)
+
+A follow-on to the dissertation, opened on the author's word of 22 December 2026 ("a follow on to this thesis";
+"this can be taken up, Milestone 2 submission is not a hurdle"). It is NOT part of the dissertation. It changes no
+title, scope, hypothesis or result of the thesis, and the dissertation's ruling of 21-22 November (no further
+simulation for the thesis) is untouched. The thesis logs (GFR_Run_Log.md, the chair report) carry a pointer only.
+
+Question the follow-on would study (from the extension note of 21-22 November, kept as future research): where several
+customers share links, the network state changes, and a plan is needed faster than an optimizer can give it, does a
+generative model conditioned on the network state add measurable value over a simple randomized rule, a capacity-aware
+classical optimizer, entropy-regularized reinforcement learning, and a published state-conditioned learned router?
+
+Order of work agreed: (1) read first; (2) audit the simulator; (3) exact solution and a headroom gate; (4) choose the
+problem; (5) conditional hypotheses with comparators that exist; (6) method habits from day one; (7) business strand.
+
+---
+
+2026-12-22 19:51 IST  SIMULATOR CHECK 1, PREDICTIONS (written before any run). Question from the author: can SeQUeNCe show several
+    customers competing at once?
+  What the installed source says (sequence 1.0.0, read today):
+    - network_management/rsvp.py, schedule(): a reservation books memory_size memories at an end node and twice that at a
+      relay, per memory and per time window (memory_timecard.py); it is refused only if too few memories are free in the
+      window. So admission-level competition for relay memories is implemented.
+    - network_management/reservation.py, __eq__ and __hash__: two reservations compare EQUAL when initiator, responder,
+      start time, end time, memory size, fidelity and entanglement number agree. Identity and path are NOT compared.
+    - resource_management/resource_manager.py, generate_load_rules(): a reservation's memories at a node are collected by
+      "if reservation in card.reservations", which uses that equality, and the generation rules then take the first
+      memory_size of them.
+  Inference (mine, to be tested): two requests for the SAME pair with the SAME window and size are equal, so at the shared
+    end nodes both reservations' rules are given the same first memory_size memories and the rest sit idle. That would
+    explain the record of September (run log line 177: "shared end nodes engaged only half their booked memories";
+    "exactly one reservation always wins"). Two DIFFERENT customers (different node pairs) are never equal, so the defect
+    should not touch them.
+  Test network: 8 routers, 50 memories each, attenuation 5.3 on every link. Customer 1: 0-2-3-4. Customer 2: 1-2-3-5
+    (shares relays 2 and 3 and the link 2-3 with customer 1). Second route for customer 1: 0-6-7-4 (link-disjoint).
+    Five memories per request, fidelity 0.85, window 1 s to 2 s, requests launched 50 ms apart.
+  P1  Two customers, ample relay memory: both approved; at every node the two reservations' rules name disjoint memories.
+  P2  Two customers, relays 2 and 3 cut to 15 memories: the first is approved (needs 10), the second is REJECTED (needs
+      10, 5 free), and its bookings are released.
+  P3  Same pair, two disjoint routes, identical requests: both approved, 10 memories booked at each end node, and both
+      reservations' generation rules name the SAME five memories at nodes 0 and 4.
+  P4  As P3 but the second request ends 1,000 ps earlier: the rules name disjoint memories at nodes 0 and 4.
+  P5  Full 1 s episodes, two customers, ample memory: both customers deliver in most episodes, at rates of the same order
+      as when each runs alone. Not expected to be identical seed for seed, because they share the link 2-3 and its
+      midpoint station. I am NOT certain the shared link behaves; this is the part of the test that could fail.
+  P6  Full episodes of case P4: both routes deliver for the same pair. Less certain than P5 (the application layer maps
+      memories to reservations and has not been read in full).
+
+2026-12-22 20:04 IST  SIMULATOR CHECK 1, INSPECTION RESULTS (sim_check/contention_check.py, mode "inspect", seed 42, about 2 CPU-seconds
+    each; files sim_check/out/*_inspect_seed42.json).
+  P1 HELD. Two customers, ample memory: both approved. Relays 2 and 3 each hold memories 0-9 for customer 1 and 10-19 for
+     customer 2; the rules of each reservation name only its own memories.
+  P2 HELD. Relays cut to 15 memories: customer 1 approved, customer 2 REJECTED; no booking of customer 2 remains at any node.
+  P3 HELD. Same pair, identical requests: both approved; end nodes 0 and 4 book memories 0-4 and 5-9, but the generation
+     rules of BOTH reservations name memories 0-4. Memories 5-9 have no generation rule. (Detail I had not predicted: the
+     second reservation's swap and purification rules name all ten memories.)
+  P4 HELD. Second request ends 1,000 ps earlier: the two reservations' rules name disjoint memories (0-4 and 5-9).
+  So: admission-level competition between different customers works as the source says; the September limitation is the
+    equality test in Reservation, and it applies only to identical requests for the same pair.
+  P5 and P6 (full 1 s episodes: do both customers actually deliver?) launched in the background, 20 episodes, seeds 42-45.
+    Results to be appended when they finish.
+
+2026-12-22 20:04 IST  STEP 1 (READ FIRST), DAY 1.
+  Search. literature/search_2026-12-22/run_search.py: ten new strings (F1-F10) aimed at the follow-on question, on
+    OpenAlex (title and abstract, from 2018) and arXiv (abstract). String F9 was first run with the bare word SeQUeNCe,
+    which the indexes read as "sequence" (143,879 and 17,566 hits); those rows were discarded and the string rerun
+    without it. 884 records retrieved, 677 unique by title, 101 of them already in the search of 28 November, 642 with
+    an abstract. Known papers recovered: Chakraborty 2020, Shi and Qian 2020, RELiQ, Rode, Ni, Teal, Tiapkin, Wu.
+    NOT recovered: Mishra and Cheong 2026; so recall is incomplete.
+  Screening. Protocol fixed first (search_2026-12-22/screening/protocol.md). Six AI reader agents, abstracts only, no
+    human check: A (bears on the design) 66, B (context) 413, X (not relevant) 163, U (no abstract) 35. Merged file
+    search_2026-12-22/abstract_screened.csv. Of the 66 class A records 42 were not in the November set.
+    No record combines a generative model with quantum-network routing or allocation (one keyword hit, class X).
+  Reading. Twelve papers read by AI reader agents from arXiv HTML (first part verbatim, the rest by machine summary,
+    marked [S]); two pages refused automated access; notes in literature/reading_notes_2026-12-22.md.
+  What the reading changes, in one line each (the assistant's reading, unverified by the author):
+    - The multi-customer setting has an exact fluid formulation (Chakraborty 2020), a per-slot integer program with a
+      learned comparator (Ni and Ho 2026, two preprints) and a decentralized learned router (RELiQ).
+    - The published case for a learned allocator is speed at scale against the exact optimum (Teal: the solver needs
+      5.5 hours at about 1,700 nodes). At 30 nodes the integer program is reported at 167 ms [S].
+    - Where a learner is reported above an integer program (Ni and Ho, purification), the program ignores the chance that
+      a scheduled path fails and plans one slot at a time [S]. Headroom, if any, is in stochastic outcomes and
+      look-ahead, not in search.
+    - Learned against strong classical solvers on solution quality: the classical solver wins in every paper read.
+    - RELiQ: the DOI carries 2025; the journal reference on arXiv gives volume 74 (2026). Year to be checked at the
+      publisher before citing.
+  Still the author's: subscription databases; the paywalled papers; reading the papers.
+
+2026-12-22 20:18 IST  SIMULATOR CHECK 1, FULL EPISODES, INTERIM: THE TEST AS DESIGNED CANNOT ANSWER P5.
+  The eight solo episodes are in (sim_check/out/solo1_full_seed42-45.json, solo2_full_seed42-45.json; 1,095 to 1,174
+    CPU-seconds each). Every one was approved, every booked memory was engaged at 0.5 s, and NONE delivered a pair
+    (0 of 8). I had assumed without checking that a three-hop route with five memories and link attenuation 5.3 would
+    deliver within one second. It does not. With no deliveries alone, "do both deliver together" cannot be compared.
+    This is a fault in my design, not a finding about the simulator. The twelve joint episodes still running will be
+    recorded when they finish but are not expected to be informative on delivery.
+  REDESIGN, PREDICTIONS WRITTEN BEFORE THE RUN. Same network, routes, five memories and window; link attenuation 3.0,
+    which the stored calibration (src/surrogate.py, CAL_ATTEN/CAL_SUCCESS) maps to link success 1.00. Cases solo1,
+    solo2, two_ample, same_ident, same_offset; seeds 42 and 43; ten episodes.
+    R1  Solo: each customer delivers at least one pair in both seeds.
+    R2  Two customers together: both deliver in both seeds; pairs per customer within about a factor of two of solo.
+        Still the prediction that could fail (shared link 2-3).
+    R3  Same pair, identical requests: the pairs delivered in total are about those of ONE route alone.
+    R4  Same pair, second request 1,000 ps shorter: both routes deliver; total pairs clearly above solo1.
+
+2026-12-22 20:33 IST STEP 1, SECOND PASS COMPLETE: THE TWELVE PAPERS READ IN FULL BY THE ASSISTANT.
+What was done. Each of the twelve papers was opened as its arXiv HTML page in the built-in browser and read end to
+end by the assistant, with no reader agent and no machine summary. Reference lists were not read; figures by caption
+only; proofs read, not re-derived. Nothing was downloaded. A verified note was written per paper as it was finished,
+with corrections against the first-pass (agent) notes marked CORRECTION.
+File. literature/reading_notes_verified_2026-12-22.md (notes 1 to 12 and a closing synthesis). The first-pass file
+literature/reading_notes_2026-12-22.md is kept unchanged for comparison.
+Corrections to my earlier statements. (1) "The classical solver wins on quality in every paper" was too strong: in
+both Ni and Ho papers the learned agents are level or ahead on served requests, because the integer program was not
+given the success probability. (2) "The GFlowNet is worse than greedy" (Wu et al.) should read 7 settings lower and
+7 higher, by my count from their Table 2. (3) Chung et al.: fidelity agreement holds for long-lived memories only.
+(4) Kim et al.: the GFlowNet result reverses without local search. (5) Matovic: 14 of 15 matched, not all.
+(6) Zhang, Rainone et al.: the GFlowNet is not best on the training objective; it wins on the re-scored target.
+Main reading result. In these twelve papers no learned method beats an exact or near-exact classical method on the
+objective both were given. Learned methods win on speed at scale, on robustness when the training objective is an
+imperfect stand-in, when one model serves many contexts, and when the reward is a whole-object quantity at very
+large size. The static multi-customer quantum problem has a linear-program reference (Chakraborty et al. 2020).
+Open citation checks. RELiQ year; venues of papers 6, 7, 8, 12; Chung et al. DOI; and a name discrepancy: pages of
+2023 and 2025 print "Malkin et al., 2022" for trajectory balance, pages dated Aug and Dec 2026 print "Whitammer".
+Reason unknown; not investigated.
+Limits. An AI reading; four listed papers unread; Scopus, Web of Science, IEEE Xplore not searched; no reference
+list followed.
+
+2026-12-22 20:33 IST SIMULATOR CHECK 1, REDESIGN, INTERIM: R1 HELD.
+Files: sim_check/out/solo1_att3_full_seed42.json, solo1_att3_full_seed43.json, solo2_att3_full_seed42.json,
+solo2_att3_full_seed43.json. At attenuation 3.0 a single customer alone delivered 71, 71, 70 and 67 pairs in one
+simulated second (routes 0-2-3-4 and 1-2-3-5), mean fidelity 0.8757 in all four, 430 to 470 CPU-seconds each.
+Prediction R1 (a solo route delivers at least one pair on both seeds) HELD. R2, R3, R4 and the original P5, P6 are
+not yet answerable: the joint episodes (two_ample, same_ident, same_offset) were still running at this time.
+
+2026-12-22 20:46 IST SIMULATOR CHECK 1, REDESIGN RESULTS: R1 TO R4 ALL HELD (attenuation 3.0, seeds 42 and 43).
+Files: sim_check/out/*_att3_full_seed42.json and *_att3_full_seed43.json (ten episodes, one simulated second each,
+5 memories per end node, 50 per relay, 430 to 967 CPU-seconds each). Mean fidelity 0.8757 in every delivering case.
+  Case                                   seed 42            seed 43
+  solo1  (0-2-3-4 alone)                 71                 71
+  solo2  (1-2-3-5 alone)                 70                 67
+  two_ample (both, sharing relays 2, 3)  67 and 66          69 and 68
+  same_ident (0-2-3-4 and 0-6-7-4,       64 and 0           62 and 0
+              identical requests)
+  same_offset (same, second request      71 and 67          71 and 63
+              1,000 ps shorter)
+R1 HELD: every solo run delivered.
+R2 HELD: two different customers sharing two relays both delivered, each within 6% of its solo count (67/71, 66/70,
+  69/71; 68 against 67 solo). Relay memory was ample (50), so this shows coexistence, not scarcity.
+R3 HELD: with identical requests for one pair the second route delivered nothing and the total (64, 62) was no more
+  than one route alone (71). At the end nodes the second request's rules were loaded on all ten memories while the
+  first held five of them (rule_memories in the JSON), which is the Reservation-equality behaviour read from source.
+R4 HELD: shortening the second request by 1,000 ps gave it its own five memories and both routes delivered
+  (138 and 134 in total against 71 alone).
+Original P5 and P6 (attenuation 5.3) remain unanswerable: solo runs delivered nothing there, and the two joint runs
+  finished so far at 5.3 (two_ample_full_seed42.json, two_ample_full_seed43.json; about 2,650 CPU-seconds each) also
+  delivered nothing for either customer. With no deliveries there is nothing to compare. The remaining 5.3 episodes
+  are still running and are expected to add nothing; they are left to finish and will be noted, not interpreted.
+What this does and does not show. SeQUeNCe 1.0.0 can run two customers at once on shared relays and deliver for both,
+and two routes for one customer if their requests are made distinguishable. NOT shown: delivery when relay memory is
+scarce (only the booking-level rejection was checked, by inspection); more than two customers; any network but this
+8-router one; more than two seeds; memory decay (expiry-only settings). Chung et al. (2026) did not cross-validate
+simultaneous requests, so these counts have no external check.
+
+2026-12-22 21:05 IST SIMULATOR CHECK 1, ORIGINAL BATCH AT ATTENUATION 5.3 FINISHED: P5 AND P6 NOT ANSWERABLE.
+Files: sim_check/out/{solo1,solo2,two_ample,same_ident,same_offset}_full_seed42-45.json (20 episodes, 1,095 to 2,679
+CPU-seconds each). Every request in every episode was approved. Pairs delivered across all 20 episodes: 2 in total
+(same_ident seed 42, first route, 1 pair; same_offset seed 42, second route, 1 pair); the other 18 episodes
+delivered none, including all eight solo runs and all four two_ample runs.
+Reading. Two pairs in twenty simulated seconds is too few to compare any case with any other, so predictions P5 and
+P6 as written for this setting are neither held nor contradicted; they are not answerable. The earlier statement
+that these episodes were expected to add nothing is confirmed in substance (2 pairs, not 0). The design fault was
+mine: a one-second window at a link setting where a three-hop route seldom completes. The question P5 and P6 asked is
+answered at attenuation 3.0 by R2 to R4 above. Simulator check 1 is closed; no programs from it are still running.
+
+2026-12-22 21:41 IST ANALYSIS (no simulation): HOW STEP 1 CHANGES THE APPROACH, AND WHAT THRESHOLDS ARE REALISTIC.
+Asked by the author. Sources read for the answer: the "Basis" sentences under H1 to H4 in GFR_Chapter1to3.docx
+(the 40% is "the conservative lower bound of the 40-71% gains GFlowNets have shown over reinforcement learning in
+combinatorial and sequence-design tasks (Jain et al., 2022)", "a provisional target open to revision"; the 90% is
+"a standard high-availability service-level target"); revision 7 Table 2 and Cycle 2 and 3 text; thesis run log
+lines 348 and 946; verified reading notes 5 and 12. I have not checked the 40-71% range against Jain et al.
+Recommendation given (for the follow-on only; H1 to H4 of the thesis stay as approved): replace "beat RL by 40%"
+with (a) non-inferiority to the certified optimum within 5%; (b) where a gate condition holds, a gain of at least 10%
+over the best comparator with the interval above zero (wins in the papers read were 6 to 32%, each conditional);
+(c) availability treated as a service requirement measured with no router, not as a router hypothesis. These
+figures are my proposals from other domains' results; they are to be fixed after step 3 measures the headroom and
+before any learner is trained.
+
+2026-12-22 21:55 IST STEP 2 (AUDIT AND NO-ROUTER MEASUREMENT), PREDICTIONS WRITTEN BEFORE THE RUN.
+Checked first, as the standing rule requires: the thesis record already holds (a) an exact joint linear program for
+two customers sharing relays, with a capacity threshold below which sequential admission fails (run log 20 Oct, A3;
+data/joint_dense.csv), (b) a GFlowNet against annealing under that coupling, which annealing won (20, 21 and 25 Oct),
+(c) an occupancy model of contention (contention.py, multitenant.py, lossnet.py), and (d) a gated plan for exactly
+this follow-on (GFR_Extension_Proposal_StateConditioned_GATED_2026-11-21.md, gates 1 to 3). All of (a) to (c) were
+computed on stored single-route episodes plus an occupancy layer, "a model on a model". None ran two customers in
+SeQUeNCe itself. So what is new to measure is what the simulator itself delivers per route and per memory, with and
+without a second customer, which the abstract model of step 3 needs as its inputs.
+Script: sim_check/route_capacity.py (requests fixed by hand; no router). Network, memory settings, seeding as in
+simulator check 1; attenuation 3.0; one simulated second; seeds 42 and 43; 20 episodes; outputs sim_check/out_step2/.
+  Runs.  m1, m2, m3, m8: route 0-2-3-4 with 1, 2, 3, 8 memories (5 memories already measured: 71 and 71 pairs).
+         h1, h2, h4: 5 memories on 2-3 (1 hop), 0-2-3 (2 hops), 6-0-2-3-4 (4 hops).
+         sc20, sc15: customers 0-2-3-4 and 1-2-3-5, 5 memories each, relays 2 and 3 cut to 20 and to 15 memories.
+         sp73: the same two customers with 7 and 3 memories, relays at 20.
+  Source read for S2: sequence/app/request_app.py lines 133-143: a pair is counted only if its fidelity is at least
+    the fidelity named in the request (0.85 here). src/surrogate.py: fidelity = 0.99^hops x 0.95^(hops-1).
+  S1  Delivery is proportional to memories: pairs per memory at 1, 2, 3 and 8 memories each within 20% of the
+      5-memory figure (14.2). About 70% sure; one memory may be lumpy.
+  S2  Fidelity 0.9900 at 1 hop and 0.9311 at 2 hops, to four decimals; pairs rise as hops fall (1 hop > 2 hops > 71).
+      The 4-hop route has fidelity 0.8236, below the 0.85 floor, so it is approved and delivers NO counted pair.
+  S3  Relays at 20 (exact fit): both approved, each within 10% of its solo count (71 and 70; 71 and 67).
+  S4  Relays at 15: customer 1 approved and within 10% of solo; customer 2 rejected, 0 pairs.
+  S5  Split 7 and 3: both approved; ratio of pairs between 1.75 and 3.1; total within 15% of the sc20 total.
+
+2026-12-22 21:57 IST STEP 3 (EXACT SOLUTION AND HEADROOM GATE), DESIGN, THRESHOLDS AND PREDICTIONS, WRITTEN BEFORE ANY CODE IS RUN.
+Abstract model, built to match what the simulator does (source read in simulator check 1): a request on a route
+with m memories books m memories at each end node and 2m at each relay; a node has a fixed number of memories; a
+route of more than 3 hops falls below the 0.85 fidelity floor and counts for nothing; delivery is taken as
+a_h x m pairs per second for a route of h hops, with a_h to be read from the step 2 measurements.
+Static problem. K customers (node pairs), each wanting up to 5 memories, candidate routes = all simple paths of at
+most 3 hops (at most 8, shortest first). Choose whole numbers of memories per customer and route.
+  Objective O1: total pairs per second. Objective O2: the largest achievable minimum share (each customer's rate
+  divided by what it would get alone), ties broken by total.
+  Exact method: integer linear program, scipy.optimize.milp (HiGHS), scipy 1.18.0. Linear-program relaxation as bound.
+  Simple rules, no solver: (i) first come, first served on the shortest route, all or nothing (what SeQUeNCe does);
+  (ii) the same with fall-back to the next route and to a smaller request; (iii) greedy by value per memory used
+  (for O2: give the next memory to the worst-served customer).
+  Instances: 20-node small-world and random graphs, node memories 10, 20, 50, customers 5, 10, 20, 100 instances per
+  cell, seeds fixed in the script.
+Timing. Small-world graphs of 20, 50, 100, 200, 500, 1,000 nodes, as many customers as nodes, node memories 20; time
+  for route listing plus exact solution, 5 instances per size, 60 s limit.
+Dynamic problem, tiny and exact. The 8-router network of the simulator checks. Requests arrive at random (Poisson),
+  hold 5 memories for a random time of mean 1 s, three customer classes: A = pair 0-4 with routes 0-2-3-4 and
+  0-6-7-4; B = pair 1-5 on 1-2-3-5; C = pair 2-3 on the direct link. Relays 2 and 3 have 20 memories, nodes 6 and 7
+  have 10, end nodes 10. Value of an accepted request = pairs delivered in its window. The best possible admission
+  and route policy is computed exactly (average-reward dynamic programme on the full state space). Simple rules:
+  accept whenever it fits, with either route of A tried first, and the same with a reserve of 0, 5, 10 or 15 relay
+  memories kept back from the three-hop classes (trunk reservation). Loads 0.5, 1, 2, 4, 8 times one request per
+  second per class. Holding times are assumed exponential; the simulator's window is fixed, so this is a model.
+GATE THRESHOLDS, fixed now (they restate gate 2 of the November plan with the figures given to the author today).
+  A learner is justified for a problem only if BOTH hold on it:
+   (Q) the best simple rule is at least 10% below the exact optimum (median over instances), and
+   (T) the exact method takes longer than the decision deadline. Deadline: 1 s (the service window used throughout
+       the thesis). I also report against 0.1 s (the memory coherence time used).
+  If only (Q) holds the answer is "use the exact method". If neither holds the answer is "use the simple rule".
+PREDICTIONS.
+  G1  First come, first served on the shortest route is at least 15% below the optimum (median) wherever memory
+      binds (node memories 10 or 20 with 10 or more customers). About 75% sure.
+  G2  Greedy by value per memory is within 5% of the optimum (median) in every cell for O1. About 65% sure.
+  G2b For O2 the worst-served-first rule is within 10% (median) in every cell. About 55% sure.
+  G3  Exact solution takes under 1 s (median) up to 200 nodes; the relaxation under 1 s up to 1,000. About 75% sure.
+  D1  In the dynamic problem the best simple rule is within 3% of the exact optimum at every load (about 70% sure),
+      and accepting everything that fits loses more than 5% at loads 4 and 8 (about 60% sure).
+  Overall prediction: the gate is NOT passed for the static problem at these sizes, and not passed for the tiny
+  dynamic problem. If so, the follow-on has no case for a learner at the sizes the simulator can reach.
+
+2026-12-22 21:59 IST STEP 3, CODE WRITTEN AND CHECKED; ONE ADDITION TO THE DESIGN BEFORE ANY RESULT.
+Files: step3/alloc_model.py (model, integer programs, rules), step3/mdp_dynamic.py (exact dynamic programme),
+step3/test_alloc_model.py, step3/headroom_static.py, step3/timing_scan.py, step3/dynamic_headroom.py.
+Checks passed (python test_alloc_model.py, test rates only, no measurement used): both integer programs equal
+exhaustive enumeration on 40 small instances; every rule output is feasible and never above the optimum; the
+dynamic code reproduces the Erlang B blocking formula on three single-class cases, where accept-all is optimal.
+Addition, made before running: the dynamic problem is also solved with every capacity doubled (more states), and
+the static problem is also run with customer weights 1 to 3. The thresholds and predictions above apply unchanged.
+Not yet run: headroom_static.py, timing_scan.py, dynamic_headroom.py. They need the step 2 rates.
+
+2026-12-22 22:02 IST STEP 2, INTERIM (10 of 20 episodes in), AND A SUSPECTED MEASUREMENT ARTEFACT. PREDICTION WRITTEN BEFORE THE CHECK.
+Interim, from sim_check/out_step2/*.json: 0-2-3-4 with 1, 2, 3 memories gave 17/18, 29/29, 45/42 pairs (seeds 42/43).
+The one-hop route 2-3 with 5 memories gave 50 and 49; the two-hop route 0-2-3 gave 59 and 63 (fidelity 0.9900 and
+0.9311 as predicted). The three-hop route gave 71 and 71 earlier. So FEWER pairs arrive on the shorter route.
+This contradicts the second half of prediction S2 ("pairs rise as hops fall"). The fidelity half of S2 held.
+Suspected cause, from the installed source (read today):
+  - app/request_app.py get_memory: the application at the starting node counts the pair and resets ITS memory. The
+    application at the destination resets the destination's memory. topology/node.py get_idle_memory (line 470)
+    and get_other_reservation (line 489) do nothing when a node has no application.
+  - My scripts, and the thesis script src/gfr_env_test.py (line 208, "app = InstrumentedRequestApp(src_node)"), put
+    an application on the starting node only. resource_manager.update() sends nothing to the other end.
+  - So after a pair is counted, the destination's memory still holds its half and waits for its expiry event
+    (components/memory.py _schedule_expiration: coherence time x cutoff ratio, here 0.1 s).
+  If this is right, one hop is capped at memories x window / coherence time = 5 x 1 / 0.1 = 50 pairs, which is what
+  was measured (50, 49). Longer routes can exceed 50 because the destination's memory was entangled earlier in the
+  build-up, so less of its 0.1 s remains when the pair is counted.
+CHECK: route_capacity.py --responder-app puts an application on the destination as well. Runs h1r (2-3, 5 memories)
+  and m5r (0-2-3-4, 5 memories), seeds 42 and 43, attenuation 3.0, outputs out_step2/.
+  A1  With the destination application, the one-hop count rises to more than 100 (at least double). About 85% sure.
+  A2  The three-hop count also rises, above 85 (at least 20% over 71). About 70% sure.
+  A3  With it, one hop delivers more than three hops (the ordering S2 expected). About 80% sure.
+  A4  Fidelity is unchanged (0.9900 and 0.8757).
+  If A1 fails, the cap has another cause and I do not know it.
+What this would touch, if confirmed: every ABSOLUTE delivery count from this set-up, in the follow-on and in the
+thesis runs that used gfr_env_test.py, would be set by destination expiry and not by how fast pairs can be made.
+I have not checked whether any thesis conclusion depends on it. Nothing in the thesis is changed by this entry.
+
+2026-12-22 22:15 IST STEP 2 RESULTS (20 episodes, set-up as before, no destination application) AND THE ARTEFACT CHECK (4 episodes).
+Source: sim_check/out_step2/*_seed42.json and *_seed43.json. Seeds 42 / 43. Attenuation 3.0, one-second window.
+  Route 0-2-3-4, memories 1 / 2 / 3 / 8: pairs 17/18, 29/29, 45/42, 105/106 (5 memories, earlier: 71/71).
+    Per memory: 17.5, 14.5, 14.5, 13.2 (5 memories: 14.2).
+    S1 (each within 20% of 14.2): HELD at 2, 3 and 8 memories. FAILED at 1 memory (17.5 is 23% above).
+  Hops, 5 memories: 1 hop 50/49 at fidelity 0.9900; 2 hops 59/63 at 0.9311; 4 hops approved, 0 pairs counted.
+    S2 fidelity: HELD (0.9900, 0.9311). S2 four-hop route counts nothing: HELD (0 and 0, approved both times).
+    S2 "pairs rise as hops fall": CONTRADICTED. Fewer pairs arrived on the shorter route. Cause below.
+  Two customers, relays cut to 20 memories (exact fit): 67 and 66; 69 and 68. S3 HELD (solo 71, 70, 71, 67).
+  Relays cut to 15: customer 1 approved, 71 and 71; customer 2 REJECTED, 0. S4 HELD.
+  Split 7 and 3 memories, relays 20: 92 and 42; 91 and 44 (ratios 2.19, 2.07; totals 134, 135 against 133, 137).
+    S5 HELD.
+ARTEFACT CHECK, with an application on the destination node as well (--responder-app):
+  1 hop, 5 memories: 553 and 566 pairs (was 50 and 49). 3 hops, 5 memories: 423 and 446 (was 71 and 71).
+  Fidelity unchanged (0.9900; 0.8757). A1 HELD, A2 HELD, A3 HELD, A4 HELD.
+WHAT THIS MEANS.
+  1. Without an application on the destination, the destination's memory is not released after a pair is counted.
+     It waits for its expiry (0.1 s here). The count is then set by memories x window / coherence time, not by how
+     fast pairs can be made. One hop: 5 x 1 / 0.1 = 50, measured 50 and 49. With the application: about 11 times more.
+  2. Every absolute pair count in simulator check 1 and in the 20 episodes above is this capped figure. The
+     booking results (who is approved, who is rejected, the identical-request collision) do not depend on it. The
+     two-customer comparisons were made cap against cap; they are repeated below without the cap.
+  3. The thesis runner (src/gfr_env_test.py line 208) also puts an application on the starting node only. A
+     bounded look at four stored files today (data/stage2_er20_9-11_k20_samples.csv, stage2_ws20_5-8_k20_samples.csv,
+     stage2_er20_9-11_t2-1s_samples.csv, stage2_reward_cache_er20_9-11_multiseed_samples.csv): the largest count in
+     any one-second episode is 7 pairs (means 0.6 to 2.7). The runner's default is 10 memories, so at a coherence
+     time of 0.1 s the cap would be near 100 pairs, far above 7. On that reading the thesis episodes at 0.1 s were
+     limited by how rarely pairs are made on those hard links, not by this cap. At a coherence time of 1.0 s the
+     cap would be near the number of memories, and the largest count in that file is 7, so an effect there is NOT
+     ruled out. I did not confirm the memory count those runs used and I re-ran nothing. Whether a pair arrives at
+     all in the window (the delivery figures) is not touched by the cap, because the first pair is not held back.
+     THIS IS A CHECK OWED TO THE AUTHOR, NOT A FINDING ABOUT THE THESIS.
+  4. It is a property of how the scripts set SeQUeNCe up, not a SeQUeNCe defect: the library's RequestApp expects
+     an application at both ends.
+
+2026-12-22 22:15 IST STEP 2, SECOND BATCH: THE SAME MEASUREMENTS WITH A DESTINATION APPLICATION. PREDICTIONS BEFORE THE RUN.
+Runs (seeds 42, 43; attenuation 3.0; 1 s; --responder-app): h2r 0-2-3 with 5 memories; m2r and m8r 0-2-3-4 with 2
+and 8 memories; sc20r two customers with 5 each and relays at 20; sp73r the 7 and 3 split with relays at 20.
+  B1  Two hops lands between three hops and one hop: between 435 and 560 pairs, fidelity 0.9311. About 80% sure.
+  B2  Proportional to memories: pairs per memory at 2 and at 8 memories within 20% of the 5-memory figure (86.9).
+      About 70% sure.
+  B3  Two customers at exact fit: each within 10% of the solo mean (434.5). About 75% sure.
+  B4  Split 7 and 3: ratio of pairs between 1.75 and 3.1; total within 15% of the sc20r total. About 70% sure.
+
+2026-12-22 22:27 IST STEP 3, FIRST RESULTS SEEN; AN ADDITION DESIGNED AFTER SEEING THEM (so it is POST HOC and is labelled so).
+What prompted it (out/analysis_step3.txt, first pass; timing still running): for the total-rate objective the
+best simple rule is 0 to 9.9% (median by cell) below the optimum, just under the 10% line; the linear-program bound
+is within 2.3% of the optimum in every cell; the exact integer program stopped at its 60 s limit on the first
+1,000-node instance, with an answer already within 0.75% of the bound. For the fairness objective the
+worst-served-first rule is up to 33% (median) below the optimum. So two questions were not covered by the design:
+(1) how good is the cheap route "solve the relaxation, round down, fill greedily", and (2) how long does a
+near-exact answer (within 1% of proven best) take, for both objectives, as the network grows.
+Added: alloc_model.rule_lp_round (total) and rule_lp_round_maxmin (fairness); solve_total and solve_maxmin accept a
+relative gap (scipy milp option mip_rel_gap, default 0.0001, read from its docstring today);
+headroom_static.py and timing_scan.py record the new columns. Everything is re-run with the same seeds.
+Note on "exact": the integer programs stop at HiGHS's default relative gap of 0.01%. On the 40 small test
+instances they equalled exhaustive enumeration.
+Predictions for the addition (thresholds Q and T unchanged):
+  L1  Relaxation-and-round is within 3% of the optimum (median) in every cell, total objective. About 70% sure.
+  L2  Relaxation-and-round for fairness is within 10% (median) in every cell. About 50% sure.
+  L3  The integer program with a 1% gap finishes in under 1 s (median) at 1,000 nodes, total objective. About 65%.
+  L4  The fairness programme with a 1% gap finishes in under 1 s (median) up to 200 nodes. About 60% sure.
+
+2026-12-22 22:33 IST STEP 3, ONE MORE TIMING RUN DESIGNED AFTER SEEING THE FIRST (POST HOC). PREDICTION BEFORE IT RUNS.
+Reason: in the timing scan the number of customers equals the number of nodes, so a 1,000-node network has only
+about 1,400 candidate routes. Teal's crossover came with far more demands than that. timing_scan_dense.py uses five
+customers per node (5,000 at 1,000 nodes), the relaxation, relaxation-and-round, greedy, and the integer program at
+a 1% gap with a 60 s limit. The fully proven optimum is not computed here, so gaps are against the relaxation's
+bound, which is above the optimum; the true gaps are smaller than those reported.
+  L5  Relaxation-and-round is within 2% of the bound (median) at every size, and takes under 0.1 s (median) at
+      1,000 nodes. About 70% sure.
+
+2026-12-22 22:34 IST STEP 3 RESULTS (no simulation, no learning). Files: step3/out/headroom_static.csv (3,600 instances),
+timing_scan_x1.csv, timing_scan_dense_x5.csv, dynamic_headroom.csv; tables in out/analysis_step3.txt; first-pass
+copies kept as *_firstpass.*. Rates used: step3/rates_from_step2.json (111.9, 96.1, 86.9 pairs per memory per second
+at 1, 2, 3 hops; destination application on; 5 memories; seeds 42, 43).
+Timing was taken while six simulator processes were running on the same 18-core machine; treat times as upper-ish.
+STATIC PROBLEM, TOTAL RATE (36 cells x 100 instances; gap = 1 - rule / optimum; median by cell).
+  First come, first served on the shortest route (what the simulator does): 0% where memory is ample (50 per
+    node, 5 or 10 customers), 17% to 37% where memory binds (10 or 20 per node with 10 or 20 customers).
+    G1 (at least 15% where memory binds): HELD in all 16 such cells.
+  First come, first served with fall-back: 0% to 37%.
+  Greedy by value per memory: 0% to 9.9%. G2 (within 5% in every cell): CONTRADICTED. It is 6 to 10% below the
+    optimum in 15 of 36 cells.
+  Best of the two no-solver rules, per instance: 0% to 9.93%. No cell reaches the 10% line; four are above 8.8%.
+  POST HOC rule, relaxation-and-round (a linear program of about 2 ms, round down, fill greedily): 0% to 1.3%
+    median; worst single instance 7.2%. L1 (within 3% in every cell): HELD.
+  Linear-program bound above the optimum: 0% to 2.2% (median).
+STATIC PROBLEM, FAIRNESS (largest minimum share).
+  Worst-served-first rule: median gap 0% in 24 cells, 9.6% to 33% in 12 cells; mean gap up to 45%.
+    G2b (within 10% in every cell): CONTRADICTED.
+  POST HOC relaxation-and-round for fairness: median gap 0% in every cell, mean gap 0 to 4.4%. L2: HELD.
+TIMING, customers = nodes (5 instances per size; median / max seconds).
+  Nodes 20, 50, 100, 200, 500, 1,000. Proven optimum (0.01% gap): 0.013, 0.011, 0.013, 0.36, 1.4, 49 (one of five
+    not proven inside 60 s at 1,000 nodes; one instance took 10 s at 200 nodes).
+  Within 1% of proven best: 0.013, 0.010, 0.010, 0.15, 0.06, 0.54. Relaxation-and-round: 0.002 to 0.014, at 0.5 to
+    1.1% below the optimum. Greedy: under 0.002, at 8 to 10% below.
+  G3 (proven optimum under 1 s to 200 nodes; relaxation under 1 s to 1,000): HELD on the medians.
+  L3 (1% gap under 1 s at 1,000 nodes): HELD (0.54, max 0.63).
+  L4 (fairness, 1% gap, under 1 s to 200 nodes): HELD (0.06). Note: from 200 nodes most fairness instances have
+    an optimum of zero (some customer cannot be served at all), so the fairness timing there says little.
+TIMING, five customers per node (POST HOC; gaps against the relaxation bound, so true gaps are smaller).
+  5,000 customers on 1,000 nodes, 6,921 routes: relaxation-and-round 0.12 s (median) at 1.5% below the bound;
+    listing the routes 0.28 s; integer program at 1% gap 1.4 s; greedy 9.4% below the bound.
+  L5: the 2% part HELD (0.5 to 1.6% at every size). The "under 0.1 s at 1,000 nodes" part FAILED (0.12 s).
+DYNAMIC PROBLEM (8 routers, three customer classes, exact dynamic programme, 27 and 159 states).
+  Best simple rule (keep back a fixed number of relay memories from the three-hop classes; try the route that
+    avoids the shared relays first): within 0.00% to 0.26% of the exact optimum at every load and both sizes.
+  Accepting everything that fits: 0% at loads 0.5 and 1; 4% at load 2; 13% and 17% at loads 4 and 8. With doubled
+    capacity: 0%, 0%, 0.02%, 5% and 17%.
+  D1: HELD on both parts. The reserve that is best changes with load (0, 5 or 15), so it must be looked up.
+  Caveat: 159 states is tiny. This shows the rule is near-optimal here, not that it is so on a large network.
+GATE.
+  (Q) best simple rule at least 10% below the optimum: NOT MET. Best no-solver rule 0 to 9.9%; with the
+      relaxation-and-round rule 0 to 1.3% (total) and 0% median (fairness). Dynamic: 0 to 0.26%.
+  (T) exact method slower than the 1 s deadline: MET ONLY for the fully proven optimum from about 500 nodes
+      (1.4 s) and clearly at 1,000 (49 s). NOT MET for an answer within 1% of proven best (0.54 s at 1,000 nodes),
+      nor for relaxation-and-round (0.014 s; 0.12 s with 5,000 customers). Against the stricter 0.1 s figure:
+      relaxation-and-round meets it except at 5,000 customers (0.12 s, plus 0.28 s to list routes, which can be
+      done once and stored because the network does not change).
+  VERDICT: THE GATE IS NOT PASSED. On the static multi-customer problem, at every size tested up to 1,000 nodes
+  and 5,000 customers, a linear program with rounding is within about 1.5% of the best possible in about a tenth
+  of a second. The overall prediction held. Two of my sub-predictions were wrong (G2, G2b): the plain greedy rules
+  are worse than I expected, and it is the linear program, not a rule of thumb, that closes the gap.
+  What this does NOT cover: uncertain outcomes inside the model (every route here delivers its mean rate);
+  storage decay; state that changes during the window on a network too large to enumerate; more than 1,000 nodes.
+GATE CONDITION (d), the reward that is not a sum over links. Read from src/gfr_gflownet.py log_reward and
+  src/surrogate.py surrogate_metrics: log R = alpha x c_kgr x P + beta x f(h) - gamma x (c_lat / P + c_hop x h), P
+  the product of link successes, h the hop count, and a fidelity floor that depends on h only. For a fixed h it
+  rises with P. So for each hop count only the route with the largest P matters, and the floor allows at most 3
+  hops. step3/check_reward_structure.py: a recursion that keeps the largest P per end node equals full enumeration
+  on 300 of 300 random 20-node cases (arbitrary positive parameters). Condition (d) opens no room here.
+
+2026-12-22 22:41 IST STEP 2, SECOND BATCH RESULTS (destination application on; 10 episodes; sim_check/out_step2/*r_seed4[23].json).
+Step 2 in all: 34 one-second episodes, 4.68 CPU-hours (sum of cpu_s in the result files).
+  Hops, 5 memories (seeds 42 / 43): 1 hop 553/566 at fidelity 0.9900; 2 hops 474/487 at 0.9311; 3 hops 423/446
+    at 0.8757. B1 (two hops between 435 and 560, fidelity 0.9311): HELD.
+  Route 0-2-3-4 with 2 / 5 / 8 memories: 144/143, 423/446, 715/728. Per memory 71.8, 86.9, 90.2.
+    B2 (2 and 8 memories within 20% of 86.9): HELD (17% below at 2 memories; 4% above at 8). Delivery per memory
+    is NOT constant: it rises with the number of memories and levels off.
+  Two customers, 5 memories each, relays cut to 20 (exact fit): 407 and 414; 418 and 423. Against the solo mean of
+    434.5 these are 6%, 5%, 4% and 3% lower. B3 (each within 10% of solo): HELD.
+  Split 7 and 3: 604 and 236; 616 and 230. Ratios 2.56 and 2.68; totals 840 and 846 against 821 and 841 for the
+    even split. B4: HELD.
+  FORMULA AGAINST SIMULATOR (gate condition b), on these two shared cases. The planning model of step 3 says
+    86.9 pairs per memory: 434.5 each for the even split, 608.3 and 260.7 for the 7 and 3 split, 869 in total.
+    Measured totals are 3% to 6% below the model (821, 841, 840, 846). The 3-memory customer is 9.5% and 11.8%
+    below its model figure; the 7-memory customer is within 1.3%. So the model is right about fidelity exactly
+    (0.9900, 0.9311, 0.8757, and no counted pair at 4 hops), right about totals to within about 5%, and too
+    generous to small requests (up to 17% at 2 memories).
+  Does the even split or the 7 and 3 split deliver more in total? 831 against 843 on average, a difference of
+    1.4%. With two seeds, whose totals differ by 2.4% within one setting, this is NOT distinguishable.
+  Not measured with the destination application: the rejected-customer case (a booking result, which does not
+    depend on it), the 4-hop route, more than two customers, storage decay, attenuation other than 3.0.
+
+2026-12-22 22:42 IST STEPS 4 TO 7 WRITTEN; NOTES AND INDEX WRITTEN. No run in this entry.
+  Step 4 (choose a problem): notes/Step4_Problem_Choice_2026-12-22.md. Recommendation: no learner now. Two
+    candidates left open (chance inside the window; a changing network too large to solve exactly), each with a
+    classical test that comes first. Forecast, mine: about 70% that neither gate passes. The choice is the
+    author's. The second candidate's test was NOT run today: with 5-memory requests and 20 memories per relay the
+    average-rate bound is loose for reasons of chance, so the test could only close the question, not open it.
+  Step 5 (conditional hypotheses, comparators) and step 6 (habits): protocol/FollowOn_PreSpecification_v1_2026-12-22.md
+    SHA-256 bb1149fe1b34e0bae0e133d0cd749c4da707a4e72b1d003fb839f90fd8d29621
+    Seeds: protocol/seeds.json (held-out seeds named, not generated, not run). Environment:
+    protocol/requirements_lock_2026-12-22.txt. Checksums: protocol/MANIFEST_sha256_2026-12-22.txt (this log is not
+    in the manifest because it is appended to). Sample size: planning values from step 3 give at most 12 abstract
+    instances for a 10% difference at 90% power; the simulator episode count is NOT fixed (two seeds per setting
+    are too few to estimate the spread).
+    Not done under step 6: version control (the folder is outside the repository's tracked list; no commit
+    without the author's word) and an independent check (one AI assistant wrote and checked everything).
+  Step 7 (business): notes/Step7_Business_Strand_2026-12-22.md; business/break_even.py and break_even_table.csv.
+    No price is assumed. With relax and round as the classical method the median headroom is 0% to 1.0%, so a
+    perfect learner breaks even only if its extra yearly cost is below that share of the service's revenue.
+    Draft panel questions are marked not to be used before the chair and the ethics board clear them.
+  Notes for the author: notes/FollowOn_Questions_and_Answers_2026-12-22.md (the questions asked, the 40% and 90%
+    figures, the practical numbers); notes/Step1_Literature_in_Plain_Words_2026-12-22.md (the twelve papers in
+    plain words, how they change the approach, where room is); step notes 2, 3, 4, 7; FOLLOWON_INDEX.md.
+  Tests re-run at the end: step3/test_alloc_model.py passes.
+  PREDICTION TALLY FOR TODAY'S STEPS 2 AND 3 (24 predictions, 25 outcomes): held 20 (S2 fidelity and floor, S3, S4, S5, A1 to
+    A4, B1 to B4, G1, G3, D1, overall gate, L1 to L4); part held 2 (S1: failed at 1 memory; L5: quality held,
+    time missed by 0.02 s); contradicted 3 (S2 ordering of hops, which exposed the destination fault; G2; G2b).
+    (S2 is counted twice because its two halves went different ways.)
+
+2026-12-24 11:31 IST CRITICAL REVIEW ASKED BY THE AUTHOR ("analyse all these files, notes kept critically and suggest where do we
+have scope still ... we started with unrealistic threshold values ... how else can we shape this thesis now?").
+No simulation. Two re-analyses of STORED thesis data are planned, with what I expect written first.
+  N1  Noise floor. Per-episode pair counts in data/stage2_*_samples.csv are mostly 0, 1 or 2. I expect the
+      spread of one episode to be larger than its mean (coefficient of variation above 1), so that detecting a
+      10% difference in mean key rate between two methods at 90% power would need more than 1,000 episodes per
+      arm, and a 40% difference more than 100. About 75% sure.
+  N2  Destination-application cap. I expect the stored result paths or run settings to show the memory count the
+      thesis runs used, and that at a coherence time of 0.1 s the cap is far above the counts seen. I do not have
+      a firm expectation for the 1.0 s file.
+  N3  (2026-12-24 11:34 IST, written before computing) Ceiling of the availability threshold. From the stored thesis episodes
+      (data/grid), I expect that at the 1-s window and coherence time 0.1 s the BEST single route of each node
+      pair delivers at least one pair in fewer than 90% of episodes, so that no choice among routes could have
+      met a 90% threshold there; and that at the 3-s window the best route exceeds 90%. About 60% sure of the
+      first part, 85% of the second.
+
+2026-12-24 11:41 IST RESULTS OF THE CRITICAL REVIEW (no simulation; stored thesis episodes in data/grid, 5,116 files, one script).
+  N1  MOSTLY CONTRADICTED. CV of pairs per episode at the median route: 0.95 (ws 5-8 t2 0.1), 0.73 (er 9-11 t2 1),
+      0.48 and 0.34 (3-s windows); never above 1. Episodes per arm for 10%: 921-1,889 / 234-1,116 / 270-493 /
+      206-239; for 40%: 58-119 / 15-70 / 17-31 / 13-15. "More than 1,000 for 10%" held at the median route in two
+      conditions of four; "more than 100 for 40%" in one.
+  N2  HELD. memo_size 10 in all 13 conditions. t2 0.1: cap about 100 (300 at 3 s), max count 8 (16). t2 1.0: cap
+      about 10, max 7, 6% of episodes at 5 or more.
+  N3  PART HELD. Best route at 1 s, t2 0.1: 0.80, 0.75, 1.00, 0.92, 0.90 (below 0.90 in two of five). At 3 s:
+      10/10 and 100/100.
+  Outside reading (AI, read levels in the note): Inesta et al. 2023 (optimal policy against swap-asap: under 1% on
+      3-4 nodes, 5.25% max on 5 nodes with deterministic swaps, 13.2% with probabilistic swaps); Prielinger et al.
+      2025 (memory placement in SeQUeNCe: 37.5 requests against under 25 for an even split; within 0.2 of
+      exhaustive); Zhu et al. 2026 (78.6% fidelity over 14.5 km); Jain et al. 2022 searched, no "40%" or "71%".
+  CONSEQUENCES FOR THE FOLLOW-ON. (1) The gate numbers of pre-specification v1 (10%, 1 s) were unsourced; a v2
+      should derive them from ceiling, noise floor and relevance. v1 is not edited. (2) Candidate A of step 4
+      (chance inside the window) is downgraded: published ceiling about 1-5% for the chain lengths this simulator
+      can use. (3) A new candidate is recorded: placing a memory budget, evaluated on the simulator, where each
+      evaluation costs about half a CPU-hour; published baseline exists (Prielinger et al.); gate first.
+  FORECAST (follow-on log only): chance that the memory-placement candidate yields a positive result for a
+      GFlowNet over the published regression-guided search: below one in three. Basis: that search is already
+      within 0.5% of exhaustive on nine nodes; room, if any, is in larger cases, which nobody has measured.
+  Prediction tally to date: 27 predictions; of today's three, one held, one part held, one mostly contradicted.
+  Note written: notes/Critical_Review_and_Remaining_Scope_2026-12-24.md. Not in the manifest of 22 December.
+
+2026-12-24 12:00 IST VALIDATION OF AN OUTSIDE ASSESSMENT pasted by the author ("Follow-on folder: research assessment and
+remaining scope"). One calculation, expectation written first.
+  N4  The assessment says gate condition (d) shows only that a classical recursion finds the BEST route per hop
+      count, not that the full reward-proportional DISTRIBUTION over routes can be had classically. That is
+      correct as logic. My expectation: because the fidelity floor allows at most 3 hops, the number of routes
+      per customer stays small enough to list (median under 100, largest under 5,000, on 1,000-node random and
+      small-world graphs of mean degree 6), so the exact distribution is obtained by listing every route and
+      normalising, in well under a second per customer. About 85% sure.
+  N4  (2026-12-24 12:01 IST) HELD. Routes of at most 3 hops per pair, 900 pairs each: ER 1,000 nodes degree 6: median 1, max 4;
+      WS 1,000 nodes k=6: median 2, max 15; ER 1,000 nodes degree 20: median 8, max 23; ER 20 nodes degree 8:
+      median 18, max 47. Listing takes 0.1 to 2.8 ms per pair. So under the 3-hop ceiling the exact
+      reward-proportional distribution is available by listing and normalising. This does NOT cover a relaxed
+      ceiling (the thesis used up to 6 hops at swap quality 0.98, 140 routes on the dense network; still listable)
+      or distributions over JOINT PLANS of several customers, whose count multiplies.
+  CHECKED AT SOURCE: SeQUeNCe changelog (github, master): v1.3.1 (2026-10-17) "Include identity in reservation
+      equality (#475)"; v1.3.0 (2026-10-10) "Fix request_app to handle purified pairs (#459)", "Separate a memory's
+      qstate key from its joint state on reset (#461)"; PyPI history agrees on the dates. Installed here: 1.0.0.
+      Nothing in the changelog mentions the destination application; whether 1.3.1 changes that behaviour is NOT
+      known without reading its source. Mishra and Cheong, Phys. Rev. A 114 (4), 2026, doi 10.1103/y3cj-jv95
+      (abstract read on arXiv 2603.25563). Chakraborty et al., IEEE Trans. Quantum Eng. 1, 2020,
+      doi 10.1109/tqe.2020.3028172 (record). Kelly, Loss networks, Ann. Appl. Probab. 1(3) 319-378, 1991 (record).
+  CORRECTIONS TO MY OWN RECORD. (1) Step 2 treated the same-pair collision as a property of the simulator and
+      worked around it; an upstream fix exists and I had not looked. (2) Gate condition (d) established the
+      optimum only; the distribution is covered by N4, not by the recursion. (3) The downgrade of candidate A in
+      the note of 24 December rests on a single-chain result (Inesta et al.); it bounds the swap-and-discard
+      policy along one route, not the choice among competing customers. For that choice the only figure on file
+      is Ni and Ho's 3 to 5 points over an integer program that was given no success probabilities.
+  FORECAST (this log only): a probability-aware classical plan will close most of those 3 to 5 points; chance that
+      the stochastic finite-window test leaves room above my old 10% line: about 15%.
+  Note written: notes/Validation_of_Outside_Assessment_2026-12-24.md.

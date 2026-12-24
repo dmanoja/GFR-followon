@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ez4xsAo40Q+8Y5lDDRewpW2Z16o</id>
+  <title>arXiv Query: search_query=(abs:"quantum network" OR abs:"quantum internet") AND abs:entanglement AND (abs:scheduling OR abs:"resource allocation") AND (abs:"reinforcement learning" OR abs:"graph neural" OR abs:"deep learning")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:23:26Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22quantum+network%22+OR+abs:%22quantum+internet%22)+AND+(abs:entanglement+AND+((abs:scheduling+OR+abs:%22resource+allocation%22)+AND+(abs:%22reinforcement+learning%22+OR+(abs:%22graph+neural%22+OR+abs:%22deep+learning%22))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2503.02895v1</id>
+    <title>Adaptive Entanglement Routing with Deep Q-Networks in Quantum Networks</title>
+    <updated>2025-03-01T20:05:54Z</updated>
+    <link href="https://arxiv.org/abs/2503.02895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.02895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The quantum internet holds transformative potential for global communication by harnessing the principles of quantum information processing. Despite significant advancements in quantum communication technologies, the efficient distribution of critical resources, such as qubits, remains a persistent and unresolved challenge. Conventional approaches often fall short of achieving optimal resource allocation, underscoring the necessity for more effective solutions. This study proposes a novel reinforcement learning-based adaptive entanglement routing framework designed to enable resource allocation tailored to the specific demands of quantum applications. The introduced QuDQN model utilizes reinforcement learning to optimize the management of quantum networks, allocate resources efficiently, and enhance entanglement routing. The model integrates key considerations, including fidelity requirements, network topology, qubit capacity, and request demands.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-01T20:05:54Z</published>
+    <arxiv:comment>14 pages, 10 images. To be submitted to Quantum joural, this is to fullfill the requirements</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Lamarana Jallow</name>
+    </author>
+    <author>
+      <name>Majid Iqbal Khan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04767v2</id>
+    <title>Scheduling Concurrent Entanglement Requests in Quantum Networks</title>
+    <updated>2026-07-31T10:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.04767v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04767v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates resource allocation for entanglement distribution in multi-node, multi-channel quantum networks at the metropolitan scale. A multi-slot quantum network simulation framework is developed across physical and network layers, incorporating heterogeneous link characteristics, limited quantum memories, request queuing, retry mechanisms, and concurrent entanglement distribution. Based on this framework, a centralized scheduling architecture is proposed to coordinate quantum memories, communication channels, and routing paths for multiple simultaneous entanglement requests. Three classes of resource allocation strategies are evaluated: heuristic approaches, a mixed-integer linear programming (MILP) optimization method, and a Proximal Policy Optimization (PPO)-based reinforcement learning approach. The heuristic schemes reveal fundamental trade-offs between request delay and entanglement success rate: Dynamic Efficient minimizes delay, Success Enhancement improves success probability through adaptive multi-path allocation, and Static Efficient provides a balance between these objectives. The MILP approach achieves optimized resource allocation by jointly considering request handling and multi-path assignment, while the PPO-based method learns adaptive scheduling policies to improve overall performance. Simulation results demonstrate that these approaches provide different performance advantages in terms of request delay, entanglement success rate, capacity utilization, and request handling rate, highlighting the trade-offs between efficiency and reliability in metropolitan-scale quantum network scheduling.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-06T11:15:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gongyu Ni</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.26900v1</id>
+    <title>Concurrent Entanglement Purification Scheduling in Dynamic Quantum Networks</title>
+    <updated>2026-10-16T19:58:42Z</updated>
+    <link href="https://arxiv.org/abs/2610.26900v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.26900v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks must deliver end-to-end entanglement whose fidelity meets application requirements, which typically requires entanglement purification along multi-hop paths. Existing scheduling approaches either purify at the link level or optimize end-to-end fidelity for a static set of requests, and do not capture concurrent requests competing for network resources over time. This paper studies concurrent entanglement purification scheduling in a time-slotted quantum network with heterogeneous links, in which requests compete for link capacity and quantum memories, and each request may be served by multiple parallel paths for increased reliability. We formulate a mixed-integer linear programming (MILP) scheduler that maximizes the number of scheduled requests, with max-min path allocation as a fairness criterion, and develop reinforcement learning (RL) schedulers based on DQN, PPO, and SAC, whose rewards balance request success against Bell-pair consumption. Simulations under varying network load, topologies and target fidelity thresholds show that the RL schedulers achieve the highest success rates, improving on MILP by up to 6% and on Progressive Filling and Greedy heuristics by 16.5% and 19.5% respectively, at the cost of higher Bell pair consumption and the deferral of a small fraction of requests. MILP, in contrast, achieves the highest fairness and the lowest Bell pair consumption in most scenarios.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-16T19:58:42Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gongyu Ni</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30157v1</id>
+    <title>Learning and interpreting policies for simultaneous entanglement requests in quantum networks</title>
+    <updated>2026-09-24T17:16:00Z</updated>
+    <link href="https://arxiv.org/abs/2609.30157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Future quantum networks will make use of entanglement to perform numerous tasks, such as sending quantum information over long distances, distributed quantum computing, and quantum sensing. In general, these tasks will need to be performed simultaneously in various regions of a network, while minimizing resources and latency. We will thus require policies for scheduling link-level entanglement resources, and using the link-level entanglement to create various forms of multipartite entanglement required for every task. In this work, we address this problem using reinforcement learning. We formulate a Markov Decision Process for the problem and use double deep Q-networks (DQN) with Message Passing Neural Networks (MPNNs), experience replay buffers, and curriculum training to obtain policies. The key physical parameter is the probability of link-level entanglement generation, i.e., the link activation probability. We show that our policies maintain 100% success for up to 71% lower link activation probability than the baseline heuristics for a set of physically relevant network topologies. We then examine an additional constraint where experiment (task) placements are restricted to specific hardware types and demonstrate a similar advantage in performance over heuristics, with our policy maintaining at least an 80% success rate for up to a 59% lower link activation probability. Finally, we explore methods to interpret the learned policy by defining metrics enabling conclusions to be drawn about the model's behavior and by tasking a large language model (LLM) to derive a novel heuristic given example actions taken by the DQN-trained policy. We find that the LLM heuristic performs similarly to the DQN-trained policy in performance, indicating a promising method for interpretable policy extraction for large quantum networks, where direct training becomes computationally expensive.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T17:16:00Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Leon Rode</name>
+    </author>
+    <author>
+      <name>Sumeet Khatri</name>
+    </author>
+    <author>
+      <name>Supartha Podder</name>
+    </author>
+  </entry>
+</feed>

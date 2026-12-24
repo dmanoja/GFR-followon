@@ -1,0 +1,114 @@
+id,class,facets,exact_reference,learned_vs_classical,note
+340,B,D,no,none,"Proves Relative Trajectory Balance equals Trust-PCL; KL-regularized RL performs comparably on one example. B not A: concerns fine-tuning objective, not combinatorial tasks."
+341,X,none,no,none,PRM-guided step-level GFlowNets improve accuracy and diversity of LLM mathematical reasoning.
+342,A,D,no,none,Proves some GFlowNet flow-matching objectives equal MaxEnt RL with corrected reward; empirically compares several MaxEnt RL and GFlowNet algorithms on discrete sampling.
+343,B,D;F,no,wins,"GFlowNet graph-colouring sampler for Hamiltonian measurement grouping needs 18% fewer measurements than greedy sorted insertion; quantum chemistry, not networks, hence B."
+344,X,none,no,none,Sequence-based GFlowNet with soft regularization generates synthesizable molecules with higher rewards.
+345,B,D,no,none,Planner partitions large state spaces so the GFlowNet actor converges faster with higher reward and diversity; training method only.
+346,B,D,no,none,Mixes GFlowNet policy with an action-value estimate for controllable greediness; more high-reward samples without losing diversity.
+347,B,D,unclear,wins,"GFlowNet samples reflecting-surface configurations for sensing, communication and security; claims sampling efficiency against exhaustive combinatorial search; wireless, not quantum."
+348,B,D,no,none,GFlowNet with surrogate model in active learning allocates wireless radio resources; reports 20% gain over unspecified benchmarks with fewer acquisition rounds.
+349,B,D,no,none,Frequency-domain GFlowNet objective for stochastic and sparse-reward environments; shown equivalent to regularized value iteration; outperforms existing baselines.
+350,B,D,no,none,Atom-level GFlowNet pretrained on inexpensive molecular rewards with goal-conditioned fine-tuning; drug design only.
+351,X,none,no,none,GFlowNet generates multi-agent LLM workflow topologies and outperforms baselines on six benchmarks.
+352,B,D,no,none,"Hierarchy of GFlowNets partitions search space via shared classifier; improves mode coverage, including on combinatorial optimization tasks."
+353,B,D,no,none,Proxy-free offline GFlowNet training using inverse-RL edge rewards for pruning and backward sampling; faster convergence than baselines.
+354,X,none,no,none,"GFlowNet-based fine-tuning of LLM recommenders improves accuracy, fairness and diversity over supervised fine-tuning."
+355,B,D,no,none,Multi-agent continuous GFlowNet with centralized training and decentralized policies; reports better results and exploration than state-of-the-art counterparts.
+356,B,D,no,none,Atom-level GFlowNet pretrained with inexpensive rewards and goal-conditioned fine-tuning for molecular graph generation; drug design only.
+357,X,none,no,none,GFlowNet-based post-training aligns text-to-image diffusion models with black-box rewards.
+358,B,D,no,none,"Recurrent GFlowNet level generators trained at multiple sizes; versus RL generators, better controllability and nine times faster training and generation."
+359,X,none,no,none,GFlowNet with graph autoencoder generates synthetic rare-class samples for drug-drug interaction prediction.
+360,B,D,no,none,Adds intrinsic intermediate rewards to GFlowNets to improve exploration under sparse rewards; tested on GridWorld and molecules.
+361,B,D,no,none,"GFlowNet with Transformer encoder for quantum unitary synthesis; 99.7% success on 3-qubit benchmark; quantum compilation, not networks."
+362,B,D,no,none,Analyses full-gradient GFlowNet training as game dynamics and proposes a single-policy method with faster convergence and exploration.
+363,B,D,no,none,"Presents torchgfn, a modular PyTorch GFlowNet library with benchmark environments, replicating published results."
+364,A,D;F,no,mixed,Frozen GFlowNet proposer for quantum LDPC codes beats tuned parallel tempering; supervised screen wins at larger ranking; soft Q-learning matches or beats it.
+365,B,D,no,none,Flow-matching model for reflecting-surface design trains 99.4% faster than a GFlowNet baseline and attains higher rewards.
+366,B,D,no,none,"Theory bounding GFlowNet sampling error by balance loss, with finite-time convergence rates for three objectives."
+367,B,D,no,none,Population of GFlowNets coupled by a classifier divides state space; finds more modes as population grows at fixed interaction budget.
+368,B,D,no,wins,Frames MCMC trajectory stopping as non-acyclic GFlowNet with learned classifiers; shorter trajectories and better mode coverage than standard MCMC.
+369,B,D,no,none,Divide-and-conquer GFlowNets trained locally then aggregated in one communication step to sample product distributions.
+370,B,D,no,none,"GFlowNet with graph encoder mines diverse formulaic trading alphas, motivated by limits of RL frameworks; outperforms existing baselines."
+371,B,D,no,none,Uses submodular upper bounds on unobserved rewards to train GFlowNets with more learning signal; tested on graph submodular tasks.
+372,X,none,no,none,Hierarchical reaction-driven GFlowNet for molecular generation over 1.5 million building blocks.
+373,B,D,no,none,Trajectory-balance variant with submodular replay to reduce mode collapse when fine-tuning language models as GFlowNets; tested on molecules.
+374,B,D,no,none,"Evaluation-balance objective links value-based and policy-based GFlowNet training, supporting parameterized backward policies and offline data."
+375,B,D,no,none,Theoretical framework for mixtures of GFlowNets; stratum-conditioned variant speeds convergence and mode coverage.
+376,B,D,no,none,"GFlowNet prompt adaptation for text-to-image; finds naive GFlowNets suffer mode collapse and plasticity loss, where RL gave deterministic outputs."
+377,B,D,no,none,"Shows regression losses in GFlowNet training correspond to divergences; proposes three losses improving convergence, diversity and robustness."
+378,B,D,no,none,"Meta-learned GFlowNet adapts quickly to moving users in reflecting-surface design; faster adaptation than retrained GFlowNets; wireless, not quantum."
+379,B,D,no,none,"Position paper arguing GFlowNets suit scientific discovery, including amortized Bayesian posterior estimation and experimental design."
+380,X,none,no,none,Interpretability study of a molecular GFlowNet; untrained network decodes properties about as well as the trained policy.
+381,B,D,no,none,Diffusion sampler using GFlowNet-style flow function for partial-trajectory training; better normalization-constant estimates on continuous densities.
+382,B,D;F,no,wins,"GFlowNet for selecting k of m sensors outperforms convex-optimization and greedy methods; B not A: wireless sensing, no exact optimum stated."
+383,X,none,no,none,Compositional flow-matching with GFlowNet theory for 3D molecule and synthesis co-design.
+384,B,D,no,none,Identifies equivalent actions to integrate symmetries into GFlowNet training; promising results on synthetic data.
+385,X,none,no,none,Hierarchical symmetry-aware generative model for crystal structures outperforms GFlowNets and CDVAE.
+386,X,none,no,none,GFlowNet-based active sample selection for generalized universal domain adaptation.
+387,X,none,no,none,Survey framing formulaic alpha discovery as evolutionary optimization; GFlowNets listed among existing techniques.
+388,X,none,no,none,GFlowNet-learned dropout masks improve fundus-image eye disease classification.
+389,X,none,no,none,"GFlowNet building molecules from chemical reactions and purchasable reactants, with strategies for learning the backward policy."
+390,B,D,no,none,Empirical study: replay buffers significantly improve GFlowNet mode discovery on Hypergrid and molecule synthesis.
+391,B,D,no,none,GFlowNet-trained prompt optimizer with replay outperforms discrete prompt-optimization baselines; motivated by sample inefficiency of RL-based optimizers.
+392,B,D,no,none,New loss and sub-GFlowNet objective integrating entropy; reports better diversity and efficiency on hypergrid and molecule tasks.
+393,X,none,no,none,Neuro-symbolic semantic communication framework using a GFlowNet to learn causal structure of data in wireless systems.
+394,B,D,no,none,Adds epistemic neural networks to GFlowNets for uncertainty-driven exploration; tested on grids and sequence generation.
+395,X,none,no,none,GFlowNet generates DNA-encoded library candidates biased to protein-protein interaction.
+396,X,none,no,none,Polynomial chaos surrogates decompose epistemic uncertainty from rewards in GFlowNet decisions on chemistry and biology tasks.
+397,X,none,no,none,Energy-based GFlowNets sample Boltzmann distributions over molecular crystal structures.
+398,X,none,no,none,GFlowNets generate reticular materials for carbon dioxide capture.
+399,X,none,no,none,On-policy distillation adding sibling-action guidance to a GFlowNet for symbolic alpha factor discovery.
+400,B,D,no,wins,"GFlowNet samples diverse quantum circuits; 10-30x more compact than commonly used baselines; quantum computing, not networks."
+401,X,none,no,none,GFlowNets estimate posteriors over cyclic gene regulatory network structures.
+402,B,D,no,none,Shows connections between existing deep generative models and GFlowNets through Markovian trajectories.
+403,B,D,no,none,RL method using a GFlowNet as diverse sampler of energy-based policies in structured action spaces; outperforms prior methods.
+404,B,D,no,none,"Generic inference algorithm generalizing EM, belief propagation, GANs and GFlowNets; suggests a loss improving GFlowNet convergence."
+405,X,none,no,none,GFlowNet operating in chemical-reaction space for synthesizable molecule generation.
+406,X,none,no,none,String representation for graph generation with language models; improves GFlowNet training throughput.
+407,X,none,no,none,One-sentence thesis abstract: machine learning including GFlowNets for carbon nanotube transistors.
+408,X,none,no,none,Template-based GFlowNet with Bayesian optimization for local exploration around known binders.
+409,X,none,no,none,Active learning with GFlowNets generates diverse biological sequence candidates.
+410,X,none,no,none,Variational Bayes with GFlowNets learns posterior over causal DAG structure and linear-Gaussian parameters.
+411,X,none,no,none,Diffusion-GFlowNet fusion optimizes antibody binding energy during training.
+412,X,none,no,none,GFlowNet-based fine-tuning for generative recommendation to mitigate exposure bias.
+413,B,D,no,none,Shows variational inference with forward-sampled trajectories equals trajectory balance; proposes generalized variational objectives with control variates.
+414,B,D,no,none,"Multi-fidelity active learning with GFlowNet sampler finds high-scoring molecules at lower budget while keeping diversity, unlike RL alternatives."
+415,X,none,no,none,GFlowNet samples structured design graphs for logo prompts.
+416,B,D,no,wins,"GFlowNet policy amortizes decision-tree construction, sampling trees from Bayesian posterior; outperforms decision-tree and deep-learning methods on classification benchmarks."
+417,X,none,no,none,GFlowNet-inspired generative method samples lattice field configurations with non-trivial topology.
+418,B,D,unclear,wins,"GFlowNet samples reflecting-surface parameters for multi-user security; converges on tiny fraction of configurations versus exhaustive search; wireless, not quantum."
+419,B,D,no,none,Continuous GFlowNets compared with RL algorithms for robot fault adaptation in simulated Reacher; reports adaptation speed and sample-efficiency insights.
+420,X,none,no,none,"GFlowNets compute a spin-foam expectation value in loop quantum gravity, compared with earlier MCMC results."
+421,X,none,no,none,Adapts GFlowNets to probabilistic time-series forecasting with adaptive quantization.
+422,B,D,no,none,Gradient-guided nested sampling algorithm; combining it with GFlowNets gives faster mode discovery and better partition-function estimates.
+423,B,D,no,none,Proves asymptotic equivalences linking entropic RL (GFlowNets) with continuous-time diffusion sampler objectives; coarse discretization improves sample efficiency.
+424,B,D,no,none,RL red-teaming method with adaptive victim outperforms prior RL methods including GFlowNets on attack success; LLM safety domain.
+425,A,D,no,none,Constructs a reward giving an exact relationship between GFlowNets and maximum-entropy RL; introduces maximum-entropy GFlowNets.
+426,B,D,no,none,"Pocket-conditioned GFlowNet generates molecules for any protein target, orders of magnitude faster; fine-tuned version outperforms optimization-based methods; drug design, hence B."
+427,B,D,no,none,GFlowNet for symbolic regression as alternative to deep RL; outperforms other algorithms under noisy data.
+428,X,none,no,none,GFlowNet-based offline preference alignment of language models yields more diverse responses than baselines.
+429,X,none,no,none,GFlowNet trajectory-balance policy for concept erasure in text-to-image diffusion.
+430,X,none,no,none,Backward-policy cost guidance for template-based GFlowNet molecular generation.
+431,X,none,no,none,GFlowNet designs crystal surfaces as electrocatalysts; identifies platinum for hydrogen evolution.
+432,X,none,no,none,GFlowNet generates symbolic robot task skeletons rewarded by low-level policy learning.
+433,X,none,no,none,GFlowNet samples simulator parameterizations for digital-twin calibration in a tomato-model case.
+434,X,none,no,none,"Reward fine-tuning of 3D diffusion models with 2D rewards, built on Nabla-GFlowNet."
+435,X,none,no,none,GFlowNet samples crystal structures with property constraints.
+436,X,none,no,none,GFlowNet-inspired tree search guides literature retrieval for LLM scientific idea generation.
+437,B,D,no,none,GFlowNet fine-tuning of attacker language model yields diverse red-teaming prompts where RL approaches mode-collapse; LLM safety domain.
+438,B,D,no,none,Preference-conditioned hypernetwork GFlowNet for multi-objective molecular Bayesian optimization; generalizes over preferences and outperforms existing methods.
+439,X,none,no,none,"Concept-erasure framework for rectified-flow image models, bridging GFlowNet trajectory-based unlearning and teacher guidance."
+440,B,D,no,none,"GFlowNet generates causal DAGs by adding edges sequentially; reports superiority on synthetic and real data, including large scale."
+441,X,none,no,none,GFlowNet-trained attacker model for automated LLM red-teaming in English and Turkish.
+442,B,D,no,none,Agent tool-privilege minimization; a GFlowNet samples near-optimal pruning solutions as one component; B over X only for that.
+443,X,none,no,none,GFlowNet generates molecules rewarded by similarity to cell-morphology image targets.
+444,B,D,no,none,Context-conditioned hierarchical GFlowNet for knowledge-graph negative sampling; trajectory balance versus MaxEnt RL differences have confidence intervals including zero.
+445,B,D,no,none,"Extends trajectory-balance surrogate loss to f-divergence family, valid on- and off-policy; tested on synthetic, molecule and LLM tasks."
+446,B,D,no,none,GFlowNet variant avoiding partition-function estimation via pairwise comparisons for stabler LLM red-teaming.
+447,X,none,no,none,Dataset of human reasoning trajectories on ARC tasks; GFlowNets named among compatible methods.
+448,B,D,no,none,Tutorial on RL-based fine-tuning of diffusion models; discusses connections with GFlowNets and MCMC.
+449,B,D,no,none,Ergodic generative flows with tractable flow-matching loss for continuous settings and imitation learning; toy and NASA sphere data.
+450,X,none,no,none,Physics-inspired Adam variant; GFlowNets appear only among benchmark tasks.
+451,A,D;F,yes,loses,"On Maximum Independent Set, AI methods including a GFlowNet-based one lose to classical solver KaMIS; some fail to beat degree-based greedy."
+452,X,none,no,none,GFlowNet samples molecules within user-programmed chemical spaces for drug discovery.

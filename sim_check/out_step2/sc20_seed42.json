@@ -1,0 +1,29 @@
+{
+ "label": "sc20",
+ "seed": 42,
+ "attenuation": 3.0,
+ "relay_memo": 20,
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3-4",
+   "hops": 3,
+   "memo": 5,
+   "approved": true,
+   "accepted": 67,
+   "mean_fidelity": 0.8756948474999999,
+   "first_s": 0.00175013751
+  },
+  {
+   "identity": 2,
+   "route": "1-2-3-5",
+   "hops": 3,
+   "memo": 5,
+   "approved": true,
+   "accepted": 66,
+   "mean_fidelity": 0.8756948474999999,
+   "first_s": 0.00125833751
+  }
+ ],
+ "cpu_s": 587.4
+}

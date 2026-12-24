@@ -1,0 +1,1375 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5OC5EhnCRUZ42D2bsxdbEzoBjwQ</id>
+  <title>arXiv Query: search_query=(abs:"entanglement routing" OR abs:"entanglement distribution" OR abs:"quantum network routing") AND (abs:concurrent OR abs:"multiple requests" OR abs:"multi-request" OR abs:"multi-user" OR abs:multicommodity OR abs:"multi-commodity" OR abs:"simultaneous requests")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:23:20Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22entanglement+routing%22+OR+(abs:%22entanglement+distribution%22+OR+abs:%22quantum+network+routing%22))+AND+(abs:concurrent+OR+(abs:%22multiple+requests%22+OR+(abs:%22multi-request%22+OR+(abs:%22multi-user%22+OR+(abs:multicommodity+OR+(abs:%22multi-commodity%22+OR+abs:%22simultaneous+requests%22))))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>52</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.37900v1</id>
+    <title>A Neutral Atom-Based Hybrid Classical-Quantum Approach for the Entanglement Routing Problem</title>
+    <updated>2026-09-29T16:00:34Z</updated>
+    <link href="https://arxiv.org/abs/2609.37900v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.37900v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient end-to-end entanglement distribution in quantum information networks requires routing under limited resources and fidelity constraints. We study entanglement routing as a fidelity-constrained unsplittable multicommodity flow problem that maximizes the number of admitted requests. As a proof of concept, we integrate neutral-atom quantum optimization into a hybrid classical--quantum column-generation framework. A classical restricted master problem selects routes, while a pricing problem generates fidelity-feasible paths. We formulate this NP-hard constrained shortest-path pricing problem as a quadratic unconstrained binary optimization (QUBO) problem and address it with hardware-aware register embedding and instance-driven pulse shaping. To our knowledge, this is the first study of neutral-atom quantum optimization as a pricing oracle for fidelity-constrained entanglement routing. On small benchmark instances evaluated with neutral-atom processor emulators, the method, combined with warm-start and post-processing, achieves an optimality gap below 1% across all tested sizes; the selected simulated-annealing route-generation baseline exhibits gaps of up to 6%. These results indicate that the generated bitstrings can provide useful candidate routes for classical refinement within column generation. This proof of concept does not establish quantum utility or scalability; further evaluation on larger instances, against stronger classical baselines, and on quantum hardware is needed.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-29T16:00:34Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>M. Yassine Naghmouchi</name>
+    </author>
+    <author>
+      <name>Quentin Ma</name>
+    </author>
+    <author>
+      <name>Agathe Blaise</name>
+    </author>
+    <author>
+      <name>René Veyland</name>
+    </author>
+    <author>
+      <name>Wesley Coelho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.22245v1</id>
+    <title>End-to-end entanglement of quantum network paths with multi-parameter states</title>
+    <updated>2025-06-27T14:12:01Z</updated>
+    <link href="https://arxiv.org/abs/2506.22245v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.22245v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-range entanglement distribution in a quantum network relies on entanglement swapping at intermediate nodes along a network path to connect short-range entangled states established over the network edges. The end-to-end entanglement of a network path obtained via this process determines the utility of the network path for executing entanglement enabled tasks and for the design of entanglement routing protocols in the quantum network. Here, we study the end-to-end entanglement of paths in a quantum network when the edges are characterised by multi-parameter quantum states that may be considered to be the output of arbitrary and unknown quantum channels described by the network's edges. We find that over ensembles of multi-parameter states with fixed concurrence but varying density matrix elements, the end-to-end entanglement takes a range of values upper bounded by a function of the concurrence of the network-edge states. The scaling behaviour of the average end-to-end entanglement reveals that its distribution gets increasingly concentrated around the mean as the paths become longer. For a network path of a given length, the average end-to-end entanglement vanishes for edge concurrence values below a threshold that increases with the path-length. Whereas, for edge concurrence values greater than the threshold the average end-to-end entanglement increases faster with the length of the path. As an implication of our results, we show that the optimal path for entanglement distribution between a pair of end nodes, connected by alternate paths with multi-parameter states along the edges, can be indeterminate given only entanglement guarantees along the network edges.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-27T14:12:01Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 112, 052610 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Md Sohel Mondal</name>
+    </author>
+    <author>
+      <name>Aniket Zambare</name>
+    </author>
+    <author>
+      <name>Siddhartha Santra</name>
+    </author>
+    <arxiv:doi>10.1103/vvw7-chh8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/vvw7-chh8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.09329v3</id>
+    <title>Modeling and Designing Routing Protocols in Quantum Networks</title>
+    <updated>2019-10-25T05:50:49Z</updated>
+    <link href="https://arxiv.org/abs/1909.09329v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.09329v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks enable a number of important applications such as quantum key distribution. The basic function of a quantum network is to enable long-distance quantum entanglement between two remote communication parties. This work focuses on the entanglement routing problem, whose objective is to build long-distance entanglements for the concurrent source-destination pairs through multiple hops. Different from existing works that analyzes the traditional routing techniques on special network topologies, we present a comprehensive entanglement routing model that reflects the differences between quantum networks and classical networks and new entanglement routing algorithms that utilize the unique properties of quantum networks. Evaluation results show that the proposed algorithm Q-CAST increases the number of successful long-distance entanglements by a big margin compared to other methods. The model and simulator developed by this work may encourage more network researchers to study the entanglement routing problem.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-20T05:38:37Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Shouqian Shi</name>
+    </author>
+    <author>
+      <name>Chen Qian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1512.09211v1</id>
+    <title>Generalized Monogamy Relations of Concurrence for N-qubit Systems</title>
+    <updated>2015-12-31T04:42:19Z</updated>
+    <link href="https://arxiv.org/abs/1512.09211v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1512.09211v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new kind of monogamous relations based on concurrence and concurrence of assistance. For $N$-qubit systems $ABC_1...C_{N-2}$, the monogamy relations satisfied by the concurrence of $N$-qubit pure states under the partition $AB$ and $C_1...C_{N-2}$, as well as under the partition $ABC_1$ and $C_2...C_{N-2}$ are established, which give rise to a kind of restrictions on the entanglement distribution and trade off among the subsystems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-12-31T04:42:19Z</published>
+    <arxiv:comment>4 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 92 (2015) 062345</arxiv:journal_ref>
+    <author>
+      <name>Xue-Na Zhu</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.92.062345</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.92.062345" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.06577v1</id>
+    <title>Monogamy relations of concurrence for any dimensional quantum systems</title>
+    <updated>2017-10-18T03:48:27Z</updated>
+    <link href="https://arxiv.org/abs/1710.06577v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.06577v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study monogamy relations for arbitrary dimensional multipartite systems. Monogamy relations based on concurrence and concurrence of assistance for any dimensional $m_1\otimes m_2\otimes...\otimes m_{N}$ quantum states are derived, which give rise to the restrictions on the entanglement distributions among the subsystems. Besides, we give the lower bound of concurrence for four-partite mixed states. The approach can be readily generalized to arbitrary multipartite systems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-18T03:48:27Z</published>
+    <arxiv:comment>8 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Inf Process (2017) 16:279</arxiv:journal_ref>
+    <author>
+      <name>Xue-Na Zhu</name>
+    </author>
+    <author>
+      <name>Xianqing Li-Jost</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-017-1728-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-017-1728-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.11272v1</id>
+    <title>Quantum Communication in 6G Satellite Networks: Entanglement Distribution Across Changing Topologies</title>
+    <updated>2023-07-21T00:02:43Z</updated>
+    <link href="https://arxiv.org/abs/2307.11272v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.11272v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LEO/VLEO satellites offer many attractive features, such as low transmission delay, they are expected to be an integral part of 6G. Global entanglement distribution over LEO and VLEO satellites network must reckon with satellite movement over time. Current studies do not fully capture the dynamic nature of satellite constellations. We model a dynamic LEO/VLEO satellite network as a time-varying graph and construct a sequence of static graphs to represent a dynamic network. We study the entanglement distribution problem between a set of source-destination node pairs in this dynamic network utilizing Multi-commodity Flow (MCF). Solving MCF over a sequence of graphs independently for each graph may produce a completely different set of paths. Changing the set of paths every time the graph topology changes may involve a significant amount of overhead, as an established set of paths must be taken down and a new set of paths established. We propose a technique that will avoid this overhead by computing only one set of paths P to be used over all the graphs in the sequence. The degraded performance offered by P may be viewed as the cost of using P. The benefit of using P is the overhead cost of path switching that can be avoided. We provide a cost-benefit analysis in a LEO/VLEO constellation for entanglement distribution between multiple source-destination pairs. Our extensive experimentation shows that a significant amount of savings in overhead can be achieved if one is willing to accept a slightly degraded performance.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-21T00:02:43Z</published>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>A. Sen</name>
+    </author>
+    <author>
+      <name>C. Sumnicht</name>
+    </author>
+    <author>
+      <name>S. Choudhuri</name>
+    </author>
+    <author>
+      <name>A. Chang</name>
+    </author>
+    <author>
+      <name>G. Xue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17867v1</id>
+    <title>Tight Trade-off Between Internal, Assisted, and External Entanglement</title>
+    <updated>2026-04-20T06:27:11Z</updated>
+    <link href="https://arxiv.org/abs/2604.17867v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17867v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive a tight and saturable monogamy relation for three-qubit pure states that bounds the sum of concurrence and concurrence of assistance by the entanglement with an external qubit. The bound decreases strictly with increasing external entanglement, establishing a precise trade-off between internal and environment-induced entanglement. Equivalent formulations in terms of negativity and its convex-roof extensions follow. Our result provides a unified and quantitative constraint on entanglement distribution in open multipartite quantum systems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-20T06:27:11Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Limin Gao</name>
+    </author>
+    <author>
+      <name>Chenxiao Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.15018v1</id>
+    <title>Characterizing entanglement shareability and distribution in $N$-partite systems</title>
+    <updated>2025-12-17T02:17:45Z</updated>
+    <link href="https://arxiv.org/abs/2512.15018v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.15018v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Exploring the shareability and distribution of entanglement possesses fundamental significance in quantum information tasks. In this paper, we demonstrate that the square of bipartite entanglement measures $G_q$-concurrence, which is the generalization of concurrence, follows a set of hierarchical monogamy relations for any $N$-qubit quantum state. On the basis of these monogamy inequalities, we render two kinds of hierarchical indicators that exhibit evident advantages in the capacity of witnessing entanglement. Moreover, we show an analytical relation between $G_q$-concurrence and concurrence in $2\otimes d$ systems. Furthermore, we rigorously prove that the monogamy property of squared $G_q$-concurrence is superior to that of squared concurrence in $2\otimes d_2\otimes d_3\otimes\cdots\otimes d_N$ systems. In addition, several concrete examples are provided to illustrate that for multilevel systems, the squared $G_q$-concurrence satisfies the monogamy relation, even if the squared concurrence does not. These results better reveal the intriguing characteristic of multilevel entanglement and provide critical insights into the entanglement distribution within multipartite quantum systems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-17T02:17:45Z</published>
+    <arxiv:comment>9 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Physical Review A 114, 012204 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Hui Li</name>
+    </author>
+    <author>
+      <name>Ting Gao</name>
+    </author>
+    <author>
+      <name>Fengli Yan</name>
+    </author>
+    <arxiv:doi>10.1103/xdgh-6hg4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/xdgh-6hg4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.05076v2</id>
+    <title>Tighter generalized monogamy and polygamy relations for multiqubit systems</title>
+    <updated>2020-10-09T22:41:36Z</updated>
+    <link href="https://arxiv.org/abs/1912.05076v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.05076v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a different kind of monogamy and polygamy relations based on concurrence and concurrence of assistance for multiqubit systems. By relabeling the subsystems associated with different weights, a smaller upper bound of the $α$th ($0\leqα\leq2$) power of concurrence for multiqubit states is obtained. We also present tighter monogamy relations satisfied by the $α$th ($0\leqα\leq2$) power of concurrence for $N$-qubit pure states under the partition $AB$ and $C_1 . . . C_{N-2}$, as well as under the partition $ABC_1$ and $C_2\cdots C_{N-2}$. These inequalities give rise to the restrictions on entanglement distribution and the trade off of entanglement among the subsystems. Similar results are also derived for negativity.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-11T01:44:20Z</published>
+    <arxiv:comment>8 pages, 3 figures. arXiv admin note: substantial text overlap with arXiv:1905.01613</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Information Processing (2020) 19:23</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Xiang Jin</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-019-2522-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-019-2522-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0904.3061v1</id>
+    <title>Polygamy of Entanglement in Multipartite Quantum Systems</title>
+    <updated>2009-04-20T15:46:56Z</updated>
+    <link href="https://arxiv.org/abs/0904.3061v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0904.3061v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We show that bipartite entanglement distribution (or entanglement of assistance) in multipartite quantum systems is by nature polygamous. We first provide an analytic upper bound for the concurrence of assistance in bipartite quantum systems, and derive a polygamy inequality of multipartite entanglement in arbitrary dimensional quantum systems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-04-20T15:46:56Z</published>
+    <arxiv:comment>4 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Physical Review A 80 022302 (2009)</arxiv:journal_ref>
+    <author>
+      <name>Jeong San Kim</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.80.022302</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.80.022302" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0410016v2</id>
+    <title>Remote Preparation and Distribution of Bipartite Entangled States</title>
+    <updated>2004-11-18T00:11:17Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0410016v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0410016v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove a powerful theorem for tripartite remote entanglement distribution protocols that establishes an upper bound on the amount of entanglement of formation that can be created between two single-qubit nodes of a quantum network. Our theorem also provides an operational interpretation of concurrence as a type of entanglement capacity.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-10-01T22:44:37Z</published>
+    <arxiv:comment>5 pages, to appear in the Physical Review Letters</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Lett. 93, 260501 (2004)</arxiv:journal_ref>
+    <author>
+      <name>Gilad Gour</name>
+    </author>
+    <author>
+      <name>Barry C. Sanders</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevLett.93.260501</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevLett.93.260501" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0410148v2</id>
+    <title>Family of Concurrence Monotones and its Applications</title>
+    <updated>2005-01-18T22:02:02Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0410148v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0410148v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We extend the definition of concurrence into a family of entanglement monotones, which we call concurrence monotones. We discuss their properties and advantages as computational manageable measures of entanglement, and show that for pure bipartite states all measures of entanglement can be written as functions of the concurrence monotones. We then show that the concurrence monotones provide bounds on quantum information tasks. As an example, we discuss their applications to remote entanglement distributions (RED) such as entanglement swapping and remote preparation of bipartite entangled states (RPBES). We prove a powerful theorem which states what kind of (possibly mixed) bipartite states or distributions of bipartite states can not be remotely prepared. The theorem establishes an upper bound on the amount of $G$-concurrence (one member in the concurrence family) that can be created between two single-qudit nodes of quantum networks by means of tripartite RED. For pure bipartite states the bound on the $G$-concurrence can always be saturated by RPBES.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-10-20T00:26:13Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Physical Review A 71, 012318 (2005)</arxiv:journal_ref>
+    <author>
+      <name>Gilad Gour</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.71.012318</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.71.012318" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.01613v2</id>
+    <title>Generalized Entanglement Monogamy and Polygamy Relations for N -Qubit Systems</title>
+    <updated>2020-10-07T19:40:53Z</updated>
+    <link href="https://arxiv.org/abs/1905.01613v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.01613v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the generalized monogamy and polygamy relations $N$-qubit systems. We give a general upper bound of the $α$th ($0\leqα\leq2$) power of concurrence for $N$-qubit states. The monogamy relations satisfied by the $α$th ($0\leqα\leq2$) power of concurrence are presented for $N$-qubit pure states under the partition $AB$ and $C_1 . . . C_{N-2}$, as well as under the partition $ABC_1$ and $C_2\cdots C_{N-2}$. These inequalities give rise to the restrictions on entanglement distribution and the trade off of entanglement among the subsystems. Similar results are also derived for negativity.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-05T05:44:08Z</published>
+    <arxiv:comment>7 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>International Journal of Theoretical Physics (2019) 58</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Xiang Jin</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <author>
+      <name>Xianqing Li-Jost</name>
+    </author>
+    <arxiv:doi>10.1007/s10773-019-04053-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10773-019-04053-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1603.09623v1</id>
+    <title>Quantum trajectories and their statistics for remotely entangled quantum bits</title>
+    <updated>2016-03-31T15:03:40Z</updated>
+    <link href="https://arxiv.org/abs/1603.09623v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1603.09623v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We experimentally and theoretically investigate the quantum trajectories of jointly monitored transmon qubits embedded in spatially separated microwave cavities. Using nearly quantum-noise limited superconducting amplifiers and an optimized setup to reduce signal loss between cavities, we can efficiently track measurement-induced entanglement generation as a continuous process for single realizations of the experiment. The quantum trajectories of transmon qubits naturally split into low and high entanglement classes corresponding to half-parity collapse. The distribution of concurrence is found at any given time and we explore the dynamics of entanglement creation in the state space. The distribution exhibits a sharp cut-off in the high concurrence limit, defining a maximal concurrence boundary. The most likely paths of the qubits' trajectories are also investigated, resulting in three probable paths, gradually projecting the system to two even subspaces and an odd subspace. We also investigate the most likely time for the individual trajectories to reach their most entangled state, and find that there are two solutions for the local maximum, corresponding to the low and high entanglement routes. The theoretical predictions show excellent agreement with the experimental entangled qubit trajectory data.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-03-31T15:03:40Z</published>
+    <arxiv:comment>11 pages and 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. X 6, 041052 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Areeya Chantasri</name>
+    </author>
+    <author>
+      <name>Mollie E. Kimchi-Schwartz</name>
+    </author>
+    <author>
+      <name>Nicolas Roch</name>
+    </author>
+    <author>
+      <name>Irfan Siddiqi</name>
+    </author>
+    <author>
+      <name>Andrew N. Jordan</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevX.6.041052</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevX.6.041052" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0507184v1</id>
+    <title>Entanglement measurement with discrete multiple coin quantum walks</title>
+    <updated>2005-07-19T13:07:36Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0507184v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0507184v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Within a special multi-coin quantum walk scheme we analyze the effect of the entanglement of the initial coin state. For states with a special entanglement structure it is shown that this entanglement can be meausured with the mean value of the walk, which depends on the i-concurrence of the initial coin state. Further on the entanglement evolution is investigated and it is shown that the symmetry of the probability distribution is reflected by the symmetry of the entanglement distribution.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-07-19T13:07:36Z</published>
+    <arxiv:comment>9 pages, IOP style</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jochen Endrejat</name>
+    </author>
+    <author>
+      <name>Helmut Buettner</name>
+    </author>
+    <arxiv:doi>10.1088/0305-4470/38/42/008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0305-4470/38/42/008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.03413v1</id>
+    <title>Entanglement swapping and swapped entanglement</title>
+    <updated>2022-12-07T02:46:02Z</updated>
+    <link href="https://arxiv.org/abs/2212.03413v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.03413v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement swapping is gaining widespread attention due to its application in entanglement distribution among different parts of quantum appliances. We investigate the entanglement swapping for pure and noisy systems, and argue different entanglement quantifiers for quantum states. We explore the relationship between the entanglement of initial states and the average entanglement of final states in terms of concurrence and negativity. We find that if initial quantum states are maximally entangled and we make measurements in the Bell basis, then average concurrence and average negativity of final states give similar results. In this case, we simply obtain the average concurrence (average negativity) of the final states by taking the product of concurrences (negativities) of the initial states. However, the measurement in non-maximally entangled basis during entanglement swapping degrades the average swapped entanglement. Further, the product of the entanglement of the initial mixed states provides an upper bound to the average swapped entanglement of final states obtained after entanglement swapping. The average concurrence of finally obtained states provides an upper bound to the average negativity of these states. We also discuss how successfully the output state can be used as a channel for the teleportation of an unknown qubit.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-07T02:46:02Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Entropy 25.3 (2023): 415</arxiv:journal_ref>
+    <author>
+      <name>S. M. Zangi</name>
+    </author>
+    <author>
+      <name>Chitra Shukla</name>
+    </author>
+    <author>
+      <name>Atta Ur Rahman</name>
+    </author>
+    <author>
+      <name>Bo Zheng</name>
+    </author>
+    <arxiv:doi>10.3390/e25030415</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3390/e25030415" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.13601v1</id>
+    <title>General Monogamy and polygamy properties of quantum systems</title>
+    <updated>2023-02-27T09:09:32Z</updated>
+    <link href="https://arxiv.org/abs/2302.13601v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.13601v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Monogamy and Polygamy are important properties of entanglement, which characterize the entanglement distribution of multipartite systems. We study general monogamy and polygamy relations based on the $α$th $(0\leqα\leq γ)$ power of entanglement measures and the $β$th $(β\geq δ)$ power of assisted entanglement measures, respectively. We illustrate that these monogamy and polygamy relations are tighter than the inequalities in the article [Quantum Inf Process 19, 101], so that the entanglement distribution can be more precisely described for entanglement states that satisfy stronger constraints. For specific entanglement measures such as concurrence and the convex-roof extended negativity, by applying these relations, one can yield the corresponding monogamous and polygamous inequalities, which take the existing ones in the articles [Quantum Inf Process 18, 23] and [Quantum Inf Process 18, 105] as special cases. More details are presented in the examples.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-27T09:09:32Z</published>
+    <arxiv:comment>11 pages,3 figures, comments are welcome!</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Information Processing (2023) 22:124</arxiv:journal_ref>
+    <author>
+      <name>Bing Xie</name>
+    </author>
+    <author>
+      <name>Ming-Jing Zhao</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-023-03861-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-023-03861-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.15262v1</id>
+    <title>Dynamic Entanglement Distribution for Multi-User and Multi-Protocol Quantum Networking</title>
+    <updated>2026-07-16T17:54:43Z</updated>
+    <link href="https://arxiv.org/abs/2607.15262v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.15262v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dynamic entanglement distribution is a key requirement for scalable, multi-user and multi-protocol quantum networks. We demonstrate a metropolitan-scale entanglement-based quantum communication network enabled by a quantum reconfigurable optical add-drop multiplexer (q-ROADM), which dynamically distributes polarisation-entangled photon pairs from a broadband source to six users over deployed campus and metropolitan fibre. The network supports programmable full-mesh, partial-mesh and sliced sub-network configurations, enabling flexible allocation of entanglement resources according to link condition and service requirement. We demonstrate stable six-user full-mesh operation over more than 150 hours, compare full-mesh and time-shared partial-mesh strategies under different source and detector conditions, and realise quantum network slicing with optional/additional interconnection links. We also show that the same infrastructure can support different quantum protocols by showcasing Secure Inaugural Authentication-Transfer (SIAT) combined with Network flooding over multiple paths to improve the security of onboarding a new user. These results demonstrate a q-ROADM-enabled entanglement distribution architecture as a novel route towards reconfigurable, service-oriented quantum networking over optical fibre infrastructure.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-16T17:54:43Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Rui Wang</name>
+    </author>
+    <author>
+      <name>Marcus J. Clark</name>
+    </author>
+    <author>
+      <name>Obada Alia</name>
+    </author>
+    <author>
+      <name>Sima Bahrani</name>
+    </author>
+    <author>
+      <name>Djeylan Aktas</name>
+    </author>
+    <author>
+      <name>Matej Peranić</name>
+    </author>
+    <author>
+      <name>Mario Stipčević</name>
+    </author>
+    <author>
+      <name>Martin Lončarić</name>
+    </author>
+    <author>
+      <name>John Rarity</name>
+    </author>
+    <author>
+      <name>Siddarth K. Joshi</name>
+    </author>
+    <author>
+      <name>Dimitra Simeonidou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.11860v1</id>
+    <title>A measurement-device-independent quantum key distribution network using optical frequency comb</title>
+    <updated>2025-02-17T14:52:22Z</updated>
+    <link href="https://arxiv.org/abs/2502.11860v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.11860v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum key distribution (QKD), which promises secure key exchange between two remote parties, is now moving toward the realization of scalable and secure QKD networks (QNs). Fully connected, trusted node-free QNs have been realized based on entanglement distribution, in which the low key rate as well as the large overhead makes their practical deployment and application challenging. Here, we propose and experimentally demonstrate a fully connected multi-user QKD network based on a wavelength-multiplexed measurement-device-independent (MDI) QKD protocol. By combining this novel protocol with integrated optical frequency combs, we achieve an average secure key rate of 267 bits per second for about 30 dB of link attenuation per user pair -- more than three orders of magnitude higher than previous entanglement-based works. More importantly, we realize secure key sharing between two different pairs of users simultaneously, which requires four-photon detection and is not possible with the previous two-photon entanglement distribution. Our work paves the way for the realization of large-scale QKD networks with full connectivity and simultaneous communication capability among multiple users.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-17T14:52:22Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Wenhan Yan</name>
+    </author>
+    <author>
+      <name>Xiaodong Zheng</name>
+    </author>
+    <author>
+      <name>Wenjun Wen</name>
+    </author>
+    <author>
+      <name>Liangliang Lu</name>
+    </author>
+    <author>
+      <name>Yifeng Du</name>
+    </author>
+    <author>
+      <name>Yanqing Lu</name>
+    </author>
+    <author>
+      <name>Shining Zhu</name>
+    </author>
+    <author>
+      <name>Xiao-Song Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.25920v2</id>
+    <title>Impact of Topology on Multipartite Entanglement Distribution Protocols in Quantum Networks</title>
+    <updated>2026-07-20T18:16:13Z</updated>
+    <link href="https://arxiv.org/abs/2603.25920v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.25920v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks will rely on entanglement distribution to enable multi-user applications such as distributed quantum computing and cryptography. While multipartite entanglement distribution routing protocols have been extensively studied on idealised grid topologies, less is understood about how real network structure shapes their performance and resource requirements. We present a systematic study of four routing protocols for multipartite entanglement distribution, each characterised by the number of paths (single-path and multi-path) and routing strategy (star-based and tree-based), over 81 real network topologies. We identified four distinct topology-dependent performance regimes, where: (i) all protocols perform poorly, (ii) tree-based protocols dominate, (iii) multi-path protocols dominate, or (iv) all protocols perform well. By correlating clusters with graph metrics, we also provide structural explanations for the varied performance of specific protocols. Additionally, motivated by the anticipated high cost of repeaters, we investigated the impact of repeater trimming on the performance of multi-path protocols. Topology strongly governs how far repeater nodes can be removed from the network while maintaining a given performance (distribution rate). For instance, in networks where only 80% of nodes operate as repeaters, well-performing topologies are able to retain over 90% of the distribution rate; whereas sparse, weakly connected graphs exhibit rapid performance degradation, retaining less than half of the distribution rate. Our results provide a topology-aware framework for protocol selection and infrastructure optimisation in future quantum networks, bridging routing design with cost-aware deployment strategies.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-26T21:21:18Z</published>
+    <arxiv:comment>11 pages, 14 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jazz E. Z. Ooi</name>
+    </author>
+    <author>
+      <name>Evan Sutcliffe</name>
+    </author>
+    <author>
+      <name>Alejandra Beghelli</name>
+    </author>
+    <arxiv:doi>10.1364/JOCN.600057</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1364/JOCN.600057" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.04782v1</id>
+    <title>On-demand generation of entangled photon pairs in the telecom C-band for fiber-based quantum networks</title>
+    <updated>2019-12-10T15:53:28Z</updated>
+    <link href="https://arxiv.org/abs/1912.04782v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.04782v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On-demand sources of entangled photons for the transmission of quantum information in the telecom C-band are required to realize fiber-based quantum networks. So far, non-deterministic sources of quantum states of light were used for long distance entanglement distribution in this lowest loss wavelength range. However, they are fundamentally limited in either efficiency or security due to their Poissonian emission statistics. Here, we show on-demand generation of entangled photon pairs in the telecom C-band by an InAs/GaAs semiconductor quantum dot. Using a robust phonon-assisted excitation scheme we measure a concurrence of $91.4\,\%$ and a fidelity of $95.2\,\%$ to $Φ^+$. On-demand generation of polarization entangled photons will enable secure quantum communication in fiber-based networks. Furthermore, applying this excitation scheme to several remote quantum dots tuned into resonance will enable first on-demand entanglement distribution over large distances for scalable real-life quantum applications.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-10T15:53:28Z</published>
+    <arxiv:comment>10 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mes-hall"/>
+    <author>
+      <name>Katharina D. Zeuner</name>
+    </author>
+    <author>
+      <name>Klaus D. Jöns</name>
+    </author>
+    <author>
+      <name>Lucas Schweickert</name>
+    </author>
+    <author>
+      <name>Carl Reuterskiöld Hedlund</name>
+    </author>
+    <author>
+      <name>Carlos Nuñez Lobato</name>
+    </author>
+    <author>
+      <name>Thomas Lettner</name>
+    </author>
+    <author>
+      <name>Kai Wang</name>
+    </author>
+    <author>
+      <name>Samuel Gyger</name>
+    </author>
+    <author>
+      <name>Eva Schöll</name>
+    </author>
+    <author>
+      <name>Stephan Steinhauer</name>
+    </author>
+    <author>
+      <name>Mattias Hammar</name>
+    </author>
+    <author>
+      <name>Val Zwiller</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.14112v1</id>
+    <title>Continuous Entanglement Distribution from an AlGaAs-on-Insulator Microcomb for Quantum Communications</title>
+    <updated>2023-10-21T20:32:11Z</updated>
+    <link href="https://arxiv.org/abs/2310.14112v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.14112v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using an aluminum gallium arsenide microring resonator, we demonstrate a bright quantum optical microcomb with $&gt;300$ nm bandwidth and more than 20 sets of time-energy entangled modes, enabling spectral demultiplexing with simple, off-the-shelf commercial telecom components. We report high-rate continuous entanglement distribution for two sets of entangled-photon pair frequency modes exhibiting up to $20$ GHz/mW$^2$ pair generation rate. As an illustrative example of entanglement distribution, we perform a continuous-wave time-bin quantum key distribution protocol with 8 kbps raw key rates while maintaining less than 10$\%$ error rate and sufficient two-photon visibility to ensure security of the channel. When the $&gt;$20 frequency modes are multiplexed, we estimate $&gt;$100 kbps entanglement-based key rates or the creation of a multi-user quantum communications network. The entire system requires less than 110 $μ$W of on-chip optical power, demonstrating an efficient source of entangled frequency modes for quantum communications. As a proof of principle, a quantum key is distributed across 12 km of deployed fiber on the UCSB campus and used to transmit a 21 kB image with $&lt;9\%$ error.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-21T20:32:11Z</published>
+    <arxiv:comment>14 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Trevor J. Steiner</name>
+    </author>
+    <author>
+      <name>Maximilian Shen</name>
+    </author>
+    <author>
+      <name>Joshua E. Castro</name>
+    </author>
+    <author>
+      <name>John E. Bowers</name>
+    </author>
+    <author>
+      <name>Galan Moody</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0403178v2</id>
+    <title>Localized Entanglement in one-dimensional Anderson model</title>
+    <updated>2005-06-26T10:31:58Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0403178v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0403178v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The entanglement in one-dimensional Anderson model is studied. We show that the pairwise entanglement measured by the average concurrence has a direct relation to the localization length. The numerical study indicates that the disorder significantly reduces the average entanglement, and entanglement distribution clearly displays the entanglement localization. The maximal pairwise entanglement exhibits a maximum as the disorder strength increases,experiencing a transition from increase to decrease. The entanglement between the center of localization and other site decreases exponentially along the spatial direction. Finally,we study effects of disorder on dynamical properties of entanglement.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-03-25T07:32:19Z</published>
+    <arxiv:comment>5 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Modern Physics Letters B, Vol. 19, No. 11 (2005) 517-527</arxiv:journal_ref>
+    <author>
+      <name>Haibin Li</name>
+    </author>
+    <author>
+      <name>Xiaoguang Wang</name>
+    </author>
+    <arxiv:doi>10.1142/S0217984905008487</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0217984905008487" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1512.06093v2</id>
+    <title>Entanglement Swapping of Two Arbitrarily Degraded Entangled States</title>
+    <updated>2016-07-25T19:23:16Z</updated>
+    <link href="https://arxiv.org/abs/1512.06093v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1512.06093v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider entanglement swapping, a key component of quantum network operations and entanglement distribution. Pure entangled states, which are the desired input to the swapping protocol, are typically mixed by environmental interactions causing a reduction in their degree of entanglement. Thus an understanding of entanglement swapping with partially mixed states is of importance. Here we present a general analytical solution for entanglement swapping of arbitrary two-qubit states. Our result provides a comprehensive method for analyzing entanglement swapping in quantum networks. First, we show that the concurrence of a partially mixed state is conserved when this state is swapped with a Bell state. Then, we find upper and lower bounds on the concurrence of the state resulting from entanglement swapping for various classes of input states. Finally, we determine a general relationship between the ranks of the initial states and the rank of the final state after swapping.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-12-18T20:10:32Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 94, 012336 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Brian T. Kirby</name>
+    </author>
+    <author>
+      <name>Siddhartha Santra</name>
+    </author>
+    <author>
+      <name>Vladimir S. Malinovsky</name>
+    </author>
+    <author>
+      <name>Michael Brodsky</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.94.012336</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.94.012336" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.01406v2</id>
+    <title>Entanglement and Teleportation in a 1-D Network with Repeaters</title>
+    <updated>2023-06-26T14:08:57Z</updated>
+    <link href="https://arxiv.org/abs/2306.01406v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.01406v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The most simplest form of quantum network is an one dimensional quantum network with a single player in each node. In remote entanglement distribution each of the players carry out measurement at the intermediate nodes to produce an entangled state between initial and final node which are remotely separated. It is imperative to say that the flow of information as well as the percolation of entanglement in a network between the source and target node is an important area of study. This will help us to understand the limits of the resource states as well as the measurements that are carried out in the process of remote entanglement distribution. In this article we investigate how the concurrence of the final entangled state obtained is connected with the concurrences of the initial entangled states present in a 1-D chain. We extend the works done for the pure entangled states for mixed entangled states like Werner states, Bell diagonal states and for general mixed states. We did not limit ourselves to a situation where the measurements are happening perfectly. We also investigate how these relations change when we consider imperfect swapping. We obtain the limits on the number of swappings as well as the success probability measurements to ensure the final state to be entangled state after swapping. In addition to these we also investigate on how much quantum information can be sent from the initial node to the final node (by computing the teleportation fidelity) when the measurement is perfect and imperfect with the same set of examples. Here also we obtain the limits on the number of swapping and the success probability of measurement to ensure that the final state obtained is capable of transferring the information . These results have tremendous future applications in sending quantum information between two quantum processors in remote entangled distribution.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-02T09:53:56Z</published>
+    <arxiv:comment>31 Pages, 52 Figures. Added additional references where similar work is done for multipartite entanglement and papers on improving length of quantum networks</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Ganesh Mylavarapu</name>
+    </author>
+    <author>
+      <name>Indranil Chakrabarty</name>
+    </author>
+    <author>
+      <name>Kaushiki Mukherjee</name>
+    </author>
+    <author>
+      <name>Minyi Huang</name>
+    </author>
+    <author>
+      <name>Junde Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.04920v1</id>
+    <title>QUASAR: Quantum Satellite Architecture and Routing Simulator</title>
+    <updated>2026-09-04T09:22:39Z</updated>
+    <link href="https://arxiv.org/abs/2609.04920v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.04920v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The deployment of Low Earth Orbit (LEO) satellite constellations is an important step toward global-scale quantum networking. However, evaluating satellite quantum network protocols under spatiotemporal orbital dynamics and quantum physical constraints remains computationally expensive and challenging. In this paper, we propose QUASAR, a lightweight simulator for evaluating entanglement distribution in satellite-based quantum networks. QUASAR provides a decoupled architecture that integrates dynamic orbital topologies, time-varying optical transmittance, and quantum memory decoherence into network- layer attributes. To demonstrate its capabilities, we abstract and implement two representative hardware architectures: Simultaneous Downlink and On-Orbit Stitching. We further introduce an Entanglement Distribution Rate (EDR)-Aware Spatiotemporal Routing (EASR) heuristic as a reference workload. Our case study examines how QUASAR supports different satellite architectures, routing workloads, realistic orbital traces, concurrent requests, and scalable event-driven execution. With over 85% lower network-layer update latency than continuous polling, QUASAR provides a practical and extensible framework for future satellite quantum network protocol evaluation.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-04T09:22:39Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yaliang Shi</name>
+    </author>
+    <author>
+      <name>Zi Wang</name>
+    </author>
+    <author>
+      <name>Bangguo Yuan</name>
+    </author>
+    <author>
+      <name>Gaojie Wu</name>
+    </author>
+    <author>
+      <name>Zhiwei Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.06418v1</id>
+    <title>Generalized product-form monogamy relations in multi-qubit systems</title>
+    <updated>2025-12-06T12:30:17Z</updated>
+    <link href="https://arxiv.org/abs/2512.06418v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.06418v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Monogamy of entanglement essentially characterizes the entanglement distributions among the subsystems. Generally it is given by summation-form monogamy inequalities. In this paper, we present the product-form monogamy inequalities satisfied by the $ν$-th ($ν\geq2$) power of the concurrence. We show that they are tighter than the existing ones by detailed example. We then establish tighter product-form monogamy inequalities based on the negativity. We show that they are valid even for high dimensional states to which the well-known CKW inequality is violated.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-06T12:30:17Z</published>
+    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Laser Phys. 35 (2025) 125201 (6pp)</arxiv:journal_ref>
+    <author>
+      <name>Wen Zhou</name>
+    </author>
+    <author>
+      <name>Zhong-Xi Shen</name>
+    </author>
+    <author>
+      <name>Hong-Xing Wu</name>
+    </author>
+    <author>
+      <name>Zhi-Xi Wang</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <arxiv:doi>10.1088/1555-6611/ae2096</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1555-6611/ae2096" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.03334v2</id>
+    <title>Multi-User Entanglement Distribution in Quantum Networks Using Multipath Routing</title>
+    <updated>2024-02-15T17:27:19Z</updated>
+    <link href="https://arxiv.org/abs/2303.03334v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.03334v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks facilitate numerous applications such as secure communication and distributed quantum computation by performing entanglement distribution. Multi-user quantum applications where quantum information is shared between multiple users require access to a shared multipartite state between the users. We consider the problem of designing protocols for distributing such states, at an increased entanglement rate.
+  We propose three protocols that increase the entanglement rate of multi-user applications by leveraging multipath routing. The protocols are evaluated on quantum networks with NISQ constraints, including limited quantum memories and probabilistic entanglement generation. Monte Carlo simulation results show that the developed protocols achieve an exponential speedup of entanglement rate compared to single-path routing techniques, with a maximum speedup of four orders of magnitude for the cases studied. The speedup was also found to improve for larger sets of users. When the protocols were tested in scaled-down real-world topologies, it was found that topology can have a significant effect on the achievable entanglement rates, with one order of magnitude difference between topologies. Finally, we find that the benefits of multipath routing are a maximum for short quantum memory decoherence times, and intermediate values of entanglement generation probability. Hence the protocols developed can benefit NISQ quantum network control and design.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-06T18:06:00Z</published>
+    <arxiv:comment>13 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Evan Sutcliffe</name>
+    </author>
+    <author>
+      <name>Alejandra Beghelli</name>
+    </author>
+    <arxiv:doi>10.1109/TQE.2023.3329714</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TQE.2023.3329714" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.00634v2</id>
+    <title>Swapped Entanglement in High-Dimensional Quantum Systems</title>
+    <updated>2026-08-13T14:14:23Z</updated>
+    <link href="https://arxiv.org/abs/2508.00634v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.00634v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement swapping is a fundamental protocol in quantum information processing that enables the distribution of entanglement between distant quantum systems and plays a central role in quantum communication networks. In this work, we investigate entanglement swapping in arbitrary-dimensional quantum systems (qudits) and provide a quantitative analysis of the resulting entanglement distribution. Using I-concurrence and negativity as entanglement measures, we derive and analyze the average swapped entanglement generated by generalized Bell-state measurements. Our results show that increasing the system dimension enhances the efficiency of entanglement distribution, with high-dimensional systems exhibiting superior performance compared to their qubit counterparts. We further examine the implications of high-dimensional entanglement swapping for long-distance quantum communication and teleportation protocols relevant to quantum repeater architectures. In addition, we study the effects of noise by considering mixed entangled qudit states and analyze the behavior of the swapped entanglement as a function of fidelity and system dimension. The results demonstrate that higher-dimensional systems provide improved robustness against noise, highlighting their potential advantages for future quantum communication technologies.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-01T13:49:33Z</published>
+    <arxiv:comment>8 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Inf. Process. 25, 265 (2026)</arxiv:journal_ref>
+    <author>
+      <name>S. M. Zangi</name>
+    </author>
+    <author>
+      <name>Chitra Shukla</name>
+    </author>
+    <author>
+      <name>Khalid Naseer</name>
+    </author>
+    <author>
+      <name>Saeed Haddadi</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-026-05289-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-026-05289-9" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1307.5462v1</id>
+    <title>Demonstration of active routing of entanglement in a multi-user network</title>
+    <updated>2013-07-20T21:02:10Z</updated>
+    <link href="https://arxiv.org/abs/1307.5462v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.5462v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We implement an entanglement distribution network based on wavelength-multiplexing and optical switching for quantum communication applications. Using a high-brightness source based on spontaneous parametric down-conversion in periodically-poled lithium niobate waveguides, we generate polarisation entangled photon pairs with a broad spectrum covering the telecom wavelengths around 1550nm. The photon pairs have entanglement fidelities up to 99%, and are distributed via passive wavelength multiplexing in a static multi-user network. We furthermore demonstrate a possible network application in a scenario with a single centralised source dynamically allocating two-party entanglement to any pair of users by means of optical switches. The whole system, from the pump laser up to the receivers, is fibre and waveguide based, resulting in maximal stability, minimal losses and the advantage of readily integrable telecom components in the 1550nm range.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-07-20T21:02:10Z</published>
+    <arxiv:comment>4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>I. Herbauts</name>
+    </author>
+    <author>
+      <name>B. Blauensteiner</name>
+    </author>
+    <author>
+      <name>A. Poppe</name>
+    </author>
+    <author>
+      <name>T. Jennewein</name>
+    </author>
+    <author>
+      <name>H. Hübel</name>
+    </author>
+    <arxiv:doi>10.1364/OE.21.029013</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1364/OE.21.029013" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.20674v1</id>
+    <title>Task Concurrency and Compatibility in Measurement-Based Quantum Networks</title>
+    <updated>2026-02-24T08:22:53Z</updated>
+    <link href="https://arxiv.org/abs/2602.20674v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.20674v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Measurement-Based Quantum Networks (MBQNs) rely on multipartite pre-shared entanglement resources to satisfy entanglement requests. Traditional designs optimize these resources for individual tasks, neglecting that multiple tasks may arrive concurrently and compete for the same entanglement. We introduce compatibility as a design-level metric, capturing whether concurrent tasks can be satisfied by the same entanglement resources. We define a worst-case notion of compatibility where nodes are prevented from coordinating after task arrival and illustrate why tasks may be incompatible. Furthermore, we explore compatibility extensions that account for stochastic arrivals and the capability to supplement the pre-shared entanglement with additional entanglement on-demand, and show that incompatibility differs structurally dependent on the set of concurrent tasks. We argue that compatibility should be used for resource state design, building the foundation for determining which task pairs the network should support with pre-shared entanglement and which require execution-time coordination. Numerical simulations demonstrate this potential, with $(G,1)$-compatibility achieving a 40%-55% gain in simultaneously supported tasks relative to the single-task baseline. By incorporating compatibility as a fundamental design objective, quantum networks can move beyond single-task optimization towards scalable, robust architectures that effectively balance proactive entanglement distribution and supplemental reactive coordination.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-24T08:22:53Z</published>
+    <arxiv:comment>To be published in 2026 International Conference on Quantum Communications, Networking, and Computing (QCNC)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>2026 International Conference on Quantum Communications, Networking, and Computing (QCNC)</arxiv:journal_ref>
+    <author>
+      <name>Jakob Kaltoft Søndergaard</name>
+    </author>
+    <author>
+      <name>René Bødker Christensen</name>
+    </author>
+    <author>
+      <name>Petar Popovski</name>
+    </author>
+    <arxiv:doi>10.1109/QCNC69040.2026.00074</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/QCNC69040.2026.00074" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.07067v1</id>
+    <title>Concurrence triangle induced genuine multipartite entanglement measure</title>
+    <updated>2022-12-14T07:27:38Z</updated>
+    <link href="https://arxiv.org/abs/2212.07067v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.07067v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the quantification of genuine multipartite entanglement (GME) for general multipartite states. A set of inequalities satisfied by the entanglement of $N$-partite pure states is derived by exploiting the restrictions on entanglement distributions, showing that the bipartite entanglement between each part and its remaining ones cannot exceed the sum of the other partners with their remaining ones. Then a series of triangles, named concurrence triangles, are established corresponding to these inequalities. Proper genuine multipartite entanglement measures are thus constructed by using the geometric mean area of these concurrence triangles, which are non-increasing under local operation and classical communication. The GME measures classify which parts are separable or entangled with the rest ones for non genuine entangled pure states. The GME measures for mixed states are given via the convex roof construction, and a witness to detect the GME of multipartite mixed states is presented by an approach based on state purifications. Detailed examples are given to illustrate the effectiveness of our GME measures.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-14T07:27:38Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Results in Physics 44 (2023) 106155</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Xiang Jin</name>
+    </author>
+    <author>
+      <name>Yuan-Hong Tao</name>
+    </author>
+    <author>
+      <name>Yao-Ting Gui</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <author>
+      <name>Xianqing Li-Jost</name>
+    </author>
+    <author>
+      <name>Cong-Feng Qiao</name>
+    </author>
+    <arxiv:doi>10.1016/j.rinp.2022.106155</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.rinp.2022.106155" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.07272v2</id>
+    <title>A Large-Scale Reconfigurable Multiplexed Quantum Photonic Network</title>
+    <updated>2025-01-27T18:25:08Z</updated>
+    <link href="https://arxiv.org/abs/2501.07272v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.07272v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement distribution in quantum networks will enable next-generation technologies for quantum-secured communications, distributed quantum computing and sensing. Future quantum networks will require dense connectivity, allowing multiple users to share entanglement in a reconfigurable and multiplexed manner, while long-distance connections are established through the teleportation of entanglement, or entanglement swapping. While several recent works have demonstrated fully connected, local multi-user networks based on multiplexing, extending this to a global network architecture of interconnected local networks remains an outstanding challenge. Here we demonstrate the next stage in the evolution of multiplexed quantum networks: a prototype global reconfigurable network where entanglement is routed and teleported in a flexible and multiplexed manner between two local multi-user networks composed of four users each. At the heart of our network is a programmable 8x8-dimensional multi-port circuit that harnesses the natural mode-mixing process inside a multi-mode fibre to implement on-demand high-dimensional operations on two independent photons carrying eight transverse-spatial modes. Our circuit design allows us to break away from the limited planar geometry and bypass the control and fabrication challenges of conventional integrated photonic platforms. Our demonstration showcases the potential of this architecture for enabling large-scale, global quantum networks that offer versatile connectivity while being fully compatible with an existing communications infrastructure.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-13T12:35:41Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Natalia Herrera Valencia</name>
+    </author>
+    <author>
+      <name>Annameng Ma</name>
+    </author>
+    <author>
+      <name>Suraj Goel</name>
+    </author>
+    <author>
+      <name>Saroch Leedumrongwatthanakun</name>
+    </author>
+    <author>
+      <name>Francesco Graffitti</name>
+    </author>
+    <author>
+      <name>Alessandro Fedrizzi</name>
+    </author>
+    <author>
+      <name>Will McCutcheon</name>
+    </author>
+    <author>
+      <name>Mehul Malik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.39690v1</id>
+    <title>Scaling Laws of Quantum Networks: An Entanglement Transport Framework</title>
+    <updated>2026-09-30T13:16:17Z</updated>
+    <link href="https://arxiv.org/abs/2609.39690v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.39690v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As quantum networks move toward multi-user architectures, a central question is how the performance of entanglement distribution scales with the numbers of network nodes $N$ and active users $M$, yet existing studies use different objectives, resource assumptions, and normalizations. To account for delivery distance under multi-user demand, we define entanglement transport, which weights each delivered Bell pair meeting a fixed fidelity threshold by its endpoint separation. In a two-layer framework, (i) a resource layer measures capacity per activation slot under different aggregation regimes, and (ii) a physical layer measures service per second under implementation constraints. For matched implementations with a bounded number of activation slots per second, asymptotic-aggregation capacity sets a service ceiling, whereas achievable service must be established separately. On expanding honeycomb lattices with one random session, fixed-window entanglement-percolation constructions achieve $Θ(N^{-1})$ entanglement transport per activation slot below their thresholds and $Θ(\sqrt N)$ above them. For homogeneous chains, asymptotic aggregation exceeds fixed-window capacity by a factor $Θ(N^2/M)$, and in spatial expansion a noisy physical implementation achieves $Θ(M/N)$ service per second. These examples show that entanglement-transport scaling depends not only on connectivity but also on resource aggregation and physical implementation. The framework provides a common basis on which quantum-network scaling laws can be established.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T13:16:17Z</published>
+    <arxiv:comment>36 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jaemin Kim</name>
+    </author>
+    <author>
+      <name>Petar Popovski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.24437v1</id>
+    <title>Spatial Superposition as a Forwarding Primitive for Entanglement Routing</title>
+    <updated>2026-12-15T13:11:29Z</updated>
+    <link href="https://arxiv.org/abs/2612.24437v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.24437v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement routing separates route selection, a control-plane task, from forwarding, the data-plane realization of the selected route. Conventional repeater-based forwarding provisions elementary entanglement on selected links and relies on repeater operations. This mode requires the selected route to be supported by operational capabilities for elementary-entanglement provisioning and entanglement-connection operations, which may be limiting in heterogeneous or capability-constrained quantum networks. This paper introduces spatial-superposition forwarding as a flexible data-plane primitive for implementing selected routes under such constraints. Rather than relying on homogeneous repeater capabilities at every forwarding stage, the proposed primitive uses coherent propagation through spatially superposed links, making the route itself part of the forwarding semantics. For correlated depolarizing channels, used as a quantum analogue of classical burst-error models, we analytically prove that the Bell-state fidelity of the routed entangled resource converges to unity with the number of forwarding stages at every non-zero noise level, including the zero-quantum-capacity point of the considered model. This shows that capability constraints along a route can be turned from blocking conditions into part of the forwarding mechanism itself. Simulations with the Q2NS quantum network simulator confirm rapid convergence of fidelity and concurrence, robustness to randomly heterogeneous channel parameters, and Bell-state identification from classical measurements.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-15T13:11:29Z</published>
+    <arxiv:comment>Accepted manuscript for publication in IEEE INFOCOM 2027. This work has been funded by the European Union under Horizon Europe ERC-CoG grant QNattyNet ("Quantum-Native Communication Networks: from Quantum Message to Quantum Functioning"), n.101169850. Details at https://qnattynet.quantuminternet.it</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Claudio Pellitteri</name>
+    </author>
+    <author>
+      <name>Adam Pearson</name>
+    </author>
+    <author>
+      <name>Francesco Mazza</name>
+    </author>
+    <author>
+      <name>Rajiuddin Sk</name>
+    </author>
+    <author>
+      <name>Marcello Caleffi</name>
+    </author>
+    <author>
+      <name>Angela Sara Cacciapuoti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0702253v4</id>
+    <title>Two-spin entanglement distribution near factorized states</title>
+    <updated>2007-07-30T10:04:27Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0702253v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0702253v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We study the two-spin entanglement distribution along the infinite $S=1/2$ chain described by the XY model in a transverse field; closed analytical expressions are derived for the one-tangle and the concurrences $C_r$, $r$ being the distance between the two possibly entangled spins, for values of the Hamiltonian parameters close to those corresponding to factorized ground states. The total amount of entanglement, the fraction of such entanglement which is stored in pairwise entanglement, and the way such fraction distributes along the chain is discussed, with attention focused on the dependence on the anisotropy of the exchange interaction. Near factorization a characteristic length-scale naturally emerges in the system, which is specifically related with entanglement properties and diverges at the critical point of the fully isotropic model. In general, we find that anisotropy rule a complex behavior of the entanglement properties, which results in the fact that more isotropic models, despite being characterized by a larger amount of total entanglement, present a smaller fraction of pairwise entanglement: the latter, in turn, is more evenly distributed along the chain, to the extent that, in the fully isotropic model at the critical field, the concurrences do not depend on $r$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-02-27T12:06:26Z</published>
+    <arxiv:comment>14 pages, 6 figures. Final version</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>J. Phys. A: Math. Theor. 40 9845 (2007)</arxiv:journal_ref>
+    <author>
+      <name>Fabrizio Baroni</name>
+    </author>
+    <author>
+      <name>Andrea Fubini</name>
+    </author>
+    <author>
+      <name>Valerio Tognetti</name>
+    </author>
+    <author>
+      <name>Paola Verrucchi</name>
+    </author>
+    <arxiv:doi>10.1088/1751-8113/40/32/010</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1751-8113/40/32/010" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.08801v1</id>
+    <title>Entanglement polygon inequality in qudit systems</title>
+    <updated>2022-05-18T08:59:18Z</updated>
+    <link href="https://arxiv.org/abs/2205.08801v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.08801v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement is one of important resources for quantum communication tasks. Most of results are focused on qubit entanglement. Our goal in this work is to characterize the multipartite high-dimensional entanglement. We firstly derive an entanglement polygon inequality for the $q$-concurrence, which manifests the relationship among all the "one-to-group" marginal entanglements in any multipartite qudit system. This implies lower and upper bounds for the marginal entanglement of any three-qudit system. We further extend to general entanglement distribution inequalities for high-dimensional entanglement in terms of the unified-$(r, s)$ entropy entanglement including Tsallis entropy, Rényi entropy, and von Neumann entropy entanglement as special cases. These results provide new insights into characterizing bipartite high-dimensional entanglement in quantum information processing.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-18T08:59:18Z</published>
+    <arxiv:comment>11 pages + 4 figures. Accepted in Phys. Rev. A (2022)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Xue Yang</name>
+    </author>
+    <author>
+      <name>Yan-Han Yang</name>
+    </author>
+    <author>
+      <name>Ming-Xing Luo</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.105.062402</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.105.062402" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04767v2</id>
+    <title>Scheduling Concurrent Entanglement Requests in Quantum Networks</title>
+    <updated>2026-07-31T10:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.04767v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04767v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates resource allocation for entanglement distribution in multi-node, multi-channel quantum networks at the metropolitan scale. A multi-slot quantum network simulation framework is developed across physical and network layers, incorporating heterogeneous link characteristics, limited quantum memories, request queuing, retry mechanisms, and concurrent entanglement distribution. Based on this framework, a centralized scheduling architecture is proposed to coordinate quantum memories, communication channels, and routing paths for multiple simultaneous entanglement requests. Three classes of resource allocation strategies are evaluated: heuristic approaches, a mixed-integer linear programming (MILP) optimization method, and a Proximal Policy Optimization (PPO)-based reinforcement learning approach. The heuristic schemes reveal fundamental trade-offs between request delay and entanglement success rate: Dynamic Efficient minimizes delay, Success Enhancement improves success probability through adaptive multi-path allocation, and Static Efficient provides a balance between these objectives. The MILP approach achieves optimized resource allocation by jointly considering request handling and multi-path assignment, while the PPO-based method learns adaptive scheduling policies to improve overall performance. Simulation results demonstrate that these approaches provide different performance advantages in terms of request delay, entanglement success rate, capacity utilization, and request handling rate, highlighting the trade-offs between efficiency and reliability in metropolitan-scale quantum network scheduling.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-06T11:15:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gongyu Ni</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.14370v1</id>
+    <title>Unified monogamy and polygamy relations for multipartite systems</title>
+    <updated>2026-07-15T21:17:33Z</updated>
+    <link href="https://arxiv.org/abs/2607.14370v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.14370v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a bipartite entanglement measure $\mathcal{E}$ that satisfies the $γ$th-power monogamy inequality (Eq.~\eqref{e:chap1-ineq1}), and for its assisted counterpart $\mathcal{E}_a$ that obeys the $δ$th-power polygamy inequality (Eq.~\eqref{e:chap1-ineq2}), we introduce a unified, tunable framework indexed by a parameter $m\geq1$. Within this framework, we derive two hierarchical families of refined inequalities: 
+  a tightened $α$-power monogamy relation for $\mathcal{E}$, valid for all $α\geq mγ$; 
+  a tightened $β$-power polygamy relation for $\mathcal{E}_a$, applicable for $(m-1)δ&lt; β\leq mδ$. 
+  As $m$ increases, the bounds become progressively tighter, recovering known results at $m=1$. Notably, the optimal monogamy bound emerges as a piecewise function of $α$, with additional correction terms activated as $α$ crosses successive integer thresholds, thereby offering a sharper characterization of entanglement distribution.
+  We demonstrate that our results generalize and strengthen existing monogamy and polygamy relations through analytical comparisons and numerical evaluations using concurrence and concurrence of assistance. This hierarchical, parameterized approach offers enhanced and flexible tools for applications in quantum communication, quantum networks, and multipartite quantum information processing.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-15T21:17:33Z</published>
+    <arxiv:comment>14pp</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quant. Information Process. (2026) 25:61 (16pp)</arxiv:journal_ref>
+    <author>
+      <name>Yue Cao</name>
+    </author>
+    <author>
+      <name>Naihuan Jing</name>
+    </author>
+    <author>
+      <name>Kailash Misra</name>
+    </author>
+    <author>
+      <name>Yiling Wang</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-026-05076-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-026-05076-6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1110.1461v1</id>
+    <title>State transfer in dissipative and dephasing environments</title>
+    <updated>2011-10-07T09:07:11Z</updated>
+    <link href="https://arxiv.org/abs/1110.1461v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1110.1461v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>By diagonalization of a generalized superoperator for solving the master equation, we investigated effects of dissipative and dephasing environments on quantum state transfer, as well as entanglement distribution and creation in spin networks. Our results revealed that under the condition of the same decoherence rate $γ$, the detrimental effects of the dissipative environment are more severe than that of the dephasing environment. Beside this, the critical time $t_c$ at which the transfer fidelity and the concurrence attain their maxima arrives at the asymptotic value $t_0=π/2λ$ quickly as the spin chain length $N$ increases. The transfer fidelity of an excitation at time $t_0$ is independent of $N$ when the system subjects to dissipative environment, while it decreases as $N$ increases when the system subjects to dephasing environment. The average fidelity displays three different patterns corresponding to $N=4r+1$, $N=4r-1$ and $N=2r$. For each pattern, the average fidelity at time $t_0$ is independent of $r$ when the system subjects to dissipative environment, and decreases as $r$ increases when the system subjects to dephasing environment. The maximum concurrence also decreases as $N$ increases, and when $N\rightarrow\infty$, it arrives at an asymptotic value determined by the decoherence rate $γ$ and the structure of the spin network.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-10-07T09:07:11Z</published>
+    <arxiv:comment>12 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>European Physical Journal D, 2010, 59(3): 497-507</arxiv:journal_ref>
+    <author>
+      <name>Ming-Liang Hu</name>
+    </author>
+    <arxiv:doi>10.1140/epjd/e2010-00183-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1140/epjd/e2010-00183-7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1511.00903v1</id>
+    <title>Monolithic Semiconductor Chips as a Source for Broadband Wavelength-Multiplexed Polarization Entangled Photons</title>
+    <updated>2015-11-03T13:29:25Z</updated>
+    <link href="https://arxiv.org/abs/1511.00903v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1511.00903v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generating entangled photons from a monolithic chip is a major milestone towards real-life applications of optical quantum information processing including quantum key distribution and quantum computing. Ultrabroadband entangled photons are of particular interest to various applications such as quantum metrology and multi-party entanglement distribution. In this work, we demonstrate the direct generation of broadband wavelength multiplexed polarization entangled photons from a semiconductor chip for the first time. Without the use of any on-chip compensation, interferometry, entangled photons with a signal-idler separation as large as 95 nm in the telecom band were observed. The highest concurrence of 0.98$\pm$0.01 achieved in this work is also the highest, to the best of our knowledge, comparing to all previously demonstrated semiconductor waveguide sources. This work paves the way for fully integrated, ultrabroadband sources of polarization entangled photons.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-03T13:29:25Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Optics Express Vol. 24, Issue 13, pp. 15160-15170 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Dongpeng Kang</name>
+    </author>
+    <author>
+      <name>Ankita Anirban</name>
+    </author>
+    <author>
+      <name>Amr S. Helmy</name>
+    </author>
+    <arxiv:doi>10.1364/OE.24.015160</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1364/OE.24.015160" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.22680v2</id>
+    <title>Integrated polarization-entangled photon source for wavelength-multiplexed quantum networks</title>
+    <updated>2026-08-06T03:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2511.22680v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.22680v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entangled photons are fundamental resources for quantum communication, computing, and networking. Among them, polarization-entangled photon pairs play an important role due to their straightforward state manipulation and direct use in quantum key distribution, teleportation, and network protocols. However, realizing compact, efficient, and scalable polarization-entangled sources that meet the requirements of practical deployment remains a major challenge. Here, we present a simple yet high-performance on-chip polarization-entangled photon-pair source on thin-film lithium niobate (TFLN). Our device employs dual quasi-phase matching (D-QPM) that sequentially supports type-0 and type-I spontaneous parametric down-conversion in a single nanophotonic waveguide, eliminating the need for interferometers, polarization rotators, or other complex circuits. The source directly produces high-fidelity Bell states with broad bandwidth, high brightness, and low noise. Using this integrated platform, we realize wavelength-multiplexed entanglement distribution in a four-user quantum network deployed over metropolitan fiber links up to 50 km. These results establish a robust and scalable pathway toward practical quantum communication systems and multi-user quantum mesh networks based on integrated photonics.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-27T18:30:01Z</published>
+    <arxiv:primary_category term="physics.optics"/>
+    <author>
+      <name>Xiaodong Shi</name>
+    </author>
+    <author>
+      <name>Yue Li</name>
+    </author>
+    <author>
+      <name>Jinyi Du</name>
+    </author>
+    <author>
+      <name>Lin Zhou</name>
+    </author>
+    <author>
+      <name>Ran Yang</name>
+    </author>
+    <author>
+      <name>En Teng Lim</name>
+    </author>
+    <author>
+      <name>Sakthi Sanjeev Mohanraj</name>
+    </author>
+    <author>
+      <name>Mengyao Zhao</name>
+    </author>
+    <author>
+      <name>Xu Chen</name>
+    </author>
+    <author>
+      <name>Xiaojie Wang</name>
+    </author>
+    <author>
+      <name>Guangxing Wu</name>
+    </author>
+    <author>
+      <name>Hao Hao</name>
+    </author>
+    <author>
+      <name>Veerendra Dhyani</name>
+    </author>
+    <author>
+      <name>Sihao Wang</name>
+    </author>
+    <author>
+      <name>Alexander Ling</name>
+    </author>
+    <author>
+      <name>Di Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.21256v1</id>
+    <title>Space-division multiplexed quantum key distribution exploiting multi-plane light conversion for few-mode fibers</title>
+    <updated>2026-07-23T12:27:46Z</updated>
+    <link href="https://arxiv.org/abs/2607.21256v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.21256v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As quantum key distribution (QKD) progresses from laboratory demonstrations toward practical deployment, quantum communi- cation networks increasingly require higher key rates and the ability to distribute independent secret keys among multiple users and network nodes. In this paper we present a promsing approach with multi-plane light conversion (MPLC) for demultiplexing entangled photons, transmitted through a few-mode fiber (FMF). We experimentally demonstrated a spatially multiplexed BBM92 QKD scheme. The modes are selectively excited through separate single-mode-fibers and subsequently separated by MPLC into distinct output ports. Unlike high-dimensional QKD based on coherent modal superpositions, our approach exploits distinguishable guided modes as parallel channels while preserving the entanglement required for QKD. For the multiplexed links, we obtain quantum bit error rates of $1.9 \pm 0.4\%$ for the channel 1 and $6.8 \pm 0.8\%$ for the channel 2. These results are relevant for scalable quantum-secured networks, space-division-multiplexed QKD systems, multi-user entanglement distribution, and future quantum internet architectures, where parallel quantum channels must be implemented without compromising the quantum correlations required for security.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-23T12:27:46Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Qian Zhang</name>
+    </author>
+    <author>
+      <name>Stefan Krause</name>
+    </author>
+    <author>
+      <name>Felix Kunzmann</name>
+    </author>
+    <author>
+      <name>Juergen W Czarske</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0109033v2</id>
+    <title>Four qubits can be entangled in nine different ways</title>
+    <updated>2002-03-18T11:11:33Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0109033v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0109033v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider a single copy of a pure four-partite state of qubits and investigate its behaviour under the action of stochastic local quantum operations assisted by classical communication (SLOCC). This leads to a complete classification of all different classes of pure states of four-qubits. It is shown that there exist nine families of states corresponding to nine different ways of entangling four qubits. The states in the generic family give rise to GHZ-like entanglement. The other ones contain essentially 2- or 3-qubit entanglement distributed among the four parties. The concept of concurrence and 3-tangle is generalized to the case of mixed states of 4 qubits, giving rise to a seven parameter family of entanglement monotones. Finally, the SLOCC operations maximizing all these entanglement monotones are derived, yielding the optimal single copy distillation protocol.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2001-09-06T11:37:42Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A, 65: 052112 (2002).</arxiv:journal_ref>
+    <author>
+      <name>F. Verstraete</name>
+    </author>
+    <author>
+      <name>J. Dehaene</name>
+    </author>
+    <author>
+      <name>B. De Moor</name>
+    </author>
+    <author>
+      <name>H. Verschelde</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.65.052112</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.65.052112" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.04701v1</id>
+    <title>Multiplexed entangled photon sources for all fiber quantum networks</title>
+    <updated>2016-05-16T09:48:42Z</updated>
+    <link href="https://arxiv.org/abs/1605.04701v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.04701v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ultimate goal of quantum information science is to build a global quantum network, which enables quantum resources to be distributed and shared between remote parties. Such quantum network can be realized by all fiber elements, which takes advantage of low transmission loss,low cost, scalable and mutual fiber communication techniques such as dense wavelength division multiplexing. Therefore high quality entangled photon sources based on fibers are on demanding for building up such kind of quantum network. Here we report multiplexed polarization and timebin entanglement photon sources based on dispersion shifted fiber operating at room temperature. High qualities of entanglement are characterized by using interference, Bell inequality and quantum state tomography. Simultaneous presence of entanglements in multichannel pairs of a 100GHz DWDM shows the great capacity for entanglements distribution over multi-users. Our research provides a versatile platform and moves a first step toward constructing an all fiber quantum network.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-16T09:48:42Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 94, 043810 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Yin-Hai Li Zhi-Yuan Zhou</name>
+    </author>
+    <author>
+      <name>Zhao-Huai Xu</name>
+    </author>
+    <author>
+      <name>Li-Xin Xu</name>
+    </author>
+    <author>
+      <name>Bao-Sen Shi</name>
+    </author>
+    <author>
+      <name>Guang-Can Guo</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.94.043810</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.94.043810" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.05865v1</id>
+    <title>Disorder-assisted distribution of entanglement in $XY$ spin chains</title>
+    <updated>2017-07-18T21:28:06Z</updated>
+    <link href="https://arxiv.org/abs/1707.05865v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.05865v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the creation and distribution of entanglement in disordered $XY$-type spin-$1/2$ chains for the paradigmatic case of a single flipped spin prepared on a fully polarized background. The local magnetic field is set to follow a disordered long-range-correlated sequence with power-law spectrum. Depending on the degree of correlations of the disorder, a set of extended modes emerge in the middle of the band yielding an interplay between localization and delocalization. As a consequence, a rich variety of entanglement distribution patterns arises, which we evaluate here through the concurrence between two spins. We show that, even in the presence of disorder, the entanglement wave can be pushed to spread out reaching distant sites and also enhance pairwise entanglement between the initial site and the rest of the chain. We also study the propagation of an initial maximally-entangled state through the chain and show that correlated disorder improves the transmission quite significantly when compared with the uncorrelated counterpart. Our work contributes in designing solid-state devices for quantum information processing in the realistic setting of correlated static disorder.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-18T21:28:06Z</published>
+    <arxiv:comment>11 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 96, 032315 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Guilherme M. A. Almeida</name>
+    </author>
+    <author>
+      <name>Francisco A. B. F. de Moura</name>
+    </author>
+    <author>
+      <name>Tony J. G. Apollaro</name>
+    </author>
+    <author>
+      <name>Marcelo L. Lyra</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.96.032315</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.96.032315" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.22998v1</id>
+    <title>A Resource Estimation Model for the Hardware-Software Co-Design of Distributed Quantum Architectures</title>
+    <updated>2026-07-25T02:26:41Z</updated>
+    <link href="https://arxiv.org/abs/2607.22998v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22998v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In distributed quantum computing (DQC), executing monolithic quantum circuits across multiple interconnected quantum processing units (QPUs) requires dedicated communication qubits to generate and distribute entanglement. Because the number of physical qubits within a QPU is finite, a trade-off emerges where allocating more communication qubits increases the capacity of quantum channels for concurrent non-local operations, but reduces the number of computational qubits available for local gate operations. Distributed quantum compilation routinely ignores this channel capacity, while hardware architects lack a method to determine it prior to quantum circuit partitioning. Moreover, scheduling entanglement on demand introduces severe latency, whereas pre-fetching exposes stored pairs to decoherence. We propose an economic order quantity model from perishable inventory theory to optimize the trade-off between entanglement distribution latency and the time cost of decoherence. The resulting estimate is driven by algorithmic demand and physical constraints, offering a dual application for the hardware-software co-design of high-performance DQC: for hardware architects, it gives the optimal allocation of dedicated communication qubits in static heterogeneous architectures; for compiler developers, it gives the optimal number to reserve dynamically in homogeneous architectures.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-25T02:26:41Z</published>
+    <arxiv:comment>4 pages, 1 figure, 1 table; accepted at the Workshop on DQC-SI: Distributed Quantum Computing Systems and Infrastructure, IEEE QCE 2026</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Raymond P. H. Wu</name>
+    </author>
+    <author>
+      <name>Chathurika Ranaweera</name>
+    </author>
+    <author>
+      <name>Sutharshan Rajasegarar</name>
+    </author>
+    <author>
+      <name>Ria Rushin Joseph</name>
+    </author>
+    <author>
+      <name>Jinho Choi</name>
+    </author>
+    <author>
+      <name>Seng W. Loke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.29601v1</id>
+    <title>Quantum connectivity of quantum networks</title>
+    <updated>2026-03-31T11:18:40Z</updated>
+    <link href="https://arxiv.org/abs/2603.29601v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.29601v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The practical utility of a quantum network depends on its ability to establish entanglement between arbitrary node pairs with quality sufficient to execute entanglement enabled tasks. This capability can be assessed globally, through aggregate performance over all node pairs, as well as locally, at the level of individual nodes. Since entanglement-based connections form a layer above the underlying physical topology, quantum connectivity is not adequately captured by classical topological connectivity metrics. To enable characterisation of the quantum connectivity at the level of the network (or its subnetworks), we introduce the quantum connectivity measure (QCM), which quantifies the average connection quality between pairs of network nodes. Further, we describe two quantities, the quantum-connected fraction (QCF) and the quantum clustering coefficient (QCC), naturally derived from the QCM, which capture important features of the functional connectivity of the quantum network at the level of the network and an individual node, respectively. These metrics of quantum connectivity depend crucially on the entanglement distribution protocol and the quantum network parameters in addition to its physical topology. We demonstrate the crucial distinction between topological and quantum connectivity, showing that even a fully connected graph can be functionally disconnected for quantum tasks if average network edge-concurrence falls below a critical threshold. These quantum connectivity metrics thus provide important tools for the design, optimization, and benchmarking of future quantum networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-31T11:18:40Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Md Sohel Mondal</name>
+    </author>
+    <author>
+      <name>Shashank Shekhar</name>
+    </author>
+    <author>
+      <name>Siddhartha Santra</name>
+    </author>
+    <arxiv:doi>10.1103/1zqp-ld26</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/1zqp-ld26" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.08025v1</id>
+    <title>Broadband Telecom Entanglement from an All-Fiber Type-0 Sagnac Source</title>
+    <updated>2026-10-06T09:18:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.08025v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.08025v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We demonstrate a compact, practical all-fiber source of non-degenerate telecom-band polarization-entangled photon pairs assembled from off-the-shelf components. The compact fiber-integrated architecture is designed to be affordable, straightforward to assemble and align, and compatible with existing optical-fiber infrastructure. Photon pairs are generated through type-0 spontaneous parametric down-conversion in a pigtailed periodically poled lithium-niobate waveguide embedded in a Sagnac interferometer. At 0.5 mW pump power, quantum-state tomography yields a Bell-state fidelity $F_{Φ^-}=0.850$, purity $P=0.836$, and concurrence $C=0.782$. A separate CHSH measurement gives $S=2.3301\pm0.0075$. The measured Bell-state fidelity is sufficient for the reconstructed polarization state to support qubit teleportation above the classical fidelity limit under ideal protocol operations. Analysis of the density matrix shows that approximately 96.7% of the population remains in the desired $|HH\rangle$-$|VV\rangle$ subspace, with a normalized coherence of approximately 0.86. A residual relative-phase offset indicates that local phase compensation could increase the Bell-state fidelity to approximately 0.8865. We further characterize the brightness--quality trade-off and obtain a corrected pair-rate slope of $(0.918\pm0.040)$ Mcps mW$^{-1}$. The broadband emission and fiber interfaces offer a route to multiuser entanglement distribution through off-the-shelf multichannel wavelength-division multiplexers with passbands matched to the signal and idler wavelengths.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T09:18:01Z</published>
+    <arxiv:comment>9 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Alessandro Cestelli</name>
+    </author>
+    <author>
+      <name>Spyridon Grountas</name>
+    </author>
+    <author>
+      <name>Scott Mc Haffie</name>
+    </author>
+    <author>
+      <name>Jun Gao</name>
+    </author>
+    <author>
+      <name>Val Zwiller</name>
+    </author>
+    <author>
+      <name>Ali Elshaari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.35401v1</id>
+    <title>Multipartite entanglement under relativistic mode decomposition</title>
+    <updated>2026-12-21T18:18:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.35401v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.35401v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate multipartite entanglement distributed among modes of a free Dirac field as seen by multiple relatively accelerated parties. Specifically, we explore three relativistic settings: uniformly accelerated observers in flat spacetime, static observers outside a Schwarzschild black hole, and quantum fields in an expanding universe. Using several multipartite entanglement probes, including concurrence fill, entropic fill, Markov gap, and L-entropy, we study the relativistic evolution of initially bipartite, tripartite, and quadripartite entangled states. Across the systems considered, the different quantities display qualitatively consistent behavior, while the detailed entanglement profiles depend sensitively on the underlying spacetime and the associated non-inertial parameters. The three scenarios exhibit distinct monotonicity properties together with characteristic patterns of entanglement enhancement and degradation. We further find that relativistic mode decomposition can partially distinguish quadripartite states that are degenerate with respect to the L-entropy in the inertial frame, thereby providing a finer characterization of their multipartite entanglement structure. Finally, using quantum teleportation as an operational probe, we analyze the corresponding success probabilities and show that they vary consistently with the relevant non-inertial parameters. These results illustrate how relativistic effects modify multipartite entanglement in which otherwise indistinguishable entanglement structures can be differentiated.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-21T18:18:28Z</published>
+    <arxiv:comment>44 pages, 14 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Byoungjoon Ahn</name>
+    </author>
+    <author>
+      <name>Jaydeep Kumar Basak</name>
+    </author>
+    <author>
+      <name>Keun-Young Kim</name>
+    </author>
+    <author>
+      <name>Yeong Han Park</name>
+    </author>
+    <author>
+      <name>Junggi Yoon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.15869v1</id>
+    <title>HOPPER: A Hop-by-hop Entanglement Distribution Protocol for Asynchronous Quantum Networks</title>
+    <updated>2026-05-15T11:36:01Z</updated>
+    <link href="https://arxiv.org/abs/2605.15869v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.15869v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The quantum Internet relies on the ability to distribute entangled quantum bits (ebits) between quantum memories at the end nodes, to perform applications like blind or distributed quantum computing that are impossible if end nodes are connected via a classical, i.e., non-quantum network. This need creates new challenges due to the fragile nature of entanglement, which decoheres over short timescales and cannot be amplified, buffered, or retransmitted. Two broad categories of approaches have been proposed in the scientific literature to realize such an entanglement distribution in a given path: one relying on a synchronous time-slotted model, and another one where intermediate nodes interact asynchronously. However, both of them implicitly assume a serial operation, where one ebit is established and made available to the application on end nodes before creating a new one. This is inefficient in long-range networks, with high transmission latencies, if the intermediate nodes have multiple memory qubits that could be used in parallel. To overcome this limitation, in this paper, we study the implications of multiplexing concurrent ebit requests on the same quantum, for both synchronous and asynchronous operation. Furthermore, for the latter, we define a novel distribution protocol, called HOPPER, where the intermediate nodes make autonomous and hop-by-hop decisions on the use of their local resources when establishing an ebit. With numerical simulations, we show that HOPPER is effective in handling multiple ebit requests in parallel, and it exhibits significantly better performance than a synchronous alternative in different scenarios.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-15T11:36:01Z</published>
+    <arxiv:comment>Accepted for oral presentation at IEEE ICCCN 2026</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Claudio Cicconetti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.09048v1</id>
+    <title>Reconfigurable Quantum Internet Service Provider</title>
+    <updated>2023-05-15T22:19:00Z</updated>
+    <link href="https://arxiv.org/abs/2305.09048v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.09048v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the recent developments in engineering quantum systems, the realization of scalable local-area quantum networks has become viable. However, the design and implementation of a quantum network is a holistic task that is way beyond the scope of an abstract design problem. As such, a testbed on which multiple disciplines can verify the design and implementation across a full networking stack has become a necessary infrastructure for the future development of quantum networks. In this work, we demonstrate the concept of quantum internet service provider (QISP), in analogy to the conventional ISP that allows for the sharing of classical information between the network nodes. The QISP is significant for the next-generation quantum networks as it coordinates the production, management, control, and sharing of quantum information across the end-users of a quantum network. We construct a reconfigurable QISP comprising both the quantum hardware and classical control software. Building on the fiber-based quantum-network testbed of the Center for Quantum Networks (CQN) at the University of Arizona (UA), we develop an integrated QISP prototype based on a Platform-as-a-Service (PaaS) architecture, whose classical control software is abstracted and modularized as an open-source QISP framework. To verify and characterize the QISP's performance, we demonstrate multi-channel entanglement distribution and routing among multiple quantum-network nodes with a time-energy entangled-photon source. We further perform field tests of concurrent services for multiple users across the quantum-network testbed. Our experiment demonstrates the robust capabilities of the QISP, laying the foundation for the design and verification of architectures and protocols for future quantum networks.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-15T22:19:00Z</published>
+    <arxiv:comment>7 pages,6 figures, 2023 IEEE International Conference on Communications</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>ICC 2023 - IEEE International Conference on Communications, Rome, Italy, 2023, pp. 3497-3503</arxiv:journal_ref>
+    <author>
+      <name>Zhaohui Yang</name>
+    </author>
+    <author>
+      <name>Chaohan Cui</name>
+    </author>
+    <arxiv:doi>10.1109/ICC45041.2023.10279003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ICC45041.2023.10279003" title="doi"/>
+  </entry>
+</feed>

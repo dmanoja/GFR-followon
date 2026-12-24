@@ -1,0 +1,19 @@
+{
+ "label": "m2",
+ "seed": 43,
+ "attenuation": 3.0,
+ "relay_memo": 50,
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3-4",
+   "hops": 3,
+   "memo": 2,
+   "approved": true,
+   "accepted": 29,
+   "mean_fidelity": 0.8756948474999999,
+   "first_s": 0.01547576251
+  }
+ ],
+ "cpu_s": 87.2
+}

@@ -1,0 +1,29 @@
+{
+ "label": "sp73",
+ "seed": 42,
+ "attenuation": 3.0,
+ "relay_memo": 20,
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3-4",
+   "hops": 3,
+   "memo": 7,
+   "approved": true,
+   "accepted": 92,
+   "mean_fidelity": 0.8756948475,
+   "first_s": 0.00552188751
+  },
+  {
+   "identity": 2,
+   "route": "1-2-3-5",
+   "hops": 3,
+   "memo": 3,
+   "approved": true,
+   "accepted": 42,
+   "mean_fidelity": 0.8756948474999998,
+   "first_s": 0.00292320001
+  }
+ ],
+ "cpu_s": 560.1
+}

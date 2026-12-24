@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/21i2bBZv2yigTaczaGP0FwHdX3g</id>
+  <title>arXiv Query: search_query=(abs:GFlowNet OR abs:GFlowNets OR abs:"generative flow network" OR abs:"generative flow networks") AND (abs:"entropy-regularized" OR abs:"entropy regularized" OR abs:"maximum entropy" OR abs:"soft Q-learning" OR abs:"soft actor-critic")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:24:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:GFlowNet+OR+(abs:GFlowNets+OR+(abs:%22generative+flow+network%22+OR+abs:%22generative+flow+networks%22)))+AND+(abs:%22entropy-regularized%22+OR+(abs:%22entropy+regularized%22+OR+(abs:%22maximum+entropy%22+OR+(abs:%22soft+Q-learning%22+OR+abs:%22soft+actor-critic%22))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>12</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2310.12934v3</id>
+    <title>Generative Flow Networks as Entropy-Regularized RL</title>
+    <updated>2024-02-25T19:39:24Z</updated>
+    <link href="https://arxiv.org/abs/2310.12934v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.12934v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recently proposed generative flow networks (GFlowNets) are a method of training a policy to sample compositional discrete objects with probabilities proportional to a given reward via a sequence of actions. GFlowNets exploit the sequential nature of the problem, drawing parallels with reinforcement learning (RL). Our work extends the connection between RL and GFlowNets to a general case. We demonstrate how the task of learning a generative flow network can be efficiently redefined as an entropy-regularized RL problem with a specific reward and regularizer structure. Furthermore, we illustrate the practical efficiency of this reformulation by applying standard soft RL algorithms to GFlowNet training across several probabilistic modeling tasks. Contrary to previously reported results, we show that entropic RL approaches can be competitive against established GFlowNet training methods. This perspective opens a direct path for integrating RL principles into the realm of generative flow networks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-19T17:31:40Z</published>
+    <arxiv:comment>AISTATS 2024 (Oral)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Daniil Tiapkin</name>
+    </author>
+    <author>
+      <name>Nikita Morozov</name>
+    </author>
+    <author>
+      <name>Alexey Naumov</name>
+    </author>
+    <author>
+      <name>Dmitry Vetrov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.15793v2</id>
+    <title>Proximal Policy Optimization for Amortized Discrete Sampling</title>
+    <updated>2026-11-02T14:09:36Z</updated>
+    <link href="https://arxiv.org/abs/2606.15793v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.15793v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper explores policy gradient algorithms for training stochastic policies to sample from structured discrete probability distributions under the Generative Flow Network (GFlowNet) framework. Building on extensive theoretical connections between GFlowNets and entropy-regularized reinforcement learning, we derive equivalents of standard policy gradient algorithms for training GFlowNets, as well as experimentally explore their various methodological aspects, including baseline training and advantage estimation. Most importantly, our work is the first to derive and successfully apply proximal policy optimization to GFlowNets, showing its improved convergence speed and data efficiency compared to standard GFlowNet training objectives on benchmarks ranging from synthetic energies to molecular graph generation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-14T12:54:15Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Anna Zykova-Myzina</name>
+    </author>
+    <author>
+      <name>Timofei Gritsaev</name>
+    </author>
+    <author>
+      <name>Daniil Tiapkin</name>
+    </author>
+    <author>
+      <name>Nikita Morozov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.15474v2</id>
+    <title>Optimizing Backward Policies in GFlowNets via Trajectory Likelihood Maximization</title>
+    <updated>2025-03-03T14:08:48Z</updated>
+    <link href="https://arxiv.org/abs/2410.15474v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.15474v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Flow Networks (GFlowNets) are a family of generative models that learn to sample objects with probabilities proportional to a given reward function. The key concept behind GFlowNets is the use of two stochastic policies: a forward policy, which incrementally constructs compositional objects, and a backward policy, which sequentially deconstructs them. Recent results show a close relationship between GFlowNet training and entropy-regularized reinforcement learning (RL) problems with a particular reward design. However, this connection applies only in the setting of a fixed backward policy, which might be a significant limitation. As a remedy to this problem, we introduce a simple backward policy optimization algorithm that involves direct maximization of the value function in an entropy-regularized Markov Decision Process (MDP) over intermediate rewards. We provide an extensive experimental evaluation of the proposed approach across various benchmarks in combination with both RL and GFlowNet algorithms and demonstrate its faster convergence and mode discovery in complex environments.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-20T19:12:14Z</published>
+    <arxiv:comment>ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Timofei Gritsaev</name>
+    </author>
+    <author>
+      <name>Nikita Morozov</name>
+    </author>
+    <author>
+      <name>Sergey Samsonov</name>
+    </author>
+    <author>
+      <name>Daniil Tiapkin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.13655v1</id>
+    <title>Improving GFlowNets with Monte Carlo Tree Search</title>
+    <updated>2024-06-19T15:58:35Z</updated>
+    <link href="https://arxiv.org/abs/2406.13655v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.13655v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Flow Networks (GFlowNets) treat sampling from distributions over compositional discrete spaces as a sequential decision-making problem, training a stochastic policy to construct objects step by step. Recent studies have revealed strong connections between GFlowNets and entropy-regularized reinforcement learning. Building on these insights, we propose to enhance planning capabilities of GFlowNets by applying Monte Carlo Tree Search (MCTS). Specifically, we show how the MENTS algorithm (Xiao et al., 2019) can be adapted for GFlowNets and used during both training and inference. Our experiments demonstrate that this approach improves the sample efficiency of GFlowNet training and the generation fidelity of pre-trained GFlowNet models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-19T15:58:35Z</published>
+    <arxiv:comment>ICML 2024 SPIGM Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nikita Morozov</name>
+    </author>
+    <author>
+      <name>Daniil Tiapkin</name>
+    </author>
+    <author>
+      <name>Sergey Samsonov</name>
+    </author>
+    <author>
+      <name>Alexey Naumov</name>
+    </author>
+    <author>
+      <name>Dmitry Vetrov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.02213v3</id>
+    <title>Random Policy Evaluation Uncovers Policies of Generative Flow Networks</title>
+    <updated>2025-06-02T11:26:49Z</updated>
+    <link href="https://arxiv.org/abs/2406.02213v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.02213v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Generative Flow Network (GFlowNet) is a probabilistic framework in which an agent learns a stochastic policy and flow functions to sample objects proportionally to an unnormalized reward function. A number of recent works explored connections between GFlowNets and maximum entropy (MaxEnt) RL, which modifies the standard objective of RL agents by learning an entropy-regularized objective. However, the relationship between GFlowNets and standard RL remains largely unexplored, despite the inherent similarities in their sequential decision-making nature. While GFlowNets can discover diverse solutions through specialized flow-matching objectives, connecting them can simplify their implementation through established RL principles and improve RL's diverse solution discovery capabilities. In this paper, we bridge this gap by revealing a fundamental connection between GFlowNets and one RL's most basic components -- policy evaluation. Surprisingly, we find that the value function obtained from evaluating a uniform policy is closely associated with the flow functions in GFlowNets through the lens of flow iteration under certain structural conditions. Building upon these insights, we introduce a rectified random policy evaluation (RPE) algorithm, which achieves the same reward-matching effect as GFlowNets based on simply evaluating a fixed random policy in these cases, offering a new perspective. Empirical results across extensive benchmarks demonstrate that RPE achieves competitive results compared to previous approaches, shedding light on the previously overlooked connection between (non-MaxEnt) RL and GFlowNets.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-04T11:11:53Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Haoran He</name>
+    </author>
+    <author>
+      <name>Emmanuel Bengio</name>
+    </author>
+    <author>
+      <name>Qingpeng Cai</name>
+    </author>
+    <author>
+      <name>Ling Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.07735v3</id>
+    <title>Revisiting Non-Acyclic GFlowNets in Discrete Environments</title>
+    <updated>2025-09-11T14:32:19Z</updated>
+    <link href="https://arxiv.org/abs/2502.07735v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.07735v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Flow Networks (GFlowNets) are a family of generative models that learn to sample objects from a given probability distribution, potentially known up to a normalizing constant. Instead of working in the object space, GFlowNets proceed by sampling trajectories in an appropriately constructed directed acyclic graph environment, greatly relying on the acyclicity of the graph. In our paper, we revisit the theory that relaxes the acyclicity assumption and present a simpler theoretical framework for non-acyclic GFlowNets in discrete environments. Moreover, we provide various novel theoretical insights related to training with fixed backward policies, the nature of flow functions, and connections between entropy-regularized RL and non-acyclic GFlowNets, which naturally generalize the respective concepts and theoretical results from the acyclic setting. In addition, we experimentally re-examine the concept of loss stability in non-acyclic GFlowNet training, as well as validate our own theoretical findings.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-11T17:55:03Z</published>
+    <arxiv:comment>ICML 2025; minor corrections in proofs of Proposition 3.6 and 3.8 in v3, all results remain unchanged</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nikita Morozov</name>
+    </author>
+    <author>
+      <name>Ian Maksimov</name>
+    </author>
+    <author>
+      <name>Daniil Tiapkin</name>
+    </author>
+    <author>
+      <name>Sergey Samsonov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.01632v1</id>
+    <title>Relative Trajectory Balance is equivalent to Trust-PCL</title>
+    <updated>2025-09-01T17:17:25Z</updated>
+    <link href="https://arxiv.org/abs/2509.01632v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.01632v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent progress in generative modeling has highlighted the importance of Reinforcement Learning (RL) for fine-tuning, with KL-regularized methods in particular proving to be highly effective for both autoregressive and diffusion models. Complementing this line of work, the Relative Trajectory Balance (RTB) objective was recently introduced in the context of Generative Flow Networks (GFlowNets) to serve the same role of improving fine-tuning in sequential generative models. Building on prior work linking GFlowNets and maximum-entropy RL, we establish in this paper an equivalence between RTB and Trust-PCL, an off-policy RL method with KL regularization. This equivalence situates RTB within the broader theoretical landscape of KL-regularized RL, and clarifies its relationship to earlier methods. Leveraging this insight, we revisit an illustrative example from the RTB paper and show that KL-regularized RL methods achieve comparable performance, offering an alternative perspective to what was previously reported.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-01T17:17:25Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tristan Deleu</name>
+    </author>
+    <author>
+      <name>Padideh Nouri</name>
+    </author>
+    <author>
+      <name>Yoshua Bengio</name>
+    </author>
+    <author>
+      <name>Doina Precup</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.10309v2</id>
+    <title>Discrete Probabilistic Inference as Control in Multi-path Environments</title>
+    <updated>2024-05-27T20:58:38Z</updated>
+    <link href="https://arxiv.org/abs/2402.10309v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.10309v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of sampling from a discrete and structured distribution as a sequential decision problem, where the objective is to find a stochastic policy such that objects are sampled at the end of this sequential process proportionally to some predefined reward. While we could use maximum entropy Reinforcement Learning (MaxEnt RL) to solve this problem for some distributions, it has been shown that in general, the distribution over states induced by the optimal policy may be biased in cases where there are multiple ways to generate the same object. To address this issue, Generative Flow Networks (GFlowNets) learn a stochastic policy that samples objects proportionally to their reward by approximately enforcing a conservation of flows across the whole Markov Decision Process (MDP). In this paper, we extend recent methods correcting the reward in order to guarantee that the marginal distribution induced by the optimal MaxEnt RL policy is proportional to the original reward, regardless of the structure of the underlying MDP. We also prove that some flow-matching objectives found in the GFlowNet literature are in fact equivalent to well-established MaxEnt RL algorithms with a corrected reward. Finally, we study empirically the performance of multiple MaxEnt RL and GFlowNet algorithms on multiple problems involving sampling from discrete distributions.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-15T20:20:35Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tristan Deleu</name>
+    </author>
+    <author>
+      <name>Padideh Nouri</name>
+    </author>
+    <author>
+      <name>Nikolay Malkin</name>
+    </author>
+    <author>
+      <name>Doina Precup</name>
+    </author>
+    <author>
+      <name>Yoshua Bengio</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.06819v1</id>
+    <title>GFlowQEC: Generative Flow Networks that Learn to Sample Quantum LDPC Codes</title>
+    <updated>2026-11-04T17:31:57Z</updated>
+    <link href="https://arxiv.org/abs/2611.06819v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.06819v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Choosing a quantum error-correcting code for a real device means scoring candidates with circuit-level simulations so slow that only a few hundred can be run. So every evaluation counts, and a search is judged by how many good codes it finds per paid evaluation. Quantum LDPC codes built from a few group elements protect many logical qubits, but good ones are rare in a huge space. We introduce GFlowQEC, to our knowledge the first generative flow network (GFlowNet) for quantum code design. It builds a code one group element at a time and learns to propose codes in proportion to a power of their score. We train it once on scores from earlier searches, freeze it, and let it propose lifted-product codes with 180 physical qubits, scored by their distances. Ranking ten of its draws per paid call, it finds more than twice as many new top-scoring codes (inequivalent to any it was trained on) as tuned parallel tempering, even when tempering starts from GFlowQEC's training codes. It finds more than three and a half times as many as a supervised screen ranking ten random candidates per call. When both rank a hundred, the screen beats GFlowQEC, and does best ranking GFlowQEC's draws. Soft Q-learning, which shares the GFlowNet's optimal policy, does as well at one noise bias and better at the other, so the gain does not depend on the GFlowNet's training loss. Trained proposers can make a budget of expensive evaluations go further when good codes are rare.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-04T17:31:57Z</published>
+    <arxiv:comment>16 pages, 1 figure, 2 tables and 42 references</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Nuno Batista</name>
+    </author>
+    <author>
+      <name>Gabriel Falcao</name>
+    </author>
+    <author>
+      <name>Penousal Machado</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.14331v2</id>
+    <title>Maximum entropy GFlowNets with soft Q-learning</title>
+    <updated>2024-05-02T09:23:40Z</updated>
+    <link href="https://arxiv.org/abs/2312.14331v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.14331v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Flow Networks (GFNs) have emerged as a powerful tool for sampling discrete objects from unnormalized distributions, offering a scalable alternative to Markov Chain Monte Carlo (MCMC) methods. While GFNs draw inspiration from maximum entropy reinforcement learning (RL), the connection between the two has largely been unclear and seemingly applicable only in specific cases. This paper addresses the connection by constructing an appropriate reward function, thereby establishing an exact relationship between GFNs and maximum entropy RL. This construction allows us to introduce maximum entropy GFNs, which, in contrast to GFNs with uniform backward policy, achieve the maximum entropy attainable by GFNs without constraints on the state space.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-21T23:31:35Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>2024 Proceedings of The 27th International Conference on Artificial Intelligence and Statistics, in Proceedings of Machine Learning Research 238:2593-2601</arxiv:journal_ref>
+    <author>
+      <name>Sobhan Mohammadpour</name>
+    </author>
+    <author>
+      <name>Emmanuel Bengio</name>
+    </author>
+    <author>
+      <name>Emma Frejinger</name>
+    </author>
+    <author>
+      <name>Pierre-Luc Bacon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.03658v1</id>
+    <title>Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction</title>
+    <updated>2026-12-02T11:36:38Z</updated>
+    <link href="https://arxiv.org/abs/2612.03658v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.03658v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Probabilistic time series forecasting, essential in domains like healthcare and neuroscience, requires models capable of capturing uncertainty and intricate temporal dependencies. While deep learning has advanced forecasting, generating calibrated probability distributions over continuous future values remains challenging. We introduce Temporal Generative Flow Networks (Temporal GFNs), adapting Generative Flow Networks (GFNs) - a powerful framework for generating compositional objects - to this sequential prediction task. GFNs learn policies to construct objects (e.g. forecast trajectories) step-by-step, sampling final objects proportionally to a reward signal. However, applying GFNs directly to continuous time series necessitates addressing their inherently discrete action spaces and ensuring differentiability. Our framework tackles this by representing time series segments as states and sequentially generating future values via quantized actions chosen by a forward policy. We introduce two key innovations: (1) An adaptive, curriculum-based quantization strategy that dynamically adjusts the number of discretization bins based on reward improvement and policy entropy, balancing precision and exploration throughout training. (2) A straight-through estimator mechanism enabling the forward policy to output both discrete (hard) samples for trajectory construction and continuous (soft) samples for stable gradient propagation. Training utilizes a trajectory balance loss objective, ensuring flow consistency, augmented by an entropy regularizer. We provide theoretical bounds on the quantization error's impact and the adaptive factor's range. We demonstrate how Temporal GFNs offer a principled way to leverage the structured generation capabilities of GFNs for probabilistic forecasting in continuous domains.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T11:36:38Z</published>
+    <arxiv:comment>NeurIPS 2025 (camera-ready version). 41 pages including appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nadhir Hassen</name>
+    </author>
+    <author>
+      <name>Zhen Zhang</name>
+    </author>
+    <author>
+      <name>Johan Verjans</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.23849v2</id>
+    <title>FlowNeg: GFlowNet-Guided Diverse Hard Negative Sampling for Knowledge Graph Embedding</title>
+    <updated>2026-11-27T09:44:39Z</updated>
+    <link href="https://arxiv.org/abs/2608.23849v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.23849v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Effective negative sampling for knowledge graph embedding (KGE) requires balancing three competing objectives: hardness, diversity, and the risk of sampling unobserved true facts. Uniform sampling provides broad coverage but often generates uninformative negatives, whereas hard-negative mining can reduce diversity and increase false-negative risk. We introduce FlowNeg, a context-conditioned hierarchical generative flow network that first selects a relation-compatible entity type and then samples an entity. FlowNeg learns a reward-proportional sampling distribution that favors challenging negatives while discounting structurally plausible false negatives, without explicitly evaluating rewards over all eligible entities. We theoretically characterize the target distribution under exact trajectory balance and bound deviations under approximate balance. Across 15 paired seeds with shared type support and equal search budgets, FlowNeg improves RotatE's mean reciprocal rank (MRR) over typed EMU by 0.0050 on FB15k-237 and 0.0030 on WN18RR, while comparisons with DANS-KGC and CoDiSS adaptations remain inconclusive. On both benchmarks, the paired 95\% confidence intervals for MRR differences between trajectory balance and each of maximum-entropy reinforcement learning and weighted likelihood included zero. On three larger knowledge graphs, FlowNeg achieves higher MRR than EMU within a 24-hour budget, at the cost of lower throughput and increased GPU memory usage.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T21:38:34Z</published>
+    <arxiv:comment>21 pages, 1 figure, accepted to EACL 2027 Main Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ibne Farabi Shihab</name>
+    </author>
+    <author>
+      <name>Naoshin Anzum Hridi</name>
+    </author>
+    <author>
+      <name>Joyanta Jyoti Mondal</name>
+    </author>
+  </entry>
+</feed>

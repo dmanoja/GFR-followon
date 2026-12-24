@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/MsUERunbCmOPwy/d1w+Uncudsyo</id>
+  <title>arXiv Query: search_query=(abs:GFlowNet OR abs:"generative flow network" OR abs:"diffusion model" OR abs:"diffusion models") AND (abs:"traffic engineering" OR abs:"multicommodity flow" OR abs:"multi-commodity flow" OR abs:"network routing" OR abs:"flow allocation")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:24:22Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:GFlowNet+OR+(abs:%22generative+flow+network%22+OR+(abs:%22diffusion+model%22+OR+abs:%22diffusion+models%22)))+AND+(abs:%22traffic+engineering%22+OR+(abs:%22multicommodity+flow%22+OR+(abs:%22multi-commodity+flow%22+OR+(abs:%22network+routing%22+OR+abs:%22flow+allocation%22))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2406.01901v1</id>
+    <title>Bifurcated Generative Flow Networks</title>
+    <updated>2024-06-04T02:12:27Z</updated>
+    <link href="https://arxiv.org/abs/2406.01901v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.01901v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Flow Networks (GFlowNets), a new family of probabilistic samplers, have recently emerged as a promising framework for learning stochastic policies that generate high-quality and diverse objects proportionally to their rewards. However, existing GFlowNets often suffer from low data efficiency due to the direct parameterization of edge flows or reliance on backward policies that may struggle to scale up to large action spaces. In this paper, we introduce Bifurcated GFlowNets (BN), a novel approach that employs a bifurcated architecture to factorize the flows into separate representations for state flows and edge-based flow allocation. This factorization enables BN to learn more efficiently from data and better handle large-scale problems while maintaining the convergence guarantee. Through extensive experiments on standard evaluation benchmarks, we demonstrate that BN significantly improves learning efficiency and effectiveness compared to strong baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-04T02:12:27Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Chunhui Li</name>
+    </author>
+    <author>
+      <name>Cheng-Hao Liu</name>
+    </author>
+    <author>
+      <name>Dianbo Liu</name>
+    </author>
+    <author>
+      <name>Qingpeng Cai</name>
+    </author>
+    <author>
+      <name>Ling Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.21437v2</id>
+    <title>Accurate Network Traffic Matrix Prediction via LEAD: a Large Language Model-Enhanced Adapter-Based Conditional Diffusion Model</title>
+    <updated>2026-02-02T16:13:21Z</updated>
+    <link href="https://arxiv.org/abs/2601.21437v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.21437v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Driven by the evolution toward 6G and AI-native edge intelligence, network operations increasingly require predictive and risk-aware adaptation under stringent computation and latency constraints. Network Traffic Matrix (TM), which characterizes flow volumes between nodes, is a fundamental signal for proactive traffic engineering. However, accurate TM forecasting remains challenging due to the stochastic, non-linear, and bursty nature of network dynamics. Existing discriminative models often suffer from over-smoothing and provide limited uncertainty awareness, leading to poor fidelity under extreme bursts. To address these limitations, we propose LEAD, a Large Language Model (LLM)-Enhanced Adapter-based conditional Diffusion model. First, LEAD adopts a "Traffic-to-Image" paradigm to transform traffic matrices into RGB images, enabling global dependency modeling via vision backbones. Then, we design a "Frozen LLM with Trainable Adapter" model, which efficiently captures temporal semantics with limited computational cost. Moreover, we propose a Dual-Conditioning Strategy to precisely guide a diffusion model to generate complex, dynamic network traffic matrices. Experiments on the Abilene and GEANT datasets demonstrate that LEAD outperforms all baselines. On the Abilene dataset, LEAD attains a remarkable 45.2% reduction in RMSE against the best baseline, with the error margin rising only marginally from 0.1098 at one-step to 0.1134 at 20-step predictions. Meanwhile, on the GEANT dataset, LEAD achieves a 0.0258 RMSE at 20-step prediction horizon which is 27.3% lower than the best baseline.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-29T09:16:05Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yu Sun</name>
+    </author>
+    <author>
+      <name>Yaqiong Liu</name>
+    </author>
+    <author>
+      <name>Nan Cheng</name>
+    </author>
+    <author>
+      <name>Jiayuan Li</name>
+    </author>
+    <author>
+      <name>Zihan Jia</name>
+    </author>
+    <author>
+      <name>Xialin Du</name>
+    </author>
+    <author>
+      <name>Mugen Peng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.01929v1</id>
+    <title>Dynamic Population Distribution Aware Human Trajectory Generation with Diffusion Model</title>
+    <updated>2025-11-02T14:06:29Z</updated>
+    <link href="https://arxiv.org/abs/2511.01929v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.01929v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Human trajectory data is crucial in urban planning, traffic engineering, and public health. However, directly using real-world trajectory data often faces challenges such as privacy concerns, data acquisition costs, and data quality. A practical solution to these challenges is trajectory generation, a method developed to simulate human mobility behaviors. Existing trajectory generation methods mainly focus on capturing individual movement patterns but often overlook the influence of population distribution on trajectory generation. In reality, dynamic population distribution reflects changes in population density across different regions, significantly impacting individual mobility behavior. Thus, we propose a novel trajectory generation framework based on a diffusion model, which integrates the dynamic population distribution constraints to guide high-fidelity generation outcomes. Specifically, we construct a spatial graph to enhance the spatial correlation of trajectories. Then, we design a dynamic population distribution aware denoising network to capture the spatiotemporal dependencies of human mobility behavior as well as the impact of population distribution in the denoising process. Extensive experiments show that the trajectories generated by our model can resemble real-world trajectories in terms of some critical statistical metrics, outperforming state-of-the-art algorithms by over 54%.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-02T14:06:29Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Qingyue Long</name>
+    </author>
+    <author>
+      <name>Can Rong</name>
+    </author>
+    <author>
+      <name>Tong Li</name>
+    </author>
+    <author>
+      <name>Yong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.14895v1</id>
+    <title>Effective Resistances and Commute Times in Sparse Random Geometric Graphs</title>
+    <updated>2026-06-12T19:00:33Z</updated>
+    <link href="https://arxiv.org/abs/2606.14895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.14895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The commute time between two nodes in a network - the expected number of steps for a random walk to travel from one node to the other and then return - is a metric of broad importance arising in community detection, network routing, dimensionality reduction, and diffusion modeling. For random geometric graphs (RGGs), in which nodes are placed at random in a spatial domain and connected pairwise wherever their Euclidean distance is below a threshold radius, the relationship between commute times and the embedding geometry remains poorly understood outside very dense settings (where the role of the geometry disappears and commute times degenerate to a sum of inverse degrees). We develop and numerically validate a model for approximating commute times in sparse RGGs on a torus by combining theoretically motivated geometric contributions with an inverse degree sum. The geometric terms include a universal logarithmic contribution from the Laplacian, a quadratic correction encoding the compact topology of the torus, and a quartic angular term reflecting the square anisotropy of the domain. We fit this model to samples of node pairs across a range of graph sizes and mean degrees, demonstrating good predictive performance and that the geometric terms contribute significantly to model fit. We then study the continuous perturbation of the model from a regular square lattice to a fully random geometric graph, further validating the functional model form through this transition and showing how commute times in sparse RGGs retain meaningful geometric information about the embedding space.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-12T19:00:33Z</published>
+    <arxiv:comment>20 pages, 5 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Filip O. Rupchin</name>
+    </author>
+    <author>
+      <name>Peter J. Mucha</name>
+    </author>
+  </entry>
+</feed>

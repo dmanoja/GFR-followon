@@ -1,0 +1,113 @@
+id,class,facets,exact_reference,learned_vs_classical,note
+566,B,E,no,none,DRL-based local traffic path assignment to mitigate link flooding attacks in AIoT; no solver comparison stated.
+567,U,,unclear,none,No abstract in the record.
+568,B,E,no,none,"Thesis on ML for network management including a sequence-to-sequence traffic planning algorithm; abstract truncated, no solver comparison visible."
+569,B,E,yes,mixed,Prediction-based multi-time-step segment routing reaches over 80% of optimal maximum-link-utilization performance with fewer routing changes.
+570,U,,unclear,none,No abstract in the record.
+571,B,E,no,wins,RL plus heuristic path scoring for SDN core routing reports lower latency and convergence time than OSPF and BGP.
+572,B,E,unclear,wins,Thesis: ILP and Tabu Search for controller placement; neural fast-reroute has lower switching latency than a rule-based scheme.
+573,U,,unclear,none,No abstract in the record.
+574,U,,unclear,none,No abstract in the record.
+575,X,,no,none,Editorial summarising a special issue of unrelated computer-science papers.
+576,A,E,yes,wins,MARL+GNN traffic engineering matches the DEFO constraint-programming optimizer in quality and cuts execution time from minutes to seconds.
+577,B,E,no,none,DRL with GNN plus local search optimizes WAN routing in 4.5 s on average; no solver comparison stated.
+578,B,E,no,wins,GNN-based differentiable TE improves about 25% over default OSPF and is tested as an initializer for TE solvers.
+579,X,,no,wins,"DRL road traffic-signal control beats pre-timed and actuated controllers; road traffic, not a communication network."
+580,B,E,no,none,Evolutionary strategies speed up training of DRL routing agents on NSFNET and GEANT2; no solver comparison.
+581,X,,no,none,"Hyperbolic temporal GNN predicts Internet round-trip time; prediction only, no routing or allocation decision."
+582,B,E,no,wins,DRL-TE traffic engineering in ns-3 reduces delay and improves utility versus widely used baselines and DDPG.
+583,X,,no,none,"Differentiable road traffic simulator for control and flow optimization; road traffic, not communication networks."
+584,B,E,no,none,"Geminet learns a duality-based iterative process for TE under topology changes; compared with learned HARP only, so B."
+585,B,E,no,none,"Survey comparing learning-based congestion control approaches, mainly RL, with rule-based ones; lists open problems."
+586,A,E,unclear,loses,Solver-free sequential algorithm beats TEAL and POP acceleration methods on link utilization; abstract does not say which baseline is learned.
+587,B,E,no,wins,ML traffic-forecasting framework; forecast-driven proactive TE improves throughput over reactive approaches and other forecasting methods.
+588,X,,no,none,Explainable RL for road traffic-signal control; not communication networks.
+589,A,E,yes,wins,Language-model TE framework reports top-tier link utilization and 10 to 100 times speedups over traditional TE solvers.
+590,X,,no,none,"Deep learning forecasts network flow bit rates; forecasting only, no routing decision."
+591,B,E,no,wins,PPO forwarding agent with offline path heuristic gains up to 36% throughput efficiency over two heuristics in wireless backhaul.
+592,B,F,unclear,mixed,"Neural routing policy for debris-removal missions: 32% mean optimality gap at 10 transfers, beats one heuristic, degrades at 30 and 50."
+593,B,F,yes,mixed,Neural combinatorial optimization for production scheduling shows an optimality gap to OR methods but faster scheduling time.
+594,B,F,yes,none,"Inference modifications (simulated annealing, beam search) reduce the optimality gap of neural solvers on CVRP benchmarks."
+595,B,F,yes,none,POMO RL solver reports 0.14% optimality gap on TSP100 and faster inference than earlier learned heuristics.
+596,B,F,yes,none,Flow-matching TSP solver is up to three orders of magnitude faster than diffusion baselines with competitive optimality gaps.
+597,B,F,yes,none,New decoder for constructive neural TSP solvers lowers average optimality gap on TSP100 from 1.16% to 0.62%.
+598,B,F,yes,mixed,"TSP comparison: LKH and GA-EAX under 0.02% gap, learned solvers 1-3% gap with sub-second inference. B: TSP, not network allocation."
+599,U,,unclear,none,No abstract in the record.
+600,B,F,yes,wins,GNN-guided heuristic for 2-edge-connectivity augmentation cuts optimality gap versus greedy baselines on instances with known optima.
+601,B,F,yes,none,"Training scheme improves neural solver generalization, reducing optimality gaps on TSP and CVRP versus standard training."
+602,B,F,yes,mixed,Transformer constructor plus large neighbourhood search for freight bundling beats metaheuristic baselines; under 2% gap to best exact baseline.
+603,U,,unclear,none,No abstract in the record.
+604,B,D,no,none,GFlowNet for UAV positioning trained with three soft-RL algorithms; reports better exploration and robustness than standard RL. No classical comparison.
+605,B,D,no,none,"Thesis extends GFlowNet and maximum-entropy RL equivalence to continuous spaces and trains with SAC. B: continuous, synthetic benchmarks only."
+606,B,D,no,none,State-space model parameterising a GFlowNet policy for molecule generation; unrelated application.
+607,A,D;F,yes,wins,Thesis: entropy-regularized GFlowNets for transit frequency setting and network design reach near-optimal solutions up to ten times faster than exact solvers.
+608,A,B,no,wins,RELiQ: RL with GNN for entanglement routing on local information outperforms local heuristics; similar or better than global-information heuristics.
+609,B,B,no,none,RL agent in SDN control plane selects entanglement paths under changing load; 100% request success. B: no baseline comparison stated.
+610,B,B,no,wins,"Q-learning on a Markov decision process finds repeater-chain policies improving on swap-as-soon-as-possible. B: single chain, no competing requests."
+611,B,B,no,none,Quantum deep RL for satellite entanglement routing compared only with classical deep RL; no rule-based or exact comparison.
+612,A,B,no,wins,SatQNet: RL with directed line GNN for entanglement routing in dynamic satellite topologies outperforms heuristic and learned approaches and generalizes.
+613,A,B,no,wins,DQN entanglement routing in a mobile space-air-ground network resolves 39% more teleportation requests than a shortest-path baseline.
+614,A,A;B;C,unclear,wins,Belief-state POMDP planner fused with GNN policy for quantum routing beats heuristic and learned baselines at lower decision cost than planner-only.
+615,A,A;B,unclear,wins,DRL selects entanglement distribution configuration per network slice under SLAs; reported near-optimal and better than static allocation.
+616,B,C,yes,none,"Decision-process framework for elementary-link policies with a proven optimal policy. B: elementary link only, no competing requests."
+617,B,B,no,none,Monograph outlining a secure quantum routing architecture that mentions graph learning and constrained RL; no results reported.
+618,B,C,yes,none,Age-of-entanglement MDP for a satellite repeater chain solved by relative value iteration; optimal policies beat swap-as-soon-as-possible. B: single chain.
+619,X,,no,none,RL routing between reasoning modes of language models; not network routing.
+620,X,,no,wins,RL versus a heuristic for optical alignment of satellite entanglement sources; not routing or allocation.
+621,X,,no,none,Diffusion model generating human mobility trajectories.
+622,B,E,no,none,Diffusion-model-enhanced DRL framework for 6G traffic control with a case study; no solver comparison.
+623,X,,no,none,"Conditional diffusion model predicts traffic matrices; prediction only, no allocation decision."
+624,X,,no,none,Model of commute times in sparse random geometric graphs.
+625,X,,no,none,Thesis on influence maximization and seed minimization algorithms for social networks.
+626,X,,no,none,Call for papers for a machine learning conference.
+627,X,,no,none,Editorial for a special issue on parallel architectures and energy-efficient computing.
+628,A,G,no,none,"Cross-validation of QuISP and SeQUeNCe: task completion times differ by a constant factor, fidelities agree under identical error parameters."
+629,B,G,no,none,SeQUeNCe polarization entanglement simulations validated against experimental results; very short abstract.
+630,B,G,no,none,Integrates four quantum network simulators including SeQUeNCe with an open 5G stack; measures post-quantum interface delay overhead.
+631,B,G,no,none,Q2NS quantum network simulator on ns-3 with several state backends; benchmarks show better computational efficiency than alternatives.
+632,B,G,no,none,"Replication data for the NetSquid simulator paper, including a quantum switch and repeater chains."
+633,B,G,no,none,Simulation code for the use cases of the NetSquid simulator paper.
+634,X,,no,none,"Randomized-benchmarking procedure estimating quantum network link fidelity, simulated in NetSquid; not routing or simulator validation."
+635,X,,no,none,NetSquid evaluation of noise effects on four quantum protocols; no routing or simulator validation.
+636,U,,unclear,none,No abstract in the record.
+637,B,B,no,none,Inter-domain quantum BGP with online top-K path selection via network benchmarking; lower resource consumption than other methods.
+638,B,G,no,none,Tool automating parameter sweeps over quantum network simulators for distributed quantum computing applications.
+639,X,,no,none,Code and data supplement for a link-benchmarking paper using NetSquid.
+640,A,G,yes,none,NetSquid and SeQUeNCe agree with an analytical Werner-swap oracle to machine precision; native event engines give differing fidelity distributions.
+641,X,,no,none,Simulation study of quantum Byzantine agreement under noise using the Aliro simulator.
+642,B,G,no,none,SeQUeNCe model of the CHSH game with a machine-learning optimization approaching the theoretical win rate; not routing.
+643,B,A,unclear,none,"Schedules multiple quantum circuits and concurrent entanglement generation on a shared network to minimise makespan. B: circuit distribution, not customer routing."
+644,A,A;G,no,none,Q-CAST versus Dijkstra variants in MQNS: Q-CAST better with high loss; single-channel Dijkstra better in ideal conditions by avoiding contention.
+645,X,,no,none,Quantum semantic sensing protocol for IoT simulated in NetSquid.
+646,X,,no,none,"RuleSet generation framework for application-layer integration, checked in QuISP."
+647,B,G,no,none,"Introduces SeQUeNCe; nine-router demonstration; reallocating memory by anticipated load raises capacity 69.1%. B: simulator description, not a validation."
+648,B,C;G,no,none,"Continuous-time Markov chain models of two quantum processor-network architectures, validated with NetSquid."
+649,B,G,no,none,Modular quantum network simulation module for ns-3 with physical and protocol-level models.
+650,U,,unclear,none,No abstract in the record.
+651,A,A;C;G,no,none,Formulates quantum network scheduling to serve user demand; Lyapunov-drift quadratic policies compared with a Max Weight class; extends QuISP.
+652,B,C;G,no,none,Analytic models optimise memory holding times for swapping across two links; validated with a discrete-event simulator.
+653,B,G,no,none,Extends SeQUeNCe with quantum transduction; simulation results align with theoretical predictions.
+654,U,,unclear,none,No abstract in the record.
+655,A,A;B,no,none,Bandit-based fidelity-threshold path selection plus request scheduling maximising total service rate for multiple requests; evaluated in NetSquid.
+656,A,A;C;G,unclear,none,"Mean-field loss-network model of congestion collapse under load, formulas checked against SeQUeNCe; admission control beats three baselines."
+657,B,G,no,none,"Raman scattering noise modelled as depolarization in NetSquid, validated against transmission demonstrations."
+658,X,,no,none,NetSquid assessment of key rates in a European satellite-linked quantum network architecture.
+659,B,G,no,none,Early SeQUeNCe photon-level simulations of metropolitan quantum networks; theoretical models validated against prior experiments.
+660,B,C;G,no,none,Satellite repeater link rate studied with an analytical model and QuISP simulation that validate each other.
+661,X,,no,none,Genetic algorithms with NetSquid simulations optimise repeater hardware parameters; not routing or allocation.
+662,B,A,no,none,Algorithms allocate a pre-distributed entanglement budget and qubit placement for one distributed circuit; NetSquid evaluation. B: single circuit.
+663,X,,no,none,NetSquid study of hardware requirements for verifiable blind quantum computing with a trapped-ion server.
+664,X,,no,none,"Proposed quantum antifraud risk framework for financial infrastructure, simulated on Qiskit and NetSquid."
+665,X,,no,none,Forensic readiness architecture for hybrid classical-quantum networks implemented in a NetSquid-based simulation.
+666,X,,no,none,NetSquid comparison of NV-centre and trapped-ion repeater chains yields a photon-efficiency times coherence-time rule.
+667,A,G,no,none,"First cross-validation of QuISP and SeQUeNCe: timing differs by a constant factor, fidelity agrees; appears to duplicate record 628."
+668,B,G,no,none,Review of quantum network simulation toolkits; notes many lack reliable verification methods.
+669,B,C;G,no,none,"Analytical entanglement-generation results integrated into SeQUeNCe, cutting computation over 60%; benchmarked against experimental data. B: link level only."
+670,B,G,no,none,Control-flow adaptation simulation method and the qns-3 simulator module for ns-3.
+671,B,A,no,none,"Compilation and scheduling framework for one distributed quantum program over a network. B: single program, no competing requests."
+672,B,C;G,no,none,"Markov-chain analytical throughput and latency estimates for repeater chains, offered as benchmarks for simulator validation."
+673,B,B,no,none,Online learning algorithms identify the best path between one node pair using link- or path-level benchmarking; NetSquid validation.
+674,B,G,no,none,Proposes using noisy quantum devices as simulators of quantum networks.
+675,X,,no,none,"Quantum network tomography protocols for bit-flip star networks, simulated in NetSquid."
+676,B,C;G,no,none,"Closed-form teleportation fidelity and rate for an intercity network, validated in NetSquid, used to optimise hardware requirements."
+677,A,A;G,no,none,Coherence-aware priority routing under congestion beats loss-only Dijkstra and FIFO baselines; custom simulator verified against NetSquid.

@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GkHVFmIcpi/l4jZmyUu6peIkS5s</id>
+  <title>arXiv Query: search_query=(abs:"entanglement routing" OR abs:"entanglement distribution" OR abs:"quantum network routing") AND (abs:"integer programming" OR abs:"integer program" OR abs:"linear programming" OR abs:"linear program" OR abs:"multicommodity flow" OR abs:"multi-commodity flow" OR abs:"optimality gap")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:23:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22entanglement+routing%22+OR+(abs:%22entanglement+distribution%22+OR+abs:%22quantum+network+routing%22))+AND+(abs:%22integer+programming%22+OR+(abs:%22integer+program%22+OR+(abs:%22linear+programming%22+OR+(abs:%22linear+program%22+OR+(abs:%22multicommodity+flow%22+OR+(abs:%22multi-commodity+flow%22+OR+abs:%22optimality+gap%22))))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>13</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.37900v1</id>
+    <title>A Neutral Atom-Based Hybrid Classical-Quantum Approach for the Entanglement Routing Problem</title>
+    <updated>2026-09-29T16:00:34Z</updated>
+    <link href="https://arxiv.org/abs/2609.37900v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.37900v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient end-to-end entanglement distribution in quantum information networks requires routing under limited resources and fidelity constraints. We study entanglement routing as a fidelity-constrained unsplittable multicommodity flow problem that maximizes the number of admitted requests. As a proof of concept, we integrate neutral-atom quantum optimization into a hybrid classical--quantum column-generation framework. A classical restricted master problem selects routes, while a pricing problem generates fidelity-feasible paths. We formulate this NP-hard constrained shortest-path pricing problem as a quadratic unconstrained binary optimization (QUBO) problem and address it with hardware-aware register embedding and instance-driven pulse shaping. To our knowledge, this is the first study of neutral-atom quantum optimization as a pricing oracle for fidelity-constrained entanglement routing. On small benchmark instances evaluated with neutral-atom processor emulators, the method, combined with warm-start and post-processing, achieves an optimality gap below 1% across all tested sizes; the selected simulated-annealing route-generation baseline exhibits gaps of up to 6%. These results indicate that the generated bitstrings can provide useful candidate routes for classical refinement within column generation. This proof of concept does not establish quantum utility or scalability; further evaluation on larger instances, against stronger classical baselines, and on quantum hardware is needed.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-29T16:00:34Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>M. Yassine Naghmouchi</name>
+    </author>
+    <author>
+      <name>Quentin Ma</name>
+    </author>
+    <author>
+      <name>Agathe Blaise</name>
+    </author>
+    <author>
+      <name>René Veyland</name>
+    </author>
+    <author>
+      <name>Wesley Coelho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.15501v1</id>
+    <title>Multi-Entanglement Routing Design over Quantum Networks</title>
+    <updated>2022-05-31T01:52:44Z</updated>
+    <link href="https://arxiv.org/abs/2205.15501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.15501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks are considered as a promising future platform for quantum information exchange and quantum applications, which have capabilities far beyond the traditional communication networks. Remote quantum entanglement is an essential component of a quantum network. How to efficiently design a multi-routing entanglement protocol is a fundamental yet challenging problem. In this paper, we study a quantum entanglement routing problem to simultaneously maximize the number of quantum-user pairs and their expected throughput. Our approach is to formulate the problem as two sequential integer programming steps. We propose efficient entanglement routing algorithms for the two integer programming steps and analyze their time complexity and performance bounds. Results of evaluation highlight that our approach outperforms existing solutions in both served quantum-user pairs numbers and the network expected throughput.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-31T01:52:44Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <arxiv:journal_ref>IEEE International Conference on Computer Communications 2022</arxiv:journal_ref>
+    <author>
+      <name>Yiming Zeng</name>
+    </author>
+    <author>
+      <name>Jiarui Zhang</name>
+    </author>
+    <author>
+      <name>Ji Liu</name>
+    </author>
+    <author>
+      <name>Zhenhua Liu</name>
+    </author>
+    <author>
+      <name>Yuanyuan Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.14304v1</id>
+    <title>Entanglement Distribution in a Quantum Network, a Multi-Commodity Flow-Based Approach</title>
+    <updated>2020-05-28T21:30:09Z</updated>
+    <link href="https://arxiv.org/abs/2005.14304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.14304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of optimising the achievable EPR-pair distribution rate between multiple source-destination pairs in a quantum internet, where the repeaters may perform a probabilistic bell-state measurement and we may impose a minimum end-to-end fidelity as a requirement. We construct an efficient linear programming formulation that computes the maximum total achievable entanglement distribution rate, satisfying the end-to-end fidelity constraint in polynomial time (in the number of nodes in the network). We also propose an efficient algorithm that takes the output of the linear programming solver as an input and runs in polynomial time (in the number of nodes) to produce the set of paths to be used to achieve the entanglement distribution rate. Moreover, we point out a practical entanglement generation protocol which can achieve those rates.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-28T21:30:09Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>IEEE Transactions on Quantum Engineering, 2020</arxiv:journal_ref>
+    <author>
+      <name>Kaushik Chakraborty</name>
+    </author>
+    <author>
+      <name>David Elkouss</name>
+    </author>
+    <author>
+      <name>Bruno Rijsman</name>
+    </author>
+    <author>
+      <name>Stephanie Wehner</name>
+    </author>
+    <arxiv:doi>10.1109/TQE.2020.3028172</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TQE.2020.3028172" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.11821v1</id>
+    <title>Maximizing Entanglement Routing Rate in Quantum Networks: Approximation Algorithms</title>
+    <updated>2022-07-19T02:54:54Z</updated>
+    <link href="https://arxiv.org/abs/2207.11821v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.11821v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There will be a fast-paced shift from conventional network systems to novel quantum networks that are supported by the quantum entanglement and teleportation, key technologies of the quantum era, to enable secured data transmissions in the next-generation of the Internet. Despite this prospect, migration to quantum networks cannot be done at once, especially on the aspect of quantum routing. In this paper, we study the maximizing entangled routing rate (MERR) problem. In particular, given a set of demands, we try to determine entangled routing paths for the maximum number of demands in the quantum network while meeting the network's fidelity. We first formulate the MERR problem using an integer linear programming (ILP) model to capture the traffic patent for all demands in the network. We then leverage the theory of relaxation of ILP to devise two efficient algorithms including HBRA and RRA with provable approximation ratios for the objective function. To deal with the challenge of the combinatorial optimization problem in big scale networks, we also propose the path-length-based approach (PLBA) to solve the MERR problem. Using both simulations and an open quantum network simulator platform to conduct experiments with real-world topologies and traffic matrices, we evaluate the performance of our algorithms and show up the success of maximizing entangled routing rate.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-19T02:54:54Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Tu N. Nguyen</name>
+    </author>
+    <author>
+      <name>Dung H. P. Nguyen</name>
+    </author>
+    <author>
+      <name>Dang H. Pham</name>
+    </author>
+    <author>
+      <name>Bing-Hong Liu</name>
+    </author>
+    <author>
+      <name>Hoa N. Nguyen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.07108v2</id>
+    <title>Scheduling in Quantum Satellite Networks: Fairness and Performance Optimization</title>
+    <updated>2025-12-15T17:56:43Z</updated>
+    <link href="https://arxiv.org/abs/2512.07108v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.07108v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum satellite networks offer a promising solution for achieving long-distance quantum communication by enabling entanglement distribution across global scales. This work formulates and solves the quantum satellite network scheduling problem by optimizing satellite-to-ground station pair assignments under realistic system and environmental constraints. Our framework accounts for limited satellite and ground station resources, fairness, entanglement fidelity thresholds, and real world non-idealities including atmospheric losses, weather and background noise. In addition, we incorporate the complexities of multi-satellite relays enabled via inter-satellite links. We propose an integer linear programming (ILP) based optimization framework that supports multiple scheduling objectives, allowing us to analyze tradeoffs between maximizing total entanglement distribution rate and ensuring fairness across ground station pairs. Our framework can also be used as a benchmark tool to measure the performance of other potential transmission scheduling policies.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-08T02:44:14Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Ashutosh Jayant Dikshit</name>
+    </author>
+    <author>
+      <name>Naga Lakshmi Anipeddi</name>
+    </author>
+    <author>
+      <name>Prajit Dhara</name>
+    </author>
+    <author>
+      <name>Saikat Guha</name>
+    </author>
+    <author>
+      <name>Deirdre Kilbane</name>
+    </author>
+    <author>
+      <name>Leandros Tassiulas</name>
+    </author>
+    <author>
+      <name>Don Towsley</name>
+    </author>
+    <author>
+      <name>Nitish K. Panigrahy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.13517v2</id>
+    <title>Efficient Entanglement Routing for Satellite-Aerial-Terrestrial Quantum Networks</title>
+    <updated>2025-09-04T16:35:32Z</updated>
+    <link href="https://arxiv.org/abs/2409.13517v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.13517v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the era of 6G and beyond, space-aerial-terrestrial quantum networks (SATQNs) are shaping the future of the global-scale quantum Internet. This paper investigates the collaboration among satellite, aerial, and terrestrial quantum networks to efficiently transmit high-fidelity quantum entanglements over long distances. We begin with a comprehensive overview of existing satellite-, aerial-, and terrestrial-based quantum networks. Subsequently, we address the entanglement routing problem with the objective of maximizing quantum network throughput by jointly optimizing path selection and entanglement generation rates (PS-EGR). Given that the original problem is formulated as a mixed-integer linear programming (MILP) problem, which is inherently intractable, we propose a Benders' decomposition (BD)-based algorithm to solve the problem efficiently. Numerical results validate the effectiveness of the proposed PS-EGR scheme, offering valuable insights into various optimizable factors within the system. Finally, we discuss the current challenges and propose promising avenues for future research in SATQNs.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-20T13:57:32Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yu Zhang</name>
+    </author>
+    <author>
+      <name>Yanmin Gong</name>
+    </author>
+    <author>
+      <name>Lei Fan</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Zhu Han</name>
+    </author>
+    <author>
+      <name>Yuanxiong Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.08894v1</id>
+    <title>Entanglement Distribution in Satellite-based Dynamic Quantum Networks</title>
+    <updated>2023-06-15T06:56:26Z</updated>
+    <link href="https://arxiv.org/abs/2306.08894v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.08894v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low Earth Orbit (LEO) satellites present a compelling opportunity for the establishment of a global quantum information network. However, satellite-based entanglement distribution from a networking perspective has not been fully investigated. Existing works often do not account for satellite movement over time when distributing entanglement and/or often do not permit entanglement distribution along inter-satellite links, which are two shortcomings we address in this paper. We first define a system model which considers both satellite movement over time and inter-satellite links. We next formulate the optimal entanglement distribution (OED) problem under this system model and show how to convert the OED problem in a dynamic physical network to one in a static logical graph which can be used to solve the OED problem in the dynamic physical network. We then propose a polynomial time greedy algorithm for computing satellite-assisted multi-hop entanglement paths. We also design an integer linear programming (ILP)-based algorithm to compute optimal solutions as a baseline to study the performance of our greedy algorithm. We present evaluation results to demonstrate the advantage of our model and algorithms.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-15T06:56:26Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Alena Chang</name>
+    </author>
+    <author>
+      <name>Yinxin Wan</name>
+    </author>
+    <author>
+      <name>Guoliang Xue</name>
+    </author>
+    <author>
+      <name>Arunabha Sen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.12354v2</id>
+    <title>Optimal Entanglement Distribution using Satellite Based Quantum Networks</title>
+    <updated>2022-05-26T02:00:05Z</updated>
+    <link href="https://arxiv.org/abs/2205.12354v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.12354v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent technological advancements in satellite based quantum communication has made it a promising technology for realizing global scale quantum networks. Due to better loss distance scaling compared to ground based fiber communication, satellite quantum communication can distribute high quality quantum entanglements among ground stations that are geographically separated at very long distances. This work focuses on optimal distribution of bipartite entanglements to a set of pair of ground stations using a constellation of orbiting satellites. In particular, we characterize the optimal satellite-to-ground station transmission scheduling policy with respect to the aggregate entanglement distribution rate subject to various resource constraints at the satellites and ground stations. We cast the optimal transmission scheduling problem as an integer linear programming problem and solve it efficiently for some specific scenarios. Our framework can also be used as a benchmark tool to measure the performance of other potential transmission scheduling policies.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-24T20:32:00Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Nitish K. Panigrahy</name>
+    </author>
+    <author>
+      <name>Prajit Dhara</name>
+    </author>
+    <author>
+      <name>Don Towsley</name>
+    </author>
+    <author>
+      <name>Saikat Guha</name>
+    </author>
+    <author>
+      <name>Leandros Tassiulas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04767v2</id>
+    <title>Scheduling Concurrent Entanglement Requests in Quantum Networks</title>
+    <updated>2026-07-31T10:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.04767v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04767v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates resource allocation for entanglement distribution in multi-node, multi-channel quantum networks at the metropolitan scale. A multi-slot quantum network simulation framework is developed across physical and network layers, incorporating heterogeneous link characteristics, limited quantum memories, request queuing, retry mechanisms, and concurrent entanglement distribution. Based on this framework, a centralized scheduling architecture is proposed to coordinate quantum memories, communication channels, and routing paths for multiple simultaneous entanglement requests. Three classes of resource allocation strategies are evaluated: heuristic approaches, a mixed-integer linear programming (MILP) optimization method, and a Proximal Policy Optimization (PPO)-based reinforcement learning approach. The heuristic schemes reveal fundamental trade-offs between request delay and entanglement success rate: Dynamic Efficient minimizes delay, Success Enhancement improves success probability through adaptive multi-path allocation, and Static Efficient provides a balance between these objectives. The MILP approach achieves optimized resource allocation by jointly considering request handling and multi-path assignment, while the PPO-based method learns adaptive scheduling policies to improve overall performance. Simulation results demonstrate that these approaches provide different performance advantages in terms of request delay, entanglement success rate, capacity utilization, and request handling rate, highlighting the trade-offs between efficiency and reliability in metropolitan-scale quantum network scheduling.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-06T11:15:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gongyu Ni</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.11272v1</id>
+    <title>Quantum Communication in 6G Satellite Networks: Entanglement Distribution Across Changing Topologies</title>
+    <updated>2023-07-21T00:02:43Z</updated>
+    <link href="https://arxiv.org/abs/2307.11272v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.11272v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LEO/VLEO satellites offer many attractive features, such as low transmission delay, they are expected to be an integral part of 6G. Global entanglement distribution over LEO and VLEO satellites network must reckon with satellite movement over time. Current studies do not fully capture the dynamic nature of satellite constellations. We model a dynamic LEO/VLEO satellite network as a time-varying graph and construct a sequence of static graphs to represent a dynamic network. We study the entanglement distribution problem between a set of source-destination node pairs in this dynamic network utilizing Multi-commodity Flow (MCF). Solving MCF over a sequence of graphs independently for each graph may produce a completely different set of paths. Changing the set of paths every time the graph topology changes may involve a significant amount of overhead, as an established set of paths must be taken down and a new set of paths established. We propose a technique that will avoid this overhead by computing only one set of paths P to be used over all the graphs in the sequence. The degraded performance offered by P may be viewed as the cost of using P. The benefit of using P is the overhead cost of path switching that can be avoided. We provide a cost-benefit analysis in a LEO/VLEO constellation for entanglement distribution between multiple source-destination pairs. Our extensive experimentation shows that a significant amount of savings in overhead can be achieved if one is willing to accept a slightly degraded performance.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-21T00:02:43Z</published>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>A. Sen</name>
+    </author>
+    <author>
+      <name>C. Sumnicht</name>
+    </author>
+    <author>
+      <name>S. Choudhuri</name>
+    </author>
+    <author>
+      <name>A. Chang</name>
+    </author>
+    <author>
+      <name>G. Xue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.37206v1</id>
+    <title>Optimal Entanglement Routing in Quantum Repeater Chains: Beyond Fixed Operation Order and Purification Schedule</title>
+    <updated>2026-09-29T10:25:31Z</updated>
+    <link href="https://arxiv.org/abs/2609.37206v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.37206v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement routing establishes entangled pairs between distant nodes of a quantum network by purifying and swapping pairs generated on elementary links. Existing methods typically restrict the decision space along two axes: the operation order, often fixed to purify-then-swap (PtS), and the purification schedule of each link, often restricted to pumping. Focusing on linear repeater chains with finite link capacities, we relax both restrictions and study the maximization of the expected end-to-end throughput subject to a fidelity threshold under two quantum-noise models. We develop a unified capacity-aware optimization framework comprising an exact mixed-integer linear program (MILP) under PtS, instantiated with either pumping or general tree purification schedules, and an exact dynamic program (DP) over arbitrary operation orders. Under symmetric Pauli noise, we prove that pumping converges to a fidelity strictly below unity, imposing a capacity-independent feasibility bound and a maximum chain length on every pumping-based PtS method, whereas general tree schedules yield a capacity-dependent bound. We further prove that post-swap purification never increases the throughput, so a free operation order can only increase feasibility. Numerical evaluations confirm the bounds: tree schedules serve over 90\% of the requests that pumping cannot at moderate fidelity thresholds; within the pumping class, a free operation order recovers much of this advantage; but once links use tree schedules, the tree-based MILP and the order-exact DP serve identical request sets throughout. Operation order and purification schedule are thus substitutes, with the purification schedule the dominant factor governing feasibility under symmetric Pauli noise.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-29T10:25:31Z</published>
+    <arxiv:comment>21 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Aikaterini Mandilara</name>
+    </author>
+    <author>
+      <name>Antonia Tsili</name>
+    </author>
+    <author>
+      <name>Dimitris Syvridis</name>
+    </author>
+    <author>
+      <name>Konstantinos Christodoulopoulos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.25149v1</id>
+    <title>Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks</title>
+    <updated>2026-12-15T18:59:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.25149v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.25149v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite entanglement-generation and quantum-memory resources, and stringent fidelity requirements. Multi-connectivity can increase the delivered entanglement rate by allowing a quantum user (QU) to receive entanglement from multiple quantum base stations (QBSs), while purification can make otherwise unusable low-fidelity links feasible. These mechanisms are inherently coupled because purification improves fidelity at the expense of entangled-pair consumption and memory occupancy, which can reduce the resources available for increasing the delivered entanglement rate. We investigate this coupling in a terrestrial FSO quantum network with multi-connected QUs. Specifically, we develop a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round Deutsch-Ekert-Jozsa-Macchiavello-Popescu-Sanpera (DEJMPS) purification, and inter-round decoherence, and formulate a total delivered entanglement-rate maximization problem over QBS--QU associations, generation rates, and purification rounds under rate, fidelity, generation-capacity, memory-capacity, and connectivity constraints. We show that the minimum feasible number of purification rounds is optimal for each eligible link and can be determined independently, reducing the remaining design to an NP-hard joint association and rate-allocation problem. We then develop an alternating optimization (AO) framework that combines linear programming for rate allocation with a quadratic unconstrained binary optimization (QUBO)-based association step solved using quantum-inspired discrete simulated bifurcation (dSB).</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-15T18:59:54Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Kavini Thenuwara</name>
+    </author>
+    <author>
+      <name>Shiva Kazemi Taskooh</name>
+    </author>
+    <author>
+      <name>Ekram Hossain</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.03403v2</id>
+    <title>On the design and analysis of near-term quantum network protocols using Markov decision processes</title>
+    <updated>2023-11-16T13:36:00Z</updated>
+    <link href="https://arxiv.org/abs/2207.03403v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.03403v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The quantum internet is one of the frontiers of quantum information science research. It will revolutionize the way we communicate and do other tasks, and it will allow for tasks that are not possible using the current, classical internet. The backbone of a quantum internet is entanglement distributed globally in order to allow for such novel applications to be performed over long distances. Experimental progress is currently being made to realize quantum networks on a small scale, but much theoretical work is still needed in order to understand how best to distribute entanglement, especially with the limitations of near-term quantum technologies taken into account. This work provides an initial step towards this goal. In this work, we lay out a theory of near-term quantum networks based on Markov decision processes (MDPs), and we show that MDPs provide a precise and systematic mathematical framework to model protocols for near-term quantum networks that is agnostic to the specific implementation platform. We start by simplifying the MDP for elementary links introduced in prior work, and by providing new results on policies for elementary links. In particular, we show that the well-known memory-cutoff policy is optimal. Then we show how the elementary link MDP can be used to analyze a quantum network protocol in which we wait for all elementary links to be active before creating end-to-end links. We then provide an extension of the MDP formalism to two elementary links, which is useful for analyzing more sophisticated quantum network protocols. Here, as new results, we derive linear programs that give us optimal steady-state policies with respect to the expected fidelity and waiting time of the end-to-end link.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-07T16:18:59Z</published>
+    <arxiv:comment>v2: 19+37 pages, 17 figures; updated references; minor changes to the structure and presentation; similar to the published version</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>AVS Quantum Sci. 4, 030501 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Sumeet Khatri</name>
+    </author>
+    <arxiv:doi>10.1116/5.0084653</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1116/5.0084653" title="doi"/>
+  </entry>
+</feed>

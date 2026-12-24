@@ -1,0 +1,20 @@
+{
+ "label": "m8r",
+ "seed": 42,
+ "attenuation": 3.0,
+ "relay_memo": 50,
+ "responder_app": true,
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3-4",
+   "hops": 3,
+   "memo": 8,
+   "approved": true,
+   "accepted": 715,
+   "mean_fidelity": 0.8756948475,
+   "first_s": 0.00312740001
+  }
+ ],
+ "cpu_s": 1227.2
+}

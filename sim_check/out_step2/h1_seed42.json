@@ -1,0 +1,19 @@
+{
+ "label": "h1",
+ "seed": 42,
+ "attenuation": 3.0,
+ "relay_memo": 50,
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "2-3",
+   "hops": 1,
+   "memo": 5,
+   "approved": true,
+   "accepted": 50,
+   "mean_fidelity": 0.9900000000000001,
+   "first_s": 0.00071315001
+  }
+ ],
+ "cpu_s": 80.1
+}

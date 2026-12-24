@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Ob+ZzEaevNmUQS7cx9mcSgpXAV8</id>
+  <title>arXiv Query: search_query=(abs:"entanglement routing" OR abs:"entanglement distribution" OR abs:"quantum network routing") AND (abs:dynamic OR abs:online OR abs:adaptive OR abs:"real-time") AND (abs:"reinforcement learning" OR abs:"Markov decision" OR abs:"learned policy" OR abs:"graph neural")&amp;id_list=&amp;start=0&amp;max_results=300</title>
+  <updated>2026-12-22T14:24:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(abs:%22entanglement+routing%22+OR+(abs:%22entanglement+distribution%22+OR+abs:%22quantum+network+routing%22))+AND+((abs:dynamic+OR+(abs:online+OR+(abs:adaptive+OR+abs:%22real-time%22)))+AND+(abs:%22reinforcement+learning%22+OR+(abs:%22Markov+decision%22+OR+(abs:%22learned+policy%22+OR+abs:%22graph+neural%22))))&amp;start=0&amp;max_results=300&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>300</opensearch:itemsPerPage>
+  <opensearch:totalResults>11</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09306v1</id>
+    <title>SatQNet: Satellite-assisted Quantum Network Entanglement Routing Using Directed Line Graph Neural Networks</title>
+    <updated>2026-04-10T13:14:48Z</updated>
+    <link href="https://arxiv.org/abs/2604.09306v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09306v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks are expected to become a key enabler for interconnecting quantum devices. In contrast to classical communication networks, however, information transfer in quantum networks is usually restricted to short distances due to physical constraints of entanglement distribution. Satellites can extend entanglement distribution over long distances, but routing in such networks is challenging because satellite motion and stochastic link generation create a highly dynamic quantum topology. Existing routing methods often rely on global topology information that quickly becomes outdated due to delays in the classical control plane, while decentralized methods typically act on incomplete local information. We propose SatQNet, a reinforcement learning approach for entanglement routing in satellite-assisted quantum networks that can be decentralized at runtime. Its key innovation is an edge-centric directed line graph neural network that performs local message passing on directed edge embeddings, enabling it to better capture link properties in high-degree and time-varying topologies. By exchanging messages with neighboring repeaters, SatQNet learns a local graph representation at runtime that supports agents in establishing high-fidelity end-to-end entanglements. Trained on random graphs, SatQNet outperforms heuristic and learning-based approaches across diverse settings, including a real-world European backbone topology, and generalizes to unseen topologies without retraining.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T13:14:48Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Tobias Meuser</name>
+    </author>
+    <author>
+      <name>Jannis Weil</name>
+    </author>
+    <author>
+      <name>Aninda Lahiri</name>
+    </author>
+    <author>
+      <name>Marius Paraschiv</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.12891v1</id>
+    <title>SPARQ: Efficient Entanglement Distribution and Routing in Space-Air-Ground Quantum Networks</title>
+    <updated>2024-09-19T16:31:37Z</updated>
+    <link href="https://arxiv.org/abs/2409.12891v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.12891v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, a space-air-ground quantum (SPARQ) network is developed as a means for providing a seamless on-demand entanglement distribution. The node mobility in SPARQ poses significant challenges to entanglement routing. Existing quantum routing algorithms focus on stationary ground nodes and utilize link distance as an optimality metric, which is unrealistic for dynamic systems like SPARQ. Moreover, in contrast to the prior art that assumes homogeneous nodes, SPARQ encompasses heterogeneous nodes with different functionalities further complicates the entanglement distribution. To solve the entanglement routing problem, a deep reinforcement learning (RL) framework is proposed and trained using deep Q-network (DQN) on multiple graphs of SPARQ to account for the network dynamics. Subsequently, an entanglement distribution policy, third-party entanglement distribution (TPED), is proposed to establish entanglement between communication parties. A realistic quantum network simulator is designed for performance evaluation. Simulation results show that the TPED policy improves entanglement fidelity by 3% and reduces memory consumption by 50% compared with benchmark. The results also show that the proposed DQN algorithm improves the number of resolved teleportation requests by 39% compared with shortest path baseline and the entanglement fidelity by 2% compared with an RL algorithm that is based on long short-term memory (LSTM). It also improved entanglement fidelity by 6% and 9% compared with two state-of-the-art benchmarks. Moreover, the entanglement fidelity is improved by 15% compared with DQN trained on a snapshot of SPARQ. Additionally, SPARQ enhances the average entanglement fidelity by 23.5% compared with existing networks spanning only space and ground layers.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-19T16:31:37Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mohamed Shaban</name>
+    </author>
+    <author>
+      <name>Muhammad Ismail</name>
+    </author>
+    <author>
+      <name>Walid Saad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.02895v1</id>
+    <title>Adaptive Entanglement Routing with Deep Q-Networks in Quantum Networks</title>
+    <updated>2025-03-01T20:05:54Z</updated>
+    <link href="https://arxiv.org/abs/2503.02895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.02895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The quantum internet holds transformative potential for global communication by harnessing the principles of quantum information processing. Despite significant advancements in quantum communication technologies, the efficient distribution of critical resources, such as qubits, remains a persistent and unresolved challenge. Conventional approaches often fall short of achieving optimal resource allocation, underscoring the necessity for more effective solutions. This study proposes a novel reinforcement learning-based adaptive entanglement routing framework designed to enable resource allocation tailored to the specific demands of quantum applications. The introduced QuDQN model utilizes reinforcement learning to optimize the management of quantum networks, allocate resources efficiently, and enhance entanglement routing. The model integrates key considerations, including fidelity requirements, network topology, qubit capacity, and request demands.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-01T20:05:54Z</published>
+    <arxiv:comment>14 pages, 10 images. To be submitted to Quantum joural, this is to fullfill the requirements</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Lamarana Jallow</name>
+    </author>
+    <author>
+      <name>Majid Iqbal Khan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.08654v2</id>
+    <title>Robust Belief-State Policy Learning for Quantum Network Routing Under Decoherence and Time-Varying Conditions</title>
+    <updated>2026-07-21T17:58:16Z</updated>
+    <link href="https://arxiv.org/abs/2509.08654v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08654v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum network routing requires online decisions under probabilistic entanglement generation, finite quantum memories, decoherence, imperfect operations, and classical feedback, while the controller has incomplete knowledge of the physical state. This paper develops a robust belief-state routing framework based on a quantum partially observable Markov decision process (q-POMDP) and a feasibility-masked graph neural network (GNN). The model uses atomic micro-epochs in which each selected operation completes before the next decision boundary. This enables explicit accounting of memory reservations, pair-instance inventories, purification consumption, swapping outcomes, release decisions, queue service, and completion-time delivery fidelity. The controller maintains a classical belief over hidden physical states, including latent environmental conditions, and uses this belief to evaluate feasible actions and update posterior pair states. To make planning scalable, we introduce feasibility-stratified prototypes, identifier-free signatures, and role-aware action matching, which preserve hard resource constraints while enabling value transfer across structurally similar information states. A cached q-POMDP planner is then fused with a role-aware GNN policy through an adaptive trust rule, with a safe fallback for previously unseen feasibility signatures. We provide theoretical guarantees on feasibility, value approximation, policy performance, robustness, regret, and learning variance. Simulations over finite-memory quantum-network topologies show that the proposed hybrid controller improves high-fidelity goodput, reduces below-threshold deliveries, and maintains lower online decision cost than planner-only control, while outperforming heuristic, purification-aware, and learning-based baselines.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-10T14:50:03Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Amirhossein Taherpour</name>
+    </author>
+    <author>
+      <name>Abbas Taherpour</name>
+    </author>
+    <author>
+      <name>Tamer Khattab</name>
+    </author>
+    <author>
+      <name>Mazen Hasna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.22321v1</id>
+    <title>RELiQ: Scalable Entanglement Routing via Reinforcement Learning in Quantum Networks</title>
+    <updated>2025-11-27T10:52:43Z</updated>
+    <link href="https://arxiv.org/abs/2511.22321v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.22321v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum networks are becoming increasingly important because of advancements in quantum computing and quantum sensing, such as recent developments in distributed quantum computing and federated quantum machine learning. Routing entanglement in quantum networks poses several fundamental as well as technical challenges, including the high dynamicity of quantum network links and the probabilistic nature of quantum operations. Consequently, designing hand-crafted heuristics is difficult and often leads to suboptimal performance, especially if global network topology information is unavailable.
+  In this paper, we propose RELiQ, a reinforcement learning-based approach to entanglement routing that only relies on local information and iterative message exchange. Utilizing a graph neural network, RELiQ learns graph representations and avoids overfitting to specific network topologies - a prevalent issue for learning-based approaches. Our approach, trained on random graphs, consistently outperforms existing local information heuristics and learning-based approaches when applied to random and real-world topologies. When compared to global information heuristics, our method achieves similar or superior performance because of its rapid response to topology changes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-27T10:52:43Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>IEEE Transactions on Communications, vol. 74, pp. 1860-1875, 2026</arxiv:journal_ref>
+    <author>
+      <name>Tobias Meuser</name>
+    </author>
+    <author>
+      <name>Jannis Weil</name>
+    </author>
+    <author>
+      <name>Aninda Lahiri</name>
+    </author>
+    <author>
+      <name>Marius Paraschiv</name>
+    </author>
+    <arxiv:doi>10.1109/TCOMM.2025.3640083</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TCOMM.2025.3640083" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.00777v4</id>
+    <title>Fast and reliable entanglement distribution with quantum repeaters: principles for improving protocols using reinforcement learning</title>
+    <updated>2024-04-01T00:19:12Z</updated>
+    <link href="https://arxiv.org/abs/2303.00777v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.00777v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Future quantum technologies such as quantum communication, quantum sensing, and distributed quantum computation, will rely on networks of shared entanglement between spatially separated nodes. In this work, we provide improved protocols/policies for entanglement distribution along a linear chain of nodes, both homogeneous and inhomogeneous, that take practical limitations such as photon losses, non-ideal measurements, and quantum memories with short coherence times into account. For a wide range of parameters, our policies improve upon previously known policies, such as the "swap-as-soon-as-possible" policy, with respect to both the waiting time and the fidelity of the end-to-end entanglement. This improvement is greatest for the most practically relevant cases, namely, for short coherence times, high link losses, and highly asymmetric links. To obtain our results, we model entanglement distribution using a Markov decision process, and then we use the Q-learning reinforcement learning (RL) algorithm to discover new policies. These new policies are characterized by dynamic, state-dependent memory cutoffs and collaboration between the nodes. In particular, we quantify this collaboration between the nodes. Our quantifiers tell us how much "global" knowledge of the network every node has. Finally, our understanding of the performance of large quantum networks is currently limited by the computational inefficiency of simulating them using RL or other optimization methods. Thus, in this work, we present a method for nesting policies in order to obtain policies for large repeater chains. By nesting our RL-based policies for small repeater chains, we obtain policies for large repeater chains that improve upon the swap-as-soon-as-possible policy, and thus we pave the way for a scalable method for obtaining policies for long-distance entanglement distribution.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-01T19:05:32Z</published>
+    <arxiv:comment>Version 4, Published version. Comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Applied 21, 024041 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Stav Haldar</name>
+    </author>
+    <author>
+      <name>Pratik J. Barge</name>
+    </author>
+    <author>
+      <name>Sumeet Khatri</name>
+    </author>
+    <author>
+      <name>Hwang Lee</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevApplied.21.024041</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevApplied.21.024041" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04767v2</id>
+    <title>Scheduling Concurrent Entanglement Requests in Quantum Networks</title>
+    <updated>2026-07-31T10:03:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.04767v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04767v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates resource allocation for entanglement distribution in multi-node, multi-channel quantum networks at the metropolitan scale. A multi-slot quantum network simulation framework is developed across physical and network layers, incorporating heterogeneous link characteristics, limited quantum memories, request queuing, retry mechanisms, and concurrent entanglement distribution. Based on this framework, a centralized scheduling architecture is proposed to coordinate quantum memories, communication channels, and routing paths for multiple simultaneous entanglement requests. Three classes of resource allocation strategies are evaluated: heuristic approaches, a mixed-integer linear programming (MILP) optimization method, and a Proximal Policy Optimization (PPO)-based reinforcement learning approach. The heuristic schemes reveal fundamental trade-offs between request delay and entanglement success rate: Dynamic Efficient minimizes delay, Success Enhancement improves success probability through adaptive multi-path allocation, and Static Efficient provides a balance between these objectives. The MILP approach achieves optimized resource allocation by jointly considering request handling and multi-path assignment, while the PPO-based method learns adaptive scheduling policies to improve overall performance. Simulation results demonstrate that these approaches provide different performance advantages in terms of request delay, entanglement success rate, capacity utilization, and request handling rate, highlighting the trade-offs between efficiency and reliability in metropolitan-scale quantum network scheduling.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-06T11:15:29Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gongyu Ni</name>
+    </author>
+    <author>
+      <name>Lester Ho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29109v2</id>
+    <title>CounterRoute: Self-Routed Reasoning via Hierarchical Counterfactual Credit Assignment</title>
+    <updated>2026-09-26T04:52:27Z</updated>
+    <link href="https://arxiv.org/abs/2609.29109v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29109v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning-capable language models often produce long chains of thought when direct answers suffice, wasting inference compute. Dual-mode models offer both thinking and direct-answer modes, but typically leave mode selection to users. Automating this selection while improving responses under both modes is challenging because routing targets evolve with the policy, strong initial mode preferences can destabilize exploration, and sequence-level objectives entangle routing with response learning. We introduce CounterRoute, an online reinforcement-learning framework that jointly learns routing and mode-conditioned responses in one shared policy directly from a native dual-mode checkpoint, without method-specific SFT warm-up. Paired current-policy counterfactual rollouts estimate cross-mode routing credit, which is assigned only to the routing token, while within-mode GRPO trains response tokens. A paired-to-self-routed curriculum stabilizes early training with forced coverage of both modes before progressively transferring training to autonomous routing. Across nine benchmarks, CounterRoute better balances accuracy and efficiency than heuristic and learned adaptive-routing methods, improving macro-average accuracy at both Qwen3 scales while cutting mean generated tokens by 51% and 41%, respectively, versus always-thinking checkpoints. On instruction-following and commonsense benchmarks where direct answering is strong, think rates fall as low as 1% while response quality improves. Despite training only on math and synthetic instruction-following data, its routing and response quality generalize to held-out tasks in coding, science, knowledge, and commonsense.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T06:39:23Z</published>
+    <arxiv:comment>16 pages including 7 tables and 4 figures, under review</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ruochen Jiao</name>
+    </author>
+    <author>
+      <name>Besnik Fetahu</name>
+    </author>
+    <author>
+      <name>Zhenyu Shi</name>
+    </author>
+    <author>
+      <name>Priyanka Nigam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.23985v1</id>
+    <title>Age of Entanglement in Satellite Repeater Chains with Intermittent Availability</title>
+    <updated>2026-02-27T13:00:57Z</updated>
+    <link href="https://arxiv.org/abs/2602.23985v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.23985v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Timely availability of high-fidelity entanglement is essential for emerging quantum networks. This paper introduces the Age of Entanglement (AoE) as a novel performance metric that captures the freshness of bipartite entanglement under continuous distribution in quantum repeater chains. AoE extends classical Age of Information (AoI)-based metrics to quantum networking by capturing storage, decoherence, and probabilistic entanglement generation and swapping.
+  We study a satellite-assisted quantum repeater network in which entangled pairs are generated probabilistically, stored in quantum memories that suffer from decoherence, and combined to form end-to-end entangled links. Satellite-ground connectivity is intermittent and modeled as a two-state Markov chain. The resulting AoE minimization problem is formulated as an infinite-horizon Markov decision process (MDP), where control actions determine when to generate, store, or swap entangled pairs under stochastic link availability and memory degradation.
+  Using relative value iteration, we characterize AoE-optimal policies and evaluate their performance numerically. Our results highlight the impact of decoherence, imperfect operations, and visibility dynamics, and show that the proposed dynamic policies significantly outperform swap-as-soon-as-possible and greedy entanglement generation strategies. Our results provide practical design and control guidelines for satellite-enabled quantum repeater chains supporting continuous entanglement distribution.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-27T13:00:57Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Elif Tugce Ceran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.03193v4</id>
+    <title>Policies for elementary links in a quantum network</title>
+    <updated>2021-09-03T10:07:00Z</updated>
+    <link href="https://arxiv.org/abs/2007.03193v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.03193v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributing entanglement over long distances is one of the central tasks in quantum networks. An important problem, especially for near-term quantum networks, is to develop optimal entanglement distribution protocols that take into account the limitations of current and near-term hardware, such as quantum memories with limited coherence time. We address this problem by initiating the study of quantum network protocols for entanglement distribution using the theory of decision processes, such that optimal protocols (referred to as policies in the context of decision processes) can be found using dynamic programming or reinforcement learning algorithms. As a first step, in this work we focus exclusively on the elementary link level. We start by defining a quantum decision process for elementary links, along with figures of merit for evaluating policies. We then provide two algorithms for determining policies, one of which we prove to be optimal (with respect to fidelity and success probability) among all policies. Then we show that the previously-studied memory-cutoff protocol can be phrased as a policy within our decision process framework, allowing us to obtain several new fundamental results about it. The conceptual developments and results of this work pave the way for the systematic study of the fundamental limitations of near-term quantum networks, and the requirements for physically realizing them.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-07T04:10:41Z</published>
+    <arxiv:comment>17+38 pages, 5 figures. Minor changes; accepted for publication in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 5, 537 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Sumeet Khatri</name>
+    </author>
+    <arxiv:doi>10.22331/q-2021-09-07-537</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2021-09-07-537" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.16968v1</id>
+    <title>Autonomous Optical Alignment of Satellite-Based Entanglement Sources using Reinforcement Learning</title>
+    <updated>2026-01-23T18:41:06Z</updated>
+    <link href="https://arxiv.org/abs/2601.16968v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.16968v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum entanglement distributed via satellites enable global-scale quantum communication. However, onboard sources are susceptible to misalignment due to dynamical orbital conditions. Here, we present two recalibration techniques for efficient generation of high quality entanglement using a periodically poled lithium niobate (PPLN)-based spontaneous parametric down-conversion (SPDC) source with minimum intervention. The first is a heuristic algorithm (HA) which mimics the manual alignment process in a laboratory. The second is based on reinforcement learning (RL). Our simulation demonstrates superior performance of RL with AUC=0.9119 compared to HA's 0.7042 in the modified ROC analysis (60 min threshold). RL achieves perfect alignment in 10 min as opposed to HA's 30 min. Both the methods operate within feasible satellite constraints, offering scalable automation for complex quantum communication scenarios.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-23T18:41:06Z</published>
+    <arxiv:comment>8 pages, 8 figures, comments welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Andrzej Gajewski</name>
+    </author>
+    <author>
+      <name>Robert Okuła</name>
+    </author>
+    <author>
+      <name>Marcin Pawłowski</name>
+    </author>
+    <author>
+      <name>Akshata Shenoy H</name>
+    </author>
+  </entry>
+</feed>

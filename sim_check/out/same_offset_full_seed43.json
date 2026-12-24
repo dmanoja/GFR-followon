@@ -1,0 +1,1200 @@
+{
+ "case": "same_offset",
+ "mode": "full",
+ "seed": 43,
+ "memo": 5,
+ "relay_memo": 50,
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3-4",
+   "approved": true,
+   "accepted": 0,
+   "mean_fidelity": null,
+   "first_s": null
+  },
+  {
+   "identity": 2,
+   "route": "0-6-7-4",
+   "approved": true,
+   "accepted": 0,
+   "mean_fidelity": null,
+   "first_s": null
+  }
+ ],
+ "probe": {
+  "1 ms": {
+   "0": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "booked_not_raw": {
+     "1": 5,
+     "2": 5
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:ep_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "2": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "1": 10
+    },
+    "rules_by_action": {
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "3": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "1": 10
+    },
+    "rules_by_action": {
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "4": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "booked_not_raw": {
+     "1": 5,
+     "2": 5
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "6": {
+    "booked": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "2": 10
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "2:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "7": {
+    "booked": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "2": 10
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "2:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   }
+  },
+  "0.5 s": {
+   "0": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "booked_not_raw": {
+     "1": 5,
+     "2": 5
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:ep_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "2": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "1": 10
+    },
+    "rules_by_action": {
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "3": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "1": 10
+    },
+    "rules_by_action": {
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "4": {
+    "booked": {
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "1": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "booked_not_raw": {
+     "1": 5,
+     "2": 5
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "1:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "1:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "6": {
+    "booked": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "2": 10
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "2:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   "7": {
+    "booked": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "rule_memories": {
+     "2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "booked_not_raw": {
+     "2": 10
+    },
+    "rules_by_action": {
+     "2:es_rule_action_B": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:es_rule_action_A": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_await": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:ep_rule_action_request": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "2:eg_rule_action_request": [
+      [
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ],
+     "2:eg_rule_action_await": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "cpu_s": 2302.4
+}

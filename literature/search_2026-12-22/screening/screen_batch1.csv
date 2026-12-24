@@ -1,0 +1,114 @@
+id,class,facets,exact_reference,learned_vs_classical,note
+1,A,A;C,yes,none,LP multicommodity-flow formulation computes the maximum total entanglement rate for multiple source-destination pairs under a fidelity constraint in polynomial time.
+2,A,A,no,none,"Concurrent entanglement routing model, Q-CAST algorithm and simulator; reports more successful entanglements than other methods; classical heuristic, no exact reference stated."
+3,B,A,no,none,"Multipath routing for sharing entanglement among multiple devices simulated on real topologies; higher rates than single-path; not competing requests, so B."
+4,B,A,no,none,Routing algorithm integrated with priority-based dynamic timeslot scheduling for concurrent requests; simulations report lower latency and resource use; heuristic only.
+5,B,A;C,no,none,Multi-user (multipartite) entanglement routing shown NP-hard; optimal algorithm under a sufficient condition and two heuristics that beat existing algorithms in simulation.
+6,U,,unclear,none,No abstract in the record.
+7,B,A;C,unclear,none,Approximation algorithm maximizing expected total profit of concurrent all-or-nothing requests under resource limits; claims up to 46% over existing approaches.
+8,A,A;C,yes,none,ILP and heuristic for concurrent multipath routing compared on a small network including computation time; performance comparable; heuristics alone at larger size.
+9,B,A,no,none,"Contention-free routing protocol for concurrent pairs in quantum wireless networks; simulations report higher throughput, success rate and network lifetime."
+10,B,A,no,none,"Experimental six-user metropolitan network with a reconfigurable multiplexer; compares full-mesh and time-shared partial-mesh allocation; hardware demonstration, no routing method, so B."
+11,B,A,no,none,SEER framework uses socially trusted intermediate nodes and resource slicing to cut waiting time of all requests; claims 37% over others.
+12,B,A,no,none,Virtual-circuit multipath concurrent routing scheme; reports shorter time to establish entanglement channels than a single-path method.
+13,X,,no,none,Experimental three-user fully connected entanglement distribution over 200 km with fidelity above 85%; physical-layer demonstration.
+14,B,A;C,unclear,none,Optimization model for concurrent routing where nodes switch between end-node and repeater roles; reports better resource efficiency than benchmark models.
+15,U,,unclear,none,No abstract in the record.
+16,B,A,no,none,Satellite-assisted multi-domain routing framework with inter-domain and intra-domain algorithms; simulations claim 31-57% higher throughput than existing approaches.
+17,B,A,no,none,Fragmentation-aware routing shares entangled qubits across paths and resolves contention by priority; simulations show it outperforms existing algorithms.
+18,U,,unclear,none,No abstract in the record.
+19,B,A;C,no,none,Survey of entanglement routing protocols; names approximating multicommodity flow and processing time near qubit lifetime as open questions.
+20,B,A,no,none,Purification-enabled routing algorithm with a utility function for path selection across multiple pairs; outperforms a baseline in throughput and resource use.
+21,B,A,no,none,SwappingBoost reduces reservations on bottleneck links and rounds allocations to integers; simulations report higher throughput with fairness among multiple requests.
+22,X,,no,none,Fiber-coupled waveguide source of polarization-entangled photon pairs for multi-user key distribution up to 100 km; hardware only.
+23,B,A,no,none,"Three multipath protocols for distributing multipartite states; simulations show large rate gains over single-path routing; one multipartite request, not competing customers."
+24,B,A,no,none,"Congestion-mitigation scheme recycles idle link entanglement to bottleneck links by swapping, with path selection and allocation; improves request service rate in simulation."
+25,B,B;C,no,none,"Survey giving a mathematical framework for entanglement routing; covers shortest-path heuristics, multicommodity flow optimisation and reinforcement learning."
+26,B,A;C,unclear,none,Star network with a central switch allocating link entanglement among competing requests; purification scheduling and allocation with a stated theoretical performance guarantee.
+27,B,A,no,none,Stream-processing dynamic routing motivated by slow batch path computation; beats two heuristics by up to 52.79% and 61.27% in completion time.
+28,B,A;G,no,none,MPLR uses simulated annealing for multipath traffic splitting plus bottleneck regeneration; on SimQN improves throughput up to 67.4% over NarrowGap.
+29,A,A;C,yes,none,Routing as fidelity-constrained unsplittable multicommodity flow solved by column generation with a neutral-atom pricing step; optimality gap below 1% on small instances.
+30,X,,no,none,Microcomb source of time-energy entangled photon pairs with a key distribution demonstration over 12 km of fiber; hardware only.
+31,A,A;C,unclear,none,Online entanglement routing with admission control; algorithm with a proven competitive ratio; simulations claim up to 98% over existing approaches.
+32,B,A,no,none,"Decentralized reliable distribution protocol with window and allocation strategies for multiple requests; simulations report better fairness, throughput and fidelity."
+33,X,,no,none,Experimental reconfigurable entanglement distribution network over up to 75 km between up to 8 users with a key distribution protocol; hardware only.
+34,B,A,no,none,Optimization problem maximizing expected total profit of multiple three-party GHZ requests; simulations show the algorithm outperforms existing approaches.
+35,B,A,no,none,NarrowGap transfers idle entanglement to bottlenecks and allocates fairly among competing requests; simulations show over twice the request service rate.
+36,B,A;G,no,none,"QPhase simulator for phased routing protocols and a Q-CAST variant with a history-based reliability metric; comparisons with Q-CAST reported, outcome not stated."
+37,X,,no,none,Segment-based entanglement generation and swapping along one selected path to cut latency and fidelity loss; no competing requests.
+38,B,A,no,none,"Four multipartite distribution protocols studied over 81 real topologies; identifies topology-dependent performance regimes; multipartite states, not competing requests."
+39,X,,no,none,"Multi-user quantum clock synchronization scheme using distributed entangled photons, demonstrated over a 75 km fiber link."
+40,B,A,no,none,Analytic framework for continuous-variable distribution in passive optical networks; states time-division access is the preferred scheduling between users; physical-layer study.
+41,B,C,no,none,"Models swap and purification order on a path as a permutation problem and derives an optimal principle, prioritized purification; single path."
+42,B,A,no,none,HOPPER hop-by-hop protocol multiplexes concurrent pair requests on one path; simulations show better performance than a synchronous alternative.
+43,A,A;C,yes,none,Multicommodity flow for multiple pairs over time-varying satellite graphs; one path set for all graphs trades slight performance loss for less path switching.
+44,X,,no,none,Polarization manipulation to suppress noise photons and equalize key rates in a pump-managed entanglement distribution network; physical-layer study.
+45,B,A;C,no,none,"Routing in hexagonal hypergraph networks formulated as edge-disjoint path immersion; two paradigms compared numerically, one suited to concurrent routing."
+46,U,,unclear,none,No abstract in the record.
+47,B,A,no,none,Simulation model of a quantum switch under simultaneous demands; concurrency raises throughput but lowers fidelity when the network is busy.
+48,A,A;B;C;G,yes,mixed,"Heuristics, a mixed-integer program and PPO reinforcement learning compared for scheduling concurrent requests in a multi-slot simulator; each shows different advantages."
+49,B,A,no,none,Demand-oriented scheduling orders purification by link congestion for concurrent competing requests; higher throughput than traditional allocation schemes in simulation.
+50,B,A,no,none,Defines compatibility of concurrent tasks on pre-shared entanglement in measurement-based networks; simulations show 40-55% more simultaneously supported tasks.
+51,A,A;C,yes,none,Fair-EAS casts fair multi-request allocation as a linear program with offline and online phases; reports throughput close to the optimal level.
+52,B,A,no,none,"Throughput metric under sequential swapping and a greedy contention-free algorithm for multiple requests; simulations show better throughput, fairness and utilization."
+53,A,A,no,none,"Preprint with the same content as id 2: concurrent routing model, Q-CAST algorithm and simulator; classical heuristic, no exact reference stated."
+54,X,,no,none,Fully connected 40-user key distribution network demonstrated with space and wavelength multiplexing; hardware only.
+55,B,A;G,no,none,Decentralized congestion-avoiding routing where nodes handle multiple requests autonomously; evaluated on SimQN; lower drop rate and balanced throughput.
+56,X,,no,none,Silicon photonic integrated circuit source of polarization-entangled photons for wavelength-multiplexed multi-user networks; hardware only.
+57,X,,no,none,Rack-mounted multi-channel entangled pair source with software-defined channels and routing; hardware only.
+58,B,A;C,unclear,none,Uses abstract models and an optimal distribution protocol to characterize capacity of candidate topologies under multi-commodity demands; preliminary results.
+59,X,,no,none,"Machine-learning inverse design of two photonic waveguide devices; device design, not network decisions."
+60,X,,no,none,High-dimensional frequency- and time-multiplexed multi-user testbed over 21 km; hardware and key-rate measurements.
+61,X,,no,none,Silicon nitride microring generating 71 wavelength-correlated photon pairs for multi-user networks; hardware only.
+62,B,A,no,none,QuRWA jointly optimizes routing and wavelength assignment for concurrent connections; simulations show up to 122% higher throughput than methods without Co-Path.
+63,X,,no,none,"Frequency-bin encoded key distribution with neural-network error decoding and space networking; cryptography and hardware, not routing among customers."
+64,U,,unclear,none,No abstract in the record.
+65,A,A;B,no,wins,Sophon: multi-agent reinforcement learning with a central route controller for real-time request sets; 21.89-66.52% lower communication cost than unnamed baselines.
+66,X,,no,none,"Convolutional neural network surrogate for inverse design of multilayer photonic waveguides; device design, not network decisions."
+67,X,,no,none,Experimental generation of spatially separated hexapartite entangled beams by multiplexed four-wave mixing; hardware only.
+68,B,A,no,none,Extended QuRWA with all-optical switching; throughput gains over schemes without Co-Path and over a concurrent-routing baseline; 25.2% more with switching.
+69,X,,no,none,Fully connected multi-user measurement-device-independent key distribution network using optical frequency combs; hardware demonstration.
+70,X,,no,none,Spatiotemporal shaping of entangled photons through multimode fiber using a genetic algorithm; physical-layer experiment.
+71,B,A;G,no,none,QUASAR lightweight simulator for satellite quantum networks supporting concurrent requests and event-driven execution; routing heuristic as reference workload.
+72,A,A;B;C,yes,mixed,Deep reinforcement learning path selection beats a greedy rule by 23.4% and an integer program 184.2x in throughput; the program attains the maximum rate.
+73,X,,no,none,Dataset description for a 100-channel single-photon detector system and a five-user network demonstration.
+74,X,,no,none,Experimental self-healing of multipartite continuous-variable entanglement after an obstruction using Bessel-Gaussian beams.
+75,X,,no,none,"100-channel superconducting single-photon detector system, with a fully connected multi-user distribution network demonstrated; hardware only."
+76,B,A;C,unclear,none,Analytic scaling laws for multi-user entanglement transport versus nodes and users on lattices and chains under different aggregation regimes.
+77,X,,no,none,White paper on a data-orchestration middleware for classical computing using quantum terminology; not quantum-network routing among customers.
+78,U,,unclear,none,No abstract in the record.
+79,X,,no,none,Space-division multiplexed key distribution over few-mode fiber using multi-plane light conversion; hardware experiment.
+80,X,,no,none,"Four-user quantum secure direct communication protocol with a central controller; security simulation, not resource allocation."
+81,B,C,no,none,"Entanglement percolation thresholds in small-world quantum networks; partial swapping and concurrence percolation lower the threshold; weak facet link, kept B over X."
+82,B,A;C,no,none,Benes-topology switching architecture for simultaneous k-pair distribution needing O(k log k) pre-shared entangled resources; routing protocols analyzed under ideal assumptions.
+83,B,C,no,none,"Economic order quantity model sets communication-qubit allocation in distributed quantum computing, trading distribution latency against decoherence; weak facet link."
+84,X,,no,none,Thesis on silicon chip entangled-photon sources and multi-user circuit designs for wavelength-multiplexed networks; hardware only.
+85,B,A,no,none,Coherence- and fidelity-aware routing with a precomputed purification lookup table for simultaneous requests; better success rate than one variant; abstract truncated.
+86,B,A,no,none,DRM-ETP transport protocol with dynamic memory allocation and feedback for burst requests on shared links; simulations report higher throughput and utilization.
+87,B,A,no,none,Testbed prototype of a quantum internet service provider; demonstrates multi-channel distribution and field tests of concurrent services for multiple users.
+88,X,,no,none,Routing-card architecture for surface-code ancilla routing in distributed fault-tolerant computing; error reductions against planar baselines.
+89,X,,no,none,Frequency-bin encoded entanglement-based key distribution between two users with a single-detector analyzer; hardware experiment; abstract truncated.
+90,B,C,no,none,End-to-end entanglement of paths with multi-parameter edge states is upper bounded by a function of edge concurrence; optimal path can be indeterminate.
+91,X,,no,none,Monogamy relations of concurrence for N-qubit pure states; entanglement theory.
+92,X,,no,none,Monogamy relations of concurrence for arbitrary-dimensional multipartite states; entanglement theory.
+93,X,,no,none,Tight monogamy relation for three-qubit pure states with an external qubit; entanglement theory.
+94,X,,no,none,Hierarchical monogamy relations for a generalized concurrence in N-partite systems; entanglement theory.
+95,X,,no,none,Tighter monogamy and polygamy relations for multiqubit systems; entanglement theory.
+96,X,,no,none,Polygamy inequality of multipartite entanglement in arbitrary dimensions; entanglement theory.
+97,B,C,no,none,"Theorem bounding the entanglement of formation creatable between two network nodes by tripartite remote distribution; theory only, weak facet link."
+98,B,C,no,none,"Concurrence monotones give an upper bound on entanglement created between two nodes by tripartite remote distribution; theory only, weak facet link."
+99,X,,no,none,Generalized monogamy and polygamy relations for N-qubit systems; entanglement theory.
+100,X,,no,none,Quantum trajectories of jointly monitored transmon qubits and the statistics of their entanglement; experiment and theory.
+101,X,,no,none,Entanglement measurement using multi-coin quantum walks; not about networks.
+102,B,C,no,none,Average swapped entanglement equals the product of initial concurrences for Bell measurements and is upper bounded by it for mixed states.
+103,X,,no,none,General monogamy and polygamy relations for powers of entanglement measures; entanglement theory.
+104,X,,no,none,Quantum-dot source of on-demand entangled photon pairs in the telecom C-band; hardware only.
+105,X,,no,none,Pairwise entanglement and localization in the one-dimensional Anderson model; condensed-matter study.
+106,B,C,no,none,"General analytical solution for swapping arbitrary two-qubit states, with upper and lower bounds on the resulting concurrence."
+107,B,C,no,none,"Relates final concurrence to initial concurrences in a one-dimensional repeater chain, with limits on the number of swaps under imperfect swapping."
+108,X,,no,none,Product-form monogamy inequalities for concurrence and negativity in multi-qubit systems; entanglement theory.
+109,B,A,no,none,Preprint with the same content as id 23: multipath protocols for multipartite state distribution; not competing customers.
+110,B,C,no,none,Derives average swapped entanglement for qudits; reports higher dimension improves distribution efficiency and noise robustness.
+111,B,A,no,none,"Experimental wavelength-multiplexed network where a central source allocates two-party entanglement to user pairs by optical switches; hardware demonstration, kept B over X."
+112,X,,no,none,Genuine multipartite entanglement measure built from concurrence triangles; entanglement theory.
+113,X,,no,none,Experimental reconfigurable photonic network routing and teleporting entanglement between two four-user local networks; hardware demonstration.

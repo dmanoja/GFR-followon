@@ -1,0 +1,9 @@
+{
+ "_note": "Follow-on study seed register, fixed 22 December 2026 before any learner exists. Development seeds may be looked at freely. Held-out seeds are not to be used for any run until a pre-specification that names them is hashed in the log.",
+ "simulator_development": [42, 43, 44, 45],
+ "simulator_held_out": {"first": 5000, "last": 5199, "count": 200},
+ "abstract_instances_development": {"script": "step3/headroom_static.py", "base": 20261222},
+ "abstract_instances_timing": {"script": "step3/timing_scan.py", "base": 20261223},
+ "abstract_instances_held_out": {"base": 20270101, "count": 1000, "status": "not generated, not looked at"},
+ "thesis_seeds_not_to_reuse": "42 to 61 (stored episodes) and 1000 to 1319 (held-out, Experiment V1) belong to the dissertation"
+}
