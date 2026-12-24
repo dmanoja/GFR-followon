@@ -849,3 +849,69 @@ STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over 
      protocol/Step5_Gate_B_Scalable_PreSpecification_2026-12-24.md  sha256 870283d0e0e443649482d8f73df0a0034f14814b0b1d1c109308f090a25feaa6
      One change to the review's proposal: "the learner shows incremental value" cannot be a condition for
      BUILDING a learner; it is kept as the condition for CLAIMING anything (Gate B2).
+
+2026-12-24 14:03 IST STEP 1, REGRESSION ON 1.0.0: all 18 episodes finished (sim_check/out_reg_v100/). Pairs counted, seeds 42 / 43.
+   A  2-3:5, both ends with an application           553 / 566                      expectation (exactly 553/566) HELD
+   B  2-3:5, start application only                   50 / 49                       as on 22 December
+   C  same pair on two paths, identical, no offset    372 + 0 / 372 + 0             second delivers nothing: HELD;
+                                                                                    first "about 423/446": CONTRADICTED
+                                                                                    (372, 12 to 17% lower)
+   D  the same with the offset                        423 + 390 / 446 + 372         "both 380-460": one value of four
+                                                                                    is 372, so narrowly CONTRADICTED
+   E  shared relays, 20 memories                      407 + 414 / 418 + 423         identical to 22 December
+   F  shared relays, 15 memories                      423 + rejected / 446 + rejected   HELD
+   G  disjoint routes                                 390 + 437 / 372 + 431         "both 380-460": one value 372,
+                                                                                    narrowly CONTRADICTED
+   H  0-2-3:5, target fidelity 0.95                   0 / 0                         "fewer than 10": HELD
+   J  4 hops                                          0 / 0 (approved)              HELD
+  Notes. The route 0-6-7-4 delivers 372 to 390 where 0-2-3-4 delivers 423 to 446, though both are 3 hops; my
+  ranges assumed one figure per hop count. In case C the colliding second request also costs the first one
+  (372 against 423/446): on 1.0.0 the collision is not harmless to the request that survives.
+
+2026-12-24 14:19 IST A THIRD OUTSIDE REVIEW (pasted by the author) asks for four refinements. Work started on each; expectations
+  written before any of the results exist.
+  (a) EVENT TRACE of regression cases H and J on both versions (sim_check/trace_events.py, seed 42). It wraps three
+      methods at run time and edits nothing: what state and fidelity each memory has when it is handed to an
+      application, whether it is counted, and each purification round's start and outcome.
+      Until it is read, the record says only: 1.0.0 counted nothing in H and J, 1.3.1 counted pairs; the
+      purification explanation is a hypothesis from arithmetic (0.9311 -> 0.9508 and 0.8236 -> 0.8603 for one
+      round of the standard recurrence), not an observed mechanism.
+      Expectations: T1 on 1.3.1 every counted memory in H arrives in state PURIFIED at 0.9508, and memories
+      arriving ENTANGLED at 0.9311 are not counted (80%). T2 on 1.0.0 purification rounds also start and some
+      succeed, but the PURIFIED memories handed to the application are neither counted nor released (70%).
+      T3 on 1.3.1 every counted memory in J is PURIFIED at 0.8603, from kept memories at 0.8236 (75%).
+  (b) INDEPENDENT CHECK of the step 3 optimum. A separate AI agent, given only a written specification and the
+      720 instances as plain data (graph, customers, need, probabilities), and told not to open any script of
+      mine, writes its own solver in the standard library only and then compares with my values
+      (step3_stochastic/independent_check/). This is a second implementation by a second AI process. It is not
+      a check by a person, and the specification it works from was written by me.
+      Expectations: V1 optimum and best static plan agree to 1e-9 on every instance it covers (85%).
+      V2 the re-planner's value agrees to 1e-9 on all but a few instances where near-ties resolve differently (75%).
+  (c) Wording of the step 3 result, of the replay, and of the manifest: taken over with two corrections of the
+      review's own text (below, when written into the note).
+  (d) Gate B to be re-issued as a new file with the build decision and the claim decision kept apart.
+
+2026-12-24 14:19 IST STEP 1, REGRESSION ON 1.3.1: all 18 episodes finished (sim_check/out_reg_v131/). Both versions side by side.
+  WHAT THE NUMBERS ARE: end-to-end pairs handed to the START node's application inside the one-second window with
+  fidelity at or above the requested one; one episode per seed; written "seed 42 / seed 43"; "a + b" is the first
+  and second request of the same episode. They are counts of pairs, not successes over attempts.
+   case                                            1.0.0                          1.3.1
+   A  one hop, application on both ends            553 / 566                      553 / 566
+   B  one hop, application on the start only       50 / 49                        50 / 49
+   C  same pair, two paths, identical, no offset   372 + 0 / 372 + 0              423 + 390 / 446 + 372
+   D  the same with the 1,000 ps offset            423 + 390 / 446 + 372          423 + 390 / 446 + 372
+   E  shared relays, 20 memories                   407 + 414 / 418 + 423          407 + 414 / 418 + 423
+   F  shared relays, 15 memories                   423 + rejected / 446 + rejected    the same
+   G  disjoint routes                              390 + 437 / 372 + 431          390 + 437 / 372 + 431
+   H  two hops, requested fidelity 0.95            0 / 0                          140 / 147, fidelity 0.9508
+   J  four hops, requested fidelity 0.85           0 / 0                          110 / 86, fidelity 0.8603
+  Same script, same settings, same seeds for both columns; the only difference is the sequence package imported
+  (recorded in each result file).
+  READING.
+   - A, B, D, E, F, G are identical count for count, not merely within 5%. Expectation (unchanged) HELD.
+   - B: the destination application is needed on 1.3.1 exactly as on 1.0.0 (50 / 49 against 553 / 566).
+   - C: on 1.3.1 identical requests for the same pair no longer collide; without the offset they deliver what
+     they deliver with it. Expectation (C changes) HELD.
+   - H: pairs are counted on 1.3.1 and none on 1.0.0. Expectation (H changes) HELD.
+   - J: pairs are counted on 1.3.1 and none on 1.0.0. Expectation (J unchanged) CONTRADICTED.
+  The cause of H and J is not established by these counts; the event trace is running.

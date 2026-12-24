@@ -6,14 +6,13 @@ Three things are kept apart, as the second outside review asked.
 
 - Commit `21fcff0` of the local repository in this folder (no remote; nothing pushed) holds every file as it was
   at 12:33 on 24 December, before step 1.
-- `protocol/MANIFEST_sha256_2026-12-22.txt` lists 123 files. On 24 December 122 of them had the same checksum.
-  The one that differed is `FOLLOWON_INDEX.md`: two lines beginning "Added 24 December 2026" were added to it
-  that day to list two new notes. Nothing else in it changed.
-- `protocol/MANIFEST_sha256_2026-12-24.txt` lists 264 files. The 141 further files are: 139 files dated
-  22 December that the first manifest had left out (run logs, topology files and result files in `sim_check/`,
-  raw search downloads in `literature/`, five files in `step3/`), and the two notes written on 24 December.
-  **Limit:** for those 139 files there is no checksum from 22 December, so the manifest cannot show they were
-  unchanged between the two dates; only their file dates say so.
+- Checksums, in three groups (wording corrected after a third outside review: file dates are not proof of content):
+
+  | Files | What can be said |
+  |---|---|
+  | 123 files listed in `protocol/MANIFEST_sha256_2026-12-22.txt` | Checked by checksum on 24 December. 122 identical. One differs, `FOLLOWON_INDEX.md`: two lines beginning "Added 24 December 2026" were added that day to list two new notes. |
+  | 139 files dated 22 December that the first manifest left out (run logs, topology files and result files in `sim_check/`, raw search downloads in `literature/`, five files in `step3/`) | No earlier checksum exists. Whether their content is what it was on 22 December CANNOT be verified. Their file dates are consistent with no change since then; that is supporting information, not checksum evidence. |
+  | All 264 files in `protocol/MANIFEST_sha256_2026-12-24.txt` (the 262 above and the two notes of 24 December) | Checksums recorded from 24 December on; every later change is also a commit. |
 
 ## 2. The working scripts
 
