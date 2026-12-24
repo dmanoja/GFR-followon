@@ -1,0 +1,158 @@
+Independent check of the dynamic-programme values
+=================================================
+written by verify_dp.py (mode compare) on 2026-12-24 14:29:25
+
+Source files
+  mine  : independent_values.csv (from verify_dp.py, written before the first
+          implementation's file was opened), independent_diagnostics.csv
+  first : first_implementation_values.csv, header = ['id', 'opt', 'p2_static', 'p3_rolling', 'p1_blind'], 720 rows
+
+Coverage
+  instances in instances.json                 : 720
+  instances computed independently            : 720
+    3 customers, need 1                      : 180
+    3 customers, need 2                      : 180
+    4 customers, need 1                      : 180
+    4 customers, need 2                      : 180
+  processor time of the independent run       : 92.0 s (sum of per-instance CPU time,
+                                                4 worker processes)
+  instances compared (in both files, numeric) : 720
+  in mine but not comparable in first         : 0 []
+  in first but not in mine                    : 0 []
+
+Comparison, first implementation versus independent implementation
+  metric       largest |difference|   instances > 1e-9   instances > 1e-12
+  opt          9.326e-15 (s19_i29)        0                  0
+  p2_static    5.773e-15 (s19_i29)        0                  0
+  p3_rolling   1.010e-03 (s05_i28)       13                 15
+
+  VERDICT: DISAGREEMENT on p3_rolling (13 instances beyond 1e-9); agreement on opt, p2_static.
+
+  opt: no instance differs by more than 1e-9.
+  p2_static: no instance differs by more than 1e-9.
+  p3_rolling: instances differing by more than 1e-9 (id, mine, first, mine - first):
+    s01_i26  mine 0.31387528036565238  first 0.31333746302339488  diff +5.378e-04
+    s01_i29  mine 0.29276752019214336  first 0.2927592975359109  diff +8.223e-06
+    s05_i18  mine 0.77418793765295801  first 0.77418861395194982  diff -6.763e-07
+    s05_i28  mine 0.9321554000593989  first 0.93316552265068142  diff -1.010e-03
+    s07_i19  mine 1.3664439636789405  first 1.3664508750749413  diff -6.911e-06
+    s08_i28  mine 3.1070919247821527  first 3.1069160164594787  diff +1.759e-04
+    s11_i15  mine 2.4723511520106998  first 2.4714771571542737  diff +8.740e-04
+    s15_i04  mine 2.6909374608627816  first 2.6909368145416708  diff +6.463e-07
+    s17_i19  mine 3.8527194063465897  first 3.8527093227468199  diff +1.008e-05
+    s17_i21  mine 3.8831587983558946  first 3.8830736973958189  diff +8.510e-05
+    s17_i23  mine 3.7681723593398311  first 3.7680858914037336  diff +8.647e-05
+    s19_i21  mine 3.9779906437011991  first 3.9779907044531408  diff -6.075e-08
+    s19_i26  mine 3.9987762704627023  first 3.9987349752342585  diff +4.130e-05
+  p3_rolling: instances differing by more than 1e-12 but not more than 1e-9:
+    s19_i18  mine 3.9990134435449023  first 3.9990134434081561  diff +1.367e-10
+    s19_i19  mine 3.9990332631644514  first 3.9990332631789212  diff -1.447e-11
+
+Tie diagnostics for p3_rolling (independent implementation only)
+  For every (slot, state) the joint choices whose held-fixed value is within 1e-12 of
+  the maximum were collected. Three extra numbers per instance are in
+  independent_diagnostics.csv: p3_exact_ties (ties among those choices judged in
+  exact rational arithmetic, then lexicographically smallest), and p3_tie_lo /
+  p3_tie_hi (smallest / largest value if ANY of those near-tied choices is taken).
+  instances with at least one state where near-tied choices act differently : 615
+  instances where p3_tie_hi - p3_tie_lo > 1e-9                               : 49
+    largest such width: 1.334e-02
+  instances where floating-point ties and exact ties give p3 differing > 1e-9: 19
+    largest |p3_rolling - p3_exact_ties|: 8.914e-04
+    id, p3_rolling (float ties, reported), p3_exact_ties, first implementation:
+    s01_i26  0.31387528036565238  0.31399930264411091  0.31333746302339488
+    s05_i18  0.77418793765295801  0.77418861395194738  0.77418861395194982
+    s05_i28  0.9321554000593989  0.93193535916156611  0.93316552265068142
+    s08_i28  3.1070919247821527  3.1068838371079175  3.1069160164594787
+    s09_i20  1.3502411129174798  1.3499644100625723  1.3502411129174796
+    s11_i15  2.4723511520106998  2.4714597153625215  2.4714771571542737
+    s13_i06  2.6358710015089124  2.6358933378150482  2.6358710015089151
+    s15_i04  2.6909374608627816  2.6909368145416668  2.6909368145416708
+    s17_i19  3.8527194063465897  3.8526973414612158  3.8527093227468199
+    s17_i23  3.7681723593398311  3.7682544146836237  3.7680858914037336
+    s17_i25  3.8770657049371113  3.8770460964589351  3.8770657049371131
+    s19_i18  3.9990134435449023  3.9990135054509333  3.9990134434081561
+    s19_i21  3.9779906437011991  3.9779907044531377  3.9779907044531408
+    s19_i26  3.9987762704627023  3.9987348591733882  3.9987349752342585
+    s21_i04  2.9999840839478145  2.9999841017091331  2.9999840839478131
+    s21_i07  2.9999840839478038  2.9999841017091335  2.9999840839478034
+    s21_i23  3.999984083947814  3.9999841005990509  3.9999840839478127
+    s21_i26  3.9999840839478011  3.9999841017091331  3.9999840839478003
+    s22_i15  3.9998298488134578  3.9998298556732998  3.9998298488134578
+  p3_rolling against the first implementation, split by that width (the width was
+  computed and written to disk before the first implementation's file was opened):
+    width <= 1e-9: 671 instances, largest |difference| 1.807e-13, differing > 1e-9: 0
+    width >  1e-9: 49 instances, largest |difference| 1.010e-03, differing > 1e-9: 13
+  For the p3_rolling instances that differ from the first implementation by > 1e-9:
+    id, first, mine, p3_exact_ties, p3_tie_lo, p3_tie_hi, first within [lo, hi] (+-1e-9)?, first == p3_exact_ties (+-1e-9)?
+    s01_i26  0.31333746302339488  0.31387528036565238  0.31399930264411091  0.31208133414097294  0.31399930264411091  yes  no
+    s01_i29  0.2927592975359109  0.29276752019214336  0.29276752019214336  0.28770854983615496  0.29276752019214342  yes  no
+    s05_i18  0.77418861395194982  0.77418793765295801  0.77418861395194738  0.77328559998272484  0.77418861395194738  yes  yes
+    s05_i28  0.93316552265068142  0.9321554000593989  0.93193535916156611  0.93193535916156611  0.93826041541126881  yes  no
+    s07_i19  1.3664508750749413  1.3664439636789405  1.3664439636789405  1.3639744691018869  1.3665468731804675  yes  no
+    s08_i28  3.1069160164594787  3.1070919247821527  3.1068838371079175  3.1068838371079175  3.1070919247821527  yes  no
+    s11_i15  2.4714771571542737  2.4723511520106998  2.4714597153625215  2.4714597153625215  2.4725356006652408  yes  no
+    s15_i04  2.6909368145416708  2.6909374608627816  2.6909368145416668  2.6909368145416668  2.6910199814784939  yes  yes
+    s17_i19  3.8527093227468199  3.8527194063465897  3.8526973414612158  3.8523338055544536  3.8531041780001321  yes  no
+    s17_i21  3.8830736973958189  3.8831587983558946  3.8831587983558946  3.8815884827293869  3.8832735703932091  yes  no
+    s17_i23  3.7680858914037336  3.7681723593398311  3.7682544146836237  3.7653306812582494  3.7682588670249801  yes  no
+    s19_i21  3.9779907044531408  3.9779906437011991  3.9779907044531377  3.9779906437011991  3.9779907044531377  yes  yes
+    s19_i26  3.9987349752342585  3.9987762704627023  3.9987348591733882  3.9987348591733882  3.998776737763805  yes  no
+
+Gap (opt - p3_rolling) / opt in the independent numbers, over the 720 compared instances
+  smallest opt over these instances                : 0.0853035
+  largest gap                                      : 4.469981 %  (s03_i25: opt 0.258942772896, p3 0.247368080322)
+  blocks: 24, sizes [30]
+  largest of the block medians                     : 0.098541 %  (block s15)
+  median gap per block (%):
+    s00 0.0052   s01 0.0000   s02 0.0227   s03 0.0000   s04 0.0000   s05 0.0210
+    s06 0.0000   s07 0.0000   s08 0.0365   s09 0.0571   s10 0.0000   s11 0.0544
+    s12 0.0009   s13 0.0492   s14 0.0000   s15 0.0985   s16 0.0000   s17 0.0211
+    s18 0.0000   s19 0.0001   s20 0.0000   s21 0.0000   s22 0.0000   s23 0.0000
+  smallest gap                                     : 0.000e+00 (negative would mean p3 > opt)
+  same two figures from the FIRST implementation's : largest gap 4.469981 % (s03_i25), largest block median 0.098541 % (block s15)
+  largest |block median (mine) - block median (first)| over the 24 blocks: 2.830e-05 (as a fraction, not %)
+  same two figures with p3_exact_ties instead      : largest gap 4.469981 % (s03_i25), largest block median 0.098541 % (block s15)
+
+Internal checks of the independent implementation
+  p2_static <= p3_rolling <= opt <= number of customers violated in : 0 instances
+  customers by number of routes found: 1 route(s): 35, 2 route(s): 2485
+  feasible joint choices per instance: min 74, max 10406
+  brute-force enumeration (second, naive code path; selfcheck_bruteforce.txt): instances checked: 14 ; largest absolute difference: 1.021e-14
+
+Places where the specification left a choice open, and what was assumed
+------------------------------------------------------------------------
+ 1. Orientation of a route. A path is written as a node sequence starting at the
+    customer's first node s and ending at its second node t; "node sequence compared
+    lexicographically" is applied to that s-to-t sequence.
+ 2. "At most 3 hops" means at most 3 edges, i.e. at most 4 nodes. A customer with only
+    one such path has 6 options (nothing; route 0 with m = 1..5), with no route at all
+    1 option. (No customer in the file has zero routes; see the route counts above.)
+ 3. The options m = 1..5 are offered whatever the value of R; infeasible ones are removed
+    only by the node-capacity test on the joint choice.
+ 4. Capacity is tested on booked memories only: m at each end node, 2m at each
+    intermediate node, summed over customers, at most R at every node. A customer on
+    "nothing" books nothing. No other constraint (for instance on edges) is applied.
+ 5. A customer that already needs zero pairs may still be given any option. This cannot
+    change `opt` or `p2_static`. For `p3_rolling` such a customer adds exactly 1 to the
+    held-fixed value whatever its option, so under the tie rule it ends up on the
+    smallest option index that the rest of the tuple allows.
+ 6. p_by_hop is looked up by the number of edges of the route actually used.
+ 7. P(Binomial(n, p) >= k) is computed as the correctly rounded sum (math.fsum) of
+    math.comb(n, j) * p**j * (1-p)**(n-j) for j = k..n.
+ 8. Tie rule of the rolling controller. The held-fixed value of a joint choice is the
+    sum of the customers' success probabilities, added in customer order in double
+    precision; "maximising" means the largest such double, and the first maximiser in
+    lexicographic order is taken (strict '>' comparisons only, no tolerance). This is the
+    reading used for the reported `p3_rolling`. The specification does not say whether
+    ties are to be judged in floating point or in exact arithmetic, and the two readings
+    do NOT give the same controller on every instance: see the tie diagnostics above.
+ 9. `p2_static`: the single joint choice may leave some customers on "nothing"; the value
+    is the maximum over all feasible joint choices of the sum of P(Binomial(m*T, p_h) >=
+    need) (0 for "nothing").
+10. In the first slot only the initial state (every customer needs `need`) is evaluated;
+    in later slots all states are evaluated.
+11. "Median within each block of 30 consecutive ids" is taken over the 30 instances
+    sharing the prefix sXX (i00..i29); with 30 values the median is the mean of the 15th
+    and 16th ordered values (statistics.median).
+

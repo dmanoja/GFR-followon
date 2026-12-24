@@ -928,3 +928,53 @@ GATE B VERSION 2 written and hashed; the first version is kept unchanged. No thr
      protocol/Step5_Gate_B_v2_Build_and_Evidence_2026-12-24.md  sha256 1541c1dfa1446ea1c26f3d167b9de5f9bcf2aa4a0dd43021b6aeb005f864dc3d
      Status recorded there: 20-node changing network "not passed; not fully evaluated"; stochastic window with
      more customers "not evaluated". Neither is evidence about GFlowNets in general.
+
+2026-12-24 14:30 IST INDEPENDENT CHECK OF THE STEP 3 OPTIMUM: RESULT (step3_stochastic/independent_check/; the agent's own report is
+  comparison.txt; I re-read its three result files myself and the figures below are from that re-reading).
+  The second implementation (938 lines, standard library only, written from the specification without my code)
+  covered all 720 instances.
+   - Best possible controller: largest difference between the two implementations 9.8e-15. None above 1e-9.
+   - Best static plan: largest difference 5.8e-15. None above 1e-9.
+   - Re-planner: 13 instances differ by more than 1e-9, the largest by 0.00101 (in expected successes).
+  V1 HELD (optimum and static plan agree everywhere).
+  V2 HELD ONLY IN PART. I expected "a few" near-tie differences at the 1e-12 level. There are 13, and they are
+  up to 0.001. The agent found why before it opened my values: when two joint choices have the same held-fixed
+  value, WHICH one the re-planner takes changes what it earns later, and my written tie rule does not settle
+  that (floating point and exact arithmetic break the ties differently). 49 of 720 instances are sensitive to
+  this; the widest range is 0.0133 expected successes (1.73% of the optimum). My values lie inside the possible
+  range on all 720.
+  DOES THIS CHANGE THE STEP 3 RESULT? No. Taking the WORST tie-break in every state: largest setting median gap
+  to the optimum 0.0985% (the same), worst instance 4.47% (the same), instances more than 1% off 2.08%
+  (1.67% in my implementation, 1.53% with the best tie-break). The gate reading stands.
+  WHAT IT DOES CHANGE: "the re-planner" is not one controller but a small family, and the record must say so.
+  The earlier statement "1.7% of instances are more than 1% off" becomes "1.5% to 2.1%, depending on how ties
+  are broken".
+  LIMITS: both implementations are by AI processes; the specification both follow is mine, so an error in the
+  specification itself (for example in what the model should be) would not be caught by this check.
+
+2026-12-24 14:31 IST EVENT TRACE, 1.0.0 half read (sim_check/out_trace_v100/trace_H_seed42.json, trace_J_seed42.json). The 1.3.1 half is
+  still running.
+  Case H (two hops, requested 0.95), 1.0.0: the start node's application was handed a memory 36 times; every one
+  was in state PURIFIED at fidelity 0.9508 with the destination as its partner; none was counted. The destination's
+  application was handed 48 in state ENTANGLED at 0.9311 and 36 PURIFIED at 0.9508; none counted (it never counts).
+  Case J (four hops, requested 0.85), 1.0.0: start node handed 37 PURIFIED at 0.8603, none counted; destination
+  handed 69 ENTANGLED at 0.8236 and 37 PURIFIED at 0.8603.
+  T2 HELD in its main part: on 1.0.0 END-TO-END pairs below the requested fidelity ARE purified, the purified
+  pairs are above the request, and the application does not count them. The line that drops them was read at
+  source earlier today (1.0.0 app/request_app.py line 133: return unless state is ENTANGLED).
+  NOT OBSERVED: my wrappers on the purification class recorded nothing (the rounds are evidently run by a class
+  other than the one I wrapped), so the number of rounds started, succeeded and failed is still unknown. A second
+  pass with a wrapper on the base class is needed for that.
+  WHAT THIS TOUCHES IN THE THESIS RECORD (read today, nothing changed):
+   - Thesis run log, 19 September, experiment B ("purification 0 of 50 four-hop attempts rescued"), and its
+     explanation that the simulator "purifies each link ... so it never fires". In the follow-on configuration
+     on the same version the opposite is observed: end-to-end pairs are purified. Whether B's 0 of 50 was this
+     counting behaviour is NOT shown; B used the thesis runner, 10 memories and a 1 s coherence time, and only a
+     trace of a B episode could show it. That would be a thesis simulation and needs the author's word.
+   - The 5,116 stored grid episodes: every route at the 0.85 threshold has end-to-end fidelity 0.8772 to 0.9605
+     (read from data/grid), above the request, so the purification rule has nothing to act on there, and the
+     90 swap-sweep episodes used a 0.5 threshold. Those results are not touched by this.
+   - Rev 7, paragraph on the physical model: "Purification is installed in the simulator but is not exercised by
+     these settings, in which link pairs are created at a fidelity above the one requested." The conclusion holds
+     for the stored grid; the reason that matters is that END-TO-END pairs are above the request, not link pairs.
+     Rev 7 does not state a hop ceiling or the 0 of 50 (searched).

@@ -1,0 +1,245 @@
+{
+ "label": "H",
+ "seed": 42,
+ "target_fidelity": 0.95,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3",
+   "hops": 2,
+   "memo": 5,
+   "approved": true,
+   "accepted": 0,
+   "mean_fidelity": null,
+   "first_s": null
+  }
+ ],
+ "memories_handed_to_applications": [
+  {
+   "node": "Node_0",
+   "state": "PURIFIED",
+   "fidelity": 0.9508,
+   "counted": false,
+   "times": 36
+  },
+  {
+   "node": "Node_3",
+   "state": "ENTANGLED",
+   "fidelity": 0.9311,
+   "counted": false,
+   "times": 48
+  },
+  {
+   "node": "Node_3",
+   "state": "PURIFIED",
+   "fidelity": 0.9508,
+   "counted": false,
+   "times": 36
+  }
+ ],
+ "purification": [],
+ "purification_fidelities": [],
+ "first_events_at_start_node": [
+  [
+   "Node_0",
+   1001419612510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1003182362510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1010689075010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1034679537510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1116722175010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1122471537510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1132411125010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1141668187510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1225119437510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1232628762510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1242151662510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1264315312510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1335824575010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1339009187510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1368001300010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1379338650010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1439652075010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1460680150010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1481598825010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1484847012510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1540982037510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1577048687510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1596064975010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1620060025010,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ],
+  [
+   "Node_0",
+   1654646887510,
+   "PURIFIED",
+   0.9508,
+   "Node_3",
+   false
+  ]
+ ]
+}
