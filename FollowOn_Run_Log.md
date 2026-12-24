@@ -739,3 +739,67 @@ STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over 
   (1)-(2) today (re-planner within 0.10%). Step 4 can only add a failure of (1) ("no room") or a "not settled";
   it cannot by itself pass (1), because no exact optimum exists at 20 nodes. So the gate CANNOT pass today
   whatever step 4 shows. I record this now so that the reading of step 4 is not bent afterwards.
+
+2026-12-24 13:06 IST STEP 4: RESULT on 20 nodes. step4_dynamic/run_dynamic.py, 160 instances, out/dynamic_20node.csv.
+  Policies simulated for 300,000 events each; relative standard error of policy D: median 0.26%, largest 0.44%.
+  GATE READING: NOT SETTLED. Median gap between the decomposition bound and the best classical policy is 5% or
+  more in 11 of 16 settings; largest 10.69% (20 classes, 20 memories, lambda 1), smallest 0.62% (10 classes,
+  40 memories, lambda 0.5). By arrival rate: 2.94% / 6.45% / 7.27% / 7.74% at lambda 0.5 / 1 / 2 / 4.
+  Under 5% in 5 settings: (10 classes, 20 memories, 0.5) 4.97%; (10, 40, 0.5) 0.62%; (10, 40, 1) 2.71%;
+  (20, 40, 0.5) 1.59%; (20, 40, 1) 4.98%. In those five there is no room at the 5% level.
+  No policy was above the bound in any instance (worst margin +0.02%).
+  Policy D (state-dependent bid prices from the node problems) was the best classical policy in 160 of 160
+  instances. It is above first come, first served with fallback by 1.0% to 13.1% at the median by setting, and
+  above fixed bid prices by 1.9% to 3.5% by arrival rate.
+  The decomposition bound is far tighter than the mean-rate bound: the mean-rate bound is 0.33% to 45.55% above
+  it at the median by setting. In ONE instance of 160 the decomposition bound was above the mean-rate bound
+  (2519.09 against 2514.50): the subgradient search had not converged in 300 steps. Using the smaller of the two
+  bounds changes no setting's reading (still 11 of 16; smallest 0.60%).
+  Expectations:
+   D2 CONTRADICTED in its first part: at lambda 0.5 the gap is under 5% in three of four settings, and 8.97% with
+      20 classes and 20 memories. Second part held (5% or more in a heavier setting).
+   D3 HELD. Policy D best in every instance.
+   D4 CONTRADICTED. My reserve rule is BELOW first come, first served with fallback at lambda 4 in two of four
+      settings (-12.55%, -1.75%, +1.69%, +3.15%) and below it in most other settings. The tuning picked the
+      smallest reserve on the grid (5) in 146 of 160 instances, which says the rule as I generalised it
+      (hold back every request of two or more hops at every relay) is a poor rule; it is not evidence about
+      trunk reservation in general, and the 0.26% result of 22 December on the 8-router network stands for
+      that network only.
+   D5 HELD. Not settled.
+  What the reading does NOT say: that there is room for a learner. The bound was 0 to 2.71% above the exact
+  optimum on the 8-router cases, but nothing shows how loose it is at 20 nodes.
+
+2026-12-24 13:06 IST STEP 4b: A MIDDLE-SIZE EXACT CHECK, which the step 5 gate names as what a "not settled" triggers.
+  Design and expectations BEFORE the code runs.
+  Question: how much of the 5 to 11% gap is the bound being loose, and how much is policy D falling short?
+  Networks small enough to solve exactly but larger than the 8-router one: 10 nodes (small-world and random),
+  5 classes with up to 2 routes each, 20 memories per node, lambda = 1, 2, 4; 10 instances each (30), base seed
+  20261227. Instances with more than 400,000 states are skipped and counted.
+  Exact optimum by relative value iteration (step3/mdp_dynamic.py, tolerance 1e-6 of value per second);
+  decomposition bound; policy D, first come with fallback and fixed bid prices by simulation (300,000 events).
+  Reading rule (this is condition (1) of the step 5 gate): room is PROVEN if policy D is 5% or more below the
+  exact optimum at the median in some setting.
+  Expectations:
+   E1  Policy D is within 2% of the exact optimum at the median in all three settings (70%).
+   E2  The decomposition bound is 3% or more above the exact optimum at the median in at least one setting (60%).
+   E3  Condition (1) is not met (85%).
+  Limit known beforehand: 10 nodes and 5 classes is still small; if the bound is loose here, that shows the
+  20-node gap CAN be looseness, not that it is.
+
+2026-12-24 13:07 IST STEP 4b: RESULT. step4_dynamic/midsize_exact.py, 30 instances, none skipped (states: median 2,480, largest
+  7,788), out/midsize_exact.csv. The new exact solver reproduces the 22 December optimum on two 8-router cases
+  (1388.5416 and 4186.5828 from both).
+  Policy D below the EXACT optimum, median by arrival rate 1 / 2 / 4: 0.09% / 0.53% / 0.77%. Worst single
+  instance 3.13%. More than 2% below in 3 of 30 instances; more than 5% in none.
+  Decomposition bound above the exact optimum, median: 4.91% / 7.98% / 4.40%; largest 12.54%. Never below it.
+  Mean-rate bound above the exact optimum, median: 24.63% / 42.38% / 38.95%.
+  Of the gap between the bound and policy D, the share that is the bound being loose: 0.98 / 0.95 / 0.80 (median).
+  First come with fallback below the exact optimum: 1.46% / 3.32% / 6.04% (median), largest 15.15%.
+  Fixed bid prices: 1.46% / 2.40% / 4.57%.
+  Expectations: E1 HELD (within 2% at the median in all three). E2 HELD (bound 3% or more above in all three).
+  E3 HELD: condition (1) of the step 5 gate is NOT met.
+  Reading: where the truth can be computed, the 5 to 8% gap to the bound is almost all bound, and the classical
+  policy is within 1% of the best possible. That makes the same reading the likely one for the 20-node gap, but
+  it does not prove it: 10 nodes and 5 classes is not 20 nodes and 20 classes, and the bound's looseness grew
+  from at most 2.71% (8 routers) to 4 to 8% here, so it may grow again.
+  STEP 5 GATE: NOT PASSED. Conditions (1) and (2) fail in every problem tested. No GFlowNet is built.
