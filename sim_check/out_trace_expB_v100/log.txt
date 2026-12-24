@@ -1,2 +1,3 @@
 /Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/qutip/__init__.py:24: UserWarning: matplotlib not found: Graphics will not work.
   warnings.warn("matplotlib not found: Graphics will not work.")
+{"result": {"kgr": 0.0, "fidelity": 0.0, "latency": null, "accepted": 0, "cpu_s": 2620.004982}, "memories_handed_to_the_application": [{"node": "Node_9", "state": "PURIFIED", "fidelity": 0.8603, "partner": "Node_11", "counted": false, "times": 2}]}

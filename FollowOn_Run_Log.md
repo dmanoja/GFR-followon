@@ -1069,3 +1069,46 @@ ADDED CASES on 1.0.0 (same path, identical requests; pairs counted, seeds 42 / 4
   itself, used when the node passes None (1.0.0: entanglement_management/swapping/swapping_circuit.py line 53,
   degradation=0.95; resource_management/action_condition_set.py lines 344-347 pass a value on only if it is not
   None). The recount is unchanged, and the cross-check against 1,858 stored fidelities stands.
+
+2026-12-24 15:32 IST EXPERIMENT B EPISODE TRACED ON BOTH VERSIONS (sim_check/out_trace_expB_v100/ and out_trace_expB_v131/,
+  file trace_expB_9-0-16-3-11_seed42.json in each). Episode: er_20n_seed42, route 9-0-16-3-11, seed 42, coherence
+  1.0 s, 10 memories, raw fidelity 0.99, requested 0.85, default swap quality, one-second window.
+   1.0.0 (the thesis version): 0 pairs accepted, as stored on 19 September (cpu 2,620 s now, 2,509 s then).
+       The start node's application was handed 2 memories, both in state PURIFIED at fidelity 0.8603 with the
+       destination as partner, at 1.5423 s and 1.7827 s of simulated time; it counted neither.
+       Purification protocol (class BBPSSWCircuit): at each end, the kept memory was set to PURIFIED twice
+       (fidelity 0.8603) and the measured memory set to RAW twice (0.8236); no failed round was recorded.
+   1.3.1: 1 pair accepted, fidelity 0.8603, latency 0.5423 s. One hand-over, PURIFIED at 0.8603, counted, at
+       the same picosecond as the first hand-over on 1.0.0 (1,542,270,762,510 ps). One purification round.
+  X1 HELD (0 accepted reproduced). X2 HELD (purified pairs above the request handed over and not counted).
+  X3 HELD (2 such memories). X4 HELD (1 pair accepted on 1.3.1).
+  WHAT IS ESTABLISHED: in this one episode of Experiment B, purification DID fire on 1.0.0, on end-to-end pairs,
+  and lifted them from 0.8236 to 0.8603, above the 0.85 requested. The zero recorded on 19 September for this
+  episode was the application not counting a purified pair. The explanation written that day ("it purifies
+  each link ... so it never fires") is wrong for this episode.
+  WHAT IS NOT ESTABLISHED: how many of the 50 (or of the 10 control episodes) would have delivered; this is one
+  episode, one seed, one route. Nor that purification is useful: the yield here is one pair in the second.
+EVENT TRACE, SECOND PASS, case H (two hops, requested 0.95, seed 42), three arms (sim_check/out_trace2_*/):
+                                         1.0.0 plain   1.0.0 with 1.3.1 logic   1.3.1 plain
+   counted                                0             140                      140
+   handed to the start application        36            140                      140
+   purification, kept set to PURIFIED     72            280                      280     (both ends together)
+   purification, kept set to RAW (failed) 24            118                      118
+   link pairs created (BarretKokA)        384           1,598                    1,598
+   swaps completed                        192           798                      798
+  The hand-over times of the middle and right arms are identical, picosecond for picosecond.
+  Y1 HELD and Y2 HELD for case H: replacing the one method on 1.0.0 reproduces 1.3.1 exactly, in counts, in
+  times and in every protocol's update counts. For this case and seed the versions differ in that method and in
+  nothing else that these records can see. The lower hand-over count on plain 1.0.0 is a consequence of the
+  same method (it also releases the memory), not a second difference. Case J's three arms are still running.
+  Purification rounds on 1.3.1 in this case: 140 succeeded and 59 failed at each end (success 70%).
+  The class that runs purification is BBPSSWCircuit, which is why my first-pass wrapper on BBPSSW_BDS saw nothing.
+ADDED CASES K and L on 1.3.1 (same path, identical requests; pairs counted, seed 42 / 43):
+   K  no offset     1.0.0  473 + 0 / 495 + 0        1.3.1  431 + 431 / 417 + 442
+   L  with offset   1.0.0  431 + 431 / 417 + 442    1.3.1  431 + 431 / 417 + 442
+  Expectations for 1.3.1 HELD (both deliver in K and in L). Three findings, kept apart:
+   1. 1.0.0, no offset: the second identical request delivers nothing (both seeds; also in case C on two paths).
+   2. With the offset on 1.0.0, and on 1.3.1 with or without it: both requests deliver, and the counts are
+      identical across those three conditions.
+   3. 1.0.0, no offset: the surviving request delivers 473 / 495, more than one such request alone (423 / 446),
+      while on two different paths (case C) it delivered less (372). Not explained.

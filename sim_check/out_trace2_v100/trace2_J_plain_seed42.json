@@ -1,0 +1,299 @@
+{
+ "label": "J",
+ "arm": "plain",
+ "seed": 42,
+ "target_fidelity": 0.85,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "counted": [
+  0
+ ],
+ "hand_overs": [
+  {
+   "node": "Node_4",
+   "state": "ENTANGLED",
+   "fidelity": 0.8236,
+   "counted": false,
+   "times": 69
+  },
+  {
+   "node": "Node_4",
+   "state": "PURIFIED",
+   "fidelity": 0.8603,
+   "counted": false,
+   "times": 37
+  },
+  {
+   "node": "Node_6",
+   "state": "PURIFIED",
+   "fidelity": 0.8603,
+   "counted": false,
+   "times": 37
+  }
+ ],
+ "protocol_updates_all_nodes": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 74
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 62
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 134
+  },
+  {
+   "protocol": "BarretKokA",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 1160
+  },
+  {
+   "protocol": "BarretKokA",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 2871440
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 822
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 822
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 26
+  }
+ ],
+ "protocol_updates_by_node": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_4",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 37
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_4",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 30
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_4",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 67
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_6",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 37
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_6",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 32
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_6",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 67
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 292
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 697591
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 305
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 725550
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 288
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 738129
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 137
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 356820
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 138
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 353350
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 276
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 272
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 274
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 275
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 23
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 273
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 1
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 274
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 2
+  }
+ ],
+ "hand_over_times_at_start_node": [
+  1017900112510,
+  1029574700010,
+  1045922275010,
+  1085181462510,
+  1112272200010,
+  1151298062510,
+  1159789137510,
+  1182298712510,
+  1200135200010,
+  1245990650010,
+  1287823762510,
+  1305717125010,
+  1336339550010,
+  1347420162510,
+  1395561325010,
+  1414853725010,
+  1435156225010,
+  1478790300010,
+  1487308550010,
+  1517000575010,
+  1571546000010,
+  1596765800010,
+  1603607587510,
+  1683469475010,
+  1701200762510,
+  1763873312510,
+  1774011287510,
+  1797502412510,
+  1820638162510,
+  1864117100010,
+  1874405125010,
+  1882291762510,
+  1901433862510,
+  1946532750010,
+  1977187450010,
+  1986406325010,
+  1992822337510
+ ]
+}

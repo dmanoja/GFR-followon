@@ -1,0 +1,65 @@
+{
+ "episode": "thesis Experiment B: er_20n_seed42, route 9-0-16-3-11, seed 42, T2 1.0 s, 10 memories, raw 0.99, requested 0.85, default swap quality, 1 s window",
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/followon/env_sequence_1_3_1/site/sequence/__init__.py",
+ "result": {
+  "kgr": 1.0,
+  "fidelity": 0.8603188042546274,
+  "latency": 0.54227076251,
+  "accepted": 1,
+  "cpu_s": 2998.999486
+ },
+ "memories_handed_to_the_application": [
+  {
+   "node": "Node_9",
+   "state": "PURIFIED",
+   "fidelity": 0.8603,
+   "partner": "Node_11",
+   "counted": true,
+   "times": 1
+  }
+ ],
+ "purification_protocol_updates": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_11",
+   "memory": "kept memory",
+   "outcome": "set to PURIFIED",
+   "fidelity_at_update": 0.8603,
+   "times": 1
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_11",
+   "memory": "measured memory",
+   "outcome": "set to RAW",
+   "fidelity_at_update": 0.8236,
+   "times": 1
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_9",
+   "memory": "kept memory",
+   "outcome": "set to PURIFIED",
+   "fidelity_at_update": 0.8603,
+   "times": 1
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_9",
+   "memory": "measured memory",
+   "outcome": "set to RAW",
+   "fidelity_at_update": 0.8236,
+   "times": 1
+  }
+ ],
+ "first_hand_overs": [
+  [
+   "Node_9",
+   1542270762510,
+   "PURIFIED",
+   0.8603,
+   "Node_11",
+   true
+  ]
+ ]
+}

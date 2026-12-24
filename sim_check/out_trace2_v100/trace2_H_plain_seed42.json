@@ -1,0 +1,222 @@
+{
+ "label": "H",
+ "arm": "plain",
+ "seed": 42,
+ "target_fidelity": 0.95,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "counted": [
+  0
+ ],
+ "hand_overs": [
+  {
+   "node": "Node_0",
+   "state": "PURIFIED",
+   "fidelity": 0.9508,
+   "counted": false,
+   "times": 36
+  },
+  {
+   "node": "Node_3",
+   "state": "ENTANGLED",
+   "fidelity": 0.9311,
+   "counted": false,
+   "times": 48
+  },
+  {
+   "node": "Node_3",
+   "state": "PURIFIED",
+   "fidelity": 0.9508,
+   "counted": false,
+   "times": 36
+  }
+ ],
+ "protocol_updates_all_nodes": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 72
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 24
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 96
+  },
+  {
+   "protocol": "BarretKokA",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 384
+  },
+  {
+   "protocol": "BarretKokA",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 958520
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 192
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 192
+  }
+ ],
+ "protocol_updates_by_node": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_0",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 36
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_0",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 12
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_0",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 48
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_3",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 36
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_3",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 12
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_3",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 48
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 96
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 200027
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 192
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 479260
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 96
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 279233
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 192
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 96
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 96
+  }
+ ],
+ "hand_over_times_at_start_node": [
+  1001419612510,
+  1003182362510,
+  1010689075010,
+  1034679537510,
+  1116722175010,
+  1122471537510,
+  1132411125010,
+  1141668187510,
+  1225119437510,
+  1232628762510,
+  1242151662510,
+  1264315312510,
+  1335824575010,
+  1339009187510,
+  1368001300010,
+  1379338650010,
+  1439652075010,
+  1460680150010,
+  1481598825010,
+  1484847012510,
+  1540982037510,
+  1577048687510,
+  1596064975010,
+  1620060025010,
+  1654646887510,
+  1674790175010,
+  1714957337510,
+  1758233562510,
+  1787862275010,
+  1803250825010,
+  1831416812510,
+  1861798375010,
+  1871868825010,
+  1911449475010,
+  1929004312510,
+  1980697162510
+ ]
+}

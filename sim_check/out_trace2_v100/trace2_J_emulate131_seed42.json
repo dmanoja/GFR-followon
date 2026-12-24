@@ -1,0 +1,345 @@
+{
+ "label": "J",
+ "arm": "emulate131",
+ "seed": 42,
+ "target_fidelity": 0.85,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "counted": [
+  110
+ ],
+ "hand_overs": [
+  {
+   "node": "Node_4",
+   "state": "ENTANGLED",
+   "fidelity": 0.8236,
+   "counted": false,
+   "times": 178
+  },
+  {
+   "node": "Node_4",
+   "state": "PURIFIED",
+   "fidelity": 0.8603,
+   "counted": false,
+   "times": 110
+  },
+  {
+   "node": "Node_6",
+   "state": "PURIFIED",
+   "fidelity": 0.8603,
+   "counted": true,
+   "times": 110
+  }
+ ],
+ "protocol_updates_all_nodes": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 220
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 134
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 354
+  },
+  {
+   "protocol": "BarretKokA",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 2860
+  },
+  {
+   "protocol": "BarretKokA",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 7093548
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 2136
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 2136
+  }
+ ],
+ "protocol_updates_by_node": [
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_4",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 110
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_4",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 67
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_4",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 177
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_6",
+   "memory": "kept",
+   "new_state": "PURIFIED",
+   "times": 110
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_6",
+   "memory": "kept",
+   "new_state": "RAW",
+   "times": 67
+  },
+  {
+   "protocol": "BBPSSWCircuit",
+   "node": "Node_6",
+   "memory": "measured",
+   "new_state": "RAW",
+   "times": 177
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 717
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 1707699
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 714
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 1814335
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 713
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 1839075
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 358
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 949317
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 358
+  },
+  {
+   "protocol": "BarretKokA",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 783122
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_0",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 716
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 710
+  },
+  {
+   "protocol": "EntanglementSwappingA_Circuit",
+   "node": "Node_3",
+   "memory": "",
+   "new_state": "RAW",
+   "times": 710
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_2",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 713
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_4",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 710
+  },
+  {
+   "protocol": "EntanglementSwappingB_Circuit",
+   "node": "Node_6",
+   "memory": "",
+   "new_state": "ENTANGLED",
+   "times": 713
+  }
+ ],
+ "hand_over_times_at_start_node": [
+  1017900112510,
+  1028732875010,
+  1037107550010,
+  1038959150010,
+  1049057312510,
+  1059344275010,
+  1063846800010,
+  1083376612510,
+  1099812512510,
+  1102451937510,
+  1113527887510,
+  1118136300010,
+  1127600700010,
+  1134087812510,
+  1141369775010,
+  1149523825010,
+  1155568287510,
+  1170928612510,
+  1174846437510,
+  1178679575010,
+  1182385675010,
+  1190037812510,
+  1203261900010,
+  1211358400010,
+  1219071212510,
+  1222171925010,
+  1226350150010,
+  1235023612510,
+  1248576887510,
+  1252790225010,
+  1260274700010,
+  1265861525010,
+  1280290325010,
+  1284304125010,
+  1289971237510,
+  1296670787510,
+  1304846750010,
+  1317672312510,
+  1330545662510,
+  1339092550010,
+  1342797137510,
+  1376233200010,
+  1385672950010,
+  1388994862510,
+  1408263775010,
+  1411399262510,
+  1429474375010,
+  1439284762510,
+  1441515962510,
+  1454765075010,
+  1457623937510,
+  1465334700010,
+  1478321725010,
+  1488643212510,
+  1514681012510,
+  1519748412510,
+  1525109462510,
+  1529026937510,
+  1530518950010,
+  1533696175010,
+  1544175887510,
+  1549554437510,
+  1564173787510,
+  1570394037510,
+  1576714037510,
+  1587945487510,
+  1594613612510,
+  1598356887510,
+  1609480287510,
+  1615529825010,
+  1618956400010,
+  1625447875010,
+  1631388275010,
+  1637467775010,
+  1641396250010,
+  1643898650010,
+  1646157537510,
+  1655911625010,
+  1664671212510,
+  1678364537510,
+  1699389125010,
+  1701654887510,
+  1707213762510,
+  1713287312510,
+  1729827237510,
+  1732373062510,
+  1746433800010,
+  1753850050010,
+  1756809175010,
+  1769993250010,
+  1796884737510,
+  1806420062510,
+  1810906750010,
+  1819644787510,
+  1833980275010,
+  1836048750010,
+  1842225562510,
+  1848346437510,
+  1853229987510,
+  1854891612510,
+  1865948912510,
+  1874686775010,
+  1880156025010,
+  1921234925010,
+  1954191700010,
+  1968501037510,
+  1973246487510,
+  1973445437510,
+  1992881962510,
+  1995770725010
+ ]
+}

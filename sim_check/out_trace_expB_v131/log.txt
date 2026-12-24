@@ -1,2 +1,5 @@
 /Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/qutip/__init__.py:24: UserWarning: matplotlib not found: Graphics will not work.
   warnings.warn("matplotlib not found: Graphics will not work.")
+/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/src/surrogate.py:131: FutureWarning: get_throughput is deprecated and will be removed in a future release, use THROUGHPUT_METRIC from the metrics module instead
+  kgr = app.get_throughput()
+{"result": {"kgr": 1.0, "fidelity": 0.8603188042546274, "latency": 0.54227076251, "accepted": 1, "cpu_s": 2998.999486}, "memories_handed_to_the_application": [{"node": "Node_9", "state": "PURIFIED", "fidelity": 0.8603, "partner": "Node_11", "counted": true, "times": 1}]}

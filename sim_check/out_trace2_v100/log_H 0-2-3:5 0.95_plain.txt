@@ -1,7 +1,0 @@
-/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/qutip/__init__.py:24: UserWarning: matplotlib not found: Graphics will not work.
-  warnings.warn("matplotlib not found: Graphics will not work.")
-Traceback (most recent call last):
-  File "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/followon/sim_check/trace_events2.py", line 54, in <module>
-    label, requests, fid, seed, out = sys.argv[1], sys.argv[2], float(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
-                                                                ^^^^^^^^^^^^^^^^^^
-ValueError: could not convert string to float: 'out_trace2_v100'

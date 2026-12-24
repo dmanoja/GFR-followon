@@ -1,0 +1,34 @@
+{
+ "label": "I4p5",
+ "seed": 45,
+ "attenuation": 3.0,
+ "relay_memo": 10,
+ "responder_app": true,
+ "target_fidelity": 0.85,
+ "offset_same_pair": true,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "sequence_version": "unknown",
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "1-2-3",
+   "hops": 2,
+   "memo": 3,
+   "approved": true,
+   "accepted": 256,
+   "mean_fidelity": 0.9310949999999996,
+   "first_s": 0.00143985001
+  },
+  {
+   "identity": 2,
+   "route": "2-3-4",
+   "hops": 2,
+   "memo": 3,
+   "approved": true,
+   "accepted": 268,
+   "mean_fidelity": 0.9310949999999998,
+   "first_s": 0.00556035001
+  }
+ ],
+ "cpu_s": 877.6
+}
