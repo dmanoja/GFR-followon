@@ -542,3 +542,44 @@ remaining scope"). One calculation, expectation written first.
   FORECAST (this log only): a probability-aware classical plan will close most of those 3 to 5 points; chance that
       the stochastic finite-window test leaves room above my old 10% line: about 15%.
   Note written: notes/Validation_of_Outside_Assessment_2026-12-24.md.
+
+2026-12-24 12:35 IST THE AUTHOR ASKED TO START THE SEQUENCE OF THE OUTSIDE ASSESSMENT, ONE STEP AFTER THE OTHER.
+STEP 0 DONE. The folder is now a local git repository of its own (no remote; the thesis repository is untouched):
+  first commit 21fcff0. New checksum list protocol/MANIFEST_sha256_2026-12-24.txt (264 files; the list of 22 December
+  is kept; against it only FOLLOWON_INDEX.md differs, edited today). Not done: an independent human check.
+STEP 1, REGRESSION MATRIX. Same 8-router network, attenuation 3.0, one-second window, 5 memories per request,
+  applications on BOTH ends unless stated, seeds 42 and 43. First on the installed sequence 1.0.0 (below); the same
+  jobs on 1.3.1 only after the author agrees to the download.
+  Case A  2-3:5, repeat of h1r                      expect exactly 553 and 566 again (same seeds). 95%.
+  Case B  2-3:5, application on the start only      on file: 50 and 49 (not re-run on 1.0.0).
+  Case C  0-2-3-4:5 and 0-6-7-4:5, IDENTICAL        expect the second route to deliver 0 and the first about what
+                                                     one route delivers alone (423, 446 on file). 80%.
+  Case D  the same, second ends 1,000 ps earlier    expect both to deliver 380 to 460 each. 75%.
+  Case E  0-2-3-4:5 and 1-2-3-5:5, relays 20        on file: 407/414 and 418/423 (not re-run on 1.0.0).
+  Case F  the same, relays 15                       expect the second rejected, the first 400 to 460. 90%.
+  Case G  0-6-7-4:5 and 1-2-3-5:5 (no shared node)  expect both 380 to 460. 85%.
+  Case H  0-2-3:5 with target fidelity 0.95         read from the installed source: link pairs (0.99) pass, the
+          (purification must act: 0.9311 < 0.95)    swapped pair (0.9311) is below target, the end nodes purify two
+                                                     such pairs; my arithmetic gives 0.9508 after one round. The 1.3.0
+                                                     changelog says request_app was fixed "to handle purified pairs",
+                                                     so on 1.0.0 I expect fewer than 10 counted pairs. 70%.
+  Case J  6-0-2-3-4:5 (4 hops, 0.8236 < 0.85)       expect approved and 0 counted. 95%.
+  For 1.3.1 (written now, before any install): A-B, D-G, J unchanged within 5%; C changes (both routes deliver);
+  H changes (pairs are counted). 65% for each of the two changes; I do not know whether the scripts run unported.
+
+2026-12-24 12:41 IST STEP 1, DOWNLOAD. The author agreed to two files from pypi.org: sequence-1.3.1-py3-none-any.whl (246,854 bytes,
+  sha256 b4e05c4e...59b959) and lazy_loader-0.6-py3-none-any.whl (8,791 bytes, sha256 77253be3...ed056). Both
+  checksums matched the PyPI listing. Unpacked into followon/env_sequence_1_3_1/site and used by putting that
+  folder first on PYTHONPATH; the thesis environment still holds 1.0.0 and was not changed.
+  READ FROM THE 1.3.1 SOURCE: Reservation.__eq__ and __hash__ now include identity (network_management/
+  reservation.py lines 90-107). RequestApp.get_memory now accepts state ENTANGLED or PURIFIED (1.0.0 line 133
+  returns unless ENTANGLED). QuantumRouter.get_idle_memory still does nothing without an app (topology/node.py
+  line 477), so THE DESTINATION APPLICATION IS STILL REQUIRED on 1.3.1. Smoke test, case B seed 42 on 1.3.1:
+  50 pairs, the same capped count as 1.0.0; the scripts ran without porting.
+  Both regression matrices (18 episodes each) launched in the background; the first launch through a shell
+  wrapper failed at once (xargs "command line cannot be assembled, too long") and produced nothing; replaced by
+  sim_check/run_regression.py.
+STEP 2 PRE-SPECIFICATION written before any confirmation instance or replay episode exists:
+  protocol/Step2_Confirmation_PreSpecification_2026-12-24.md  sha256 95a9f09566c7d20c3da5ffc12e80253342694232dd8b11556f33d1a9a1a48cc0
+  Part A: 3,600 new instances, base 20261231, criteria K1-K6. Part B: four hand-built instances replayed in the
+  simulator, seeds 44 and 45, expectations RP1-RP5. My expectation for part A: all six criteria hold, 85%.

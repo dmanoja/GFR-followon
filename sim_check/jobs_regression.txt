@@ -1,0 +1,9 @@
+A 2-3:5 50 --responder-app
+C 0-2-3-4:5,0-6-7-4:5 50 --responder-app --no-offset
+D 0-2-3-4:5,0-6-7-4:5 50 --responder-app
+F 0-2-3-4:5,1-2-3-5:5 15 --responder-app
+G 0-6-7-4:5,1-2-3-5:5 50 --responder-app
+H 0-2-3:5 50 --responder-app --fidelity 0.95
+J 6-0-2-3-4:5 50 --responder-app
+B 2-3:5 50
+E 0-2-3-4:5,1-2-3-5:5 20 --responder-app

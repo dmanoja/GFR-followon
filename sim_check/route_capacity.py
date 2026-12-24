@@ -26,9 +26,9 @@ class Launcher:
     def __init__(self, routers):
         self.routers, self.by_name = routers, {r.name: r for r in routers}
 
-    def launch(self, path_names, identity, end_ps, memo):
+    def launch(self, path_names, identity, end_ps, memo, fidelity=0.85):
         stage1.apply_custom_routing(self.routers, path_names)
-        self.by_name[path_names[0]].reserve_net_resource(path_names[-1], cc.REQ_START, end_ps, memo, 0.85, 1, identity)
+        self.by_name[path_names[0]].reserve_net_resource(path_names[-1], cc.REQ_START, end_ps, memo, fidelity, 1, identity)
 
 
 def write_topology(path, relay_memo, atten):
@@ -43,8 +43,9 @@ def write_topology(path, relay_memo, atten):
     Path(path).write_text(json.dumps(topo))
 
 
-def run(label, requests, relay_memo, atten, seed, responder_app=False):
-    out_dir = HERE / "out_step2"
+def run(label, requests, relay_memo, atten, seed, responder_app=False, fidelity=0.85, offset_same_pair=True,
+        out="out_step2"):
+    out_dir = HERE / out
     out_dir.mkdir(exist_ok=True)
     topo_path = out_dir / f"topo_{label}_seed{seed}.json"
     write_topology(topo_path, relay_memo, atten)
@@ -72,13 +73,13 @@ def run(label, requests, relay_memo, atten, seed, responder_app=False):
         if pn[0] not in apps:
             apps[pn[0]] = cc.App(by_name[pn[0]])
         pair = (route[0], route[-1])
-        off = -1000 * seen_pairs.get(pair, 0)
+        off = -1000 * seen_pairs.get(pair, 0) if offset_same_pair else 0
         seen_pairs[pair] = seen_pairs.get(pair, 0) + 1
         if responder_app and pn[-1] not in apps:
             apps[pn[-1]] = cc.App(by_name[pn[-1]])      # lets the destination release its memory after each pair
         apps[pn[0]].by_id[k + 1] = dict(route="-".join(map(str, route)), memo=memo, approved=None, accepted=0,
                                         fidelities=[], times=[])
-        tl.schedule(Event(k * 50_000_000_000, Process(launcher, "launch", [pn, k + 1, cc.REQ_END + off, memo])))
+        tl.schedule(Event(k * 50_000_000_000, Process(launcher, "launch", [pn, k + 1, cc.REQ_END + off, memo, fidelity])))
     tl.run()
     per = []
     for app in apps.values():
@@ -87,7 +88,10 @@ def run(label, requests, relay_memo, atten, seed, responder_app=False):
                             approved=rec["approved"], accepted=rec["accepted"],
                             mean_fidelity=float(np.mean(rec["fidelities"])) if rec["fidelities"] else None,
                             first_s=((min(rec["times"]) - cc.REQ_START) / 1e12) if rec["times"] else None))
+    import sequence as _seq
     res = dict(label=label, seed=seed, attenuation=atten, relay_memo=relay_memo, responder_app=responder_app,
+               target_fidelity=fidelity, offset_same_pair=offset_same_pair,
+               sequence_file=str(_seq.__file__), sequence_version=str(getattr(_seq, "__version__", "not exposed")),
                per_request=sorted(per, key=lambda r: r["identity"]), cpu_s=round(time.process_time() - c0, 1))
     (out_dir / f"{label}_seed{seed}.json").write_text(json.dumps(res, indent=1))
     return res
@@ -101,10 +105,13 @@ if __name__ == "__main__":
     ap.add_argument("--atten", type=float, default=3.0)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--responder-app", action="store_true")
+    ap.add_argument("--fidelity", type=float, default=0.85)
+    ap.add_argument("--no-offset", action="store_true")
+    ap.add_argument("--out", default="out_step2")
     a = ap.parse_args()
     reqs = []
     for item in a.requests.split(","):
         route, memo = item.split(":")
         reqs.append(([int(x) for x in route.split("-")], int(memo)))
-    r = run(a.label, reqs, a.relay, a.atten, a.seed, a.responder_app)
+    r = run(a.label, reqs, a.relay, a.atten, a.seed, a.responder_app, a.fidelity, not a.no_offset, a.out)
     print(json.dumps({k: r[k] for k in ("label", "seed", "per_request", "cpu_s")}))
