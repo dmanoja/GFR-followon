@@ -1112,3 +1112,45 @@ ADDED CASES K and L on 1.3.1 (same path, identical requests; pairs counted, seed
       identical across those three conditions.
    3. 1.0.0, no offset: the surviving request delivers 473 / 495, more than one such request alone (423 / 446),
       while on two different paths (case C) it delivered less (372). Not explained.
+
+2026-12-24 15:37 IST EVENT TRACE, SECOND PASS, case J (four hops, requested 0.85, seed 42), three arms (sim_check/out_trace2_*/):
+                                         1.0.0 plain   1.0.0 with 1.3.1 logic   1.3.1 plain
+   counted                                0             110                      110
+   handed to the start application        37            110                      110
+   purification, kept set to PURIFIED     74            220                      220     (both ends together)
+   purification, kept set to RAW (failed) 62            134                      134
+   link pairs created (BarretKokA)        1,160         2,860                    2,860
+   swaps completed                        822           2,136                    2,136
+  Hand-over times of the middle and right arms identical; protocol update counts identical class by class AND
+  node by node (also re-checked node by node for case H: identical).
+  Y1 HELD and Y2 HELD for both cases. In these two cases, at seed 42, replacing the application's get_memory on
+  1.0.0 with the 1.3.1 logic reproduces 1.3.1 exactly. The different hand-over counts are a consequence of that
+  one method (it also releases the memory), not a second difference between the versions. Limits: one seed; two
+  cases; cases without purification were already identical count for count in the regression matrix.
+  One oddity, not explained: on plain 1.0.0 in case J a swapping protocol set a memory to RAW 26 times
+  (EntanglementSwappingB_Circuit), which does not occur in the other two arms.
+STEP 2 PART B, REPLAY OF THE 23 PLANS READ (sim_check/out_replay/, 46 episodes, seeds 44 and 45, all exit 0;
+  table printed by sim_check/read_replay.py). Simulated totals (mean of the two seeds) against the planning model:
+   instance   first come (mean of orders)   greedy    relax-and-round = exact (same plan)   gain of exact over first come
+   I1         853.2                         844.0     1,251.5                               simulated +46.7%, model +50.0%
+   I2         436.5                         560.0       835.0                               simulated +91.3%, model +100.0%
+   I3         935.8                       1,122.5     1,157.5                               simulated +23.7%, model +22.6%
+   I4         458.4                         470.0       518.5                               simulated +13.1%, model +26.0%
+  RP1  first part HELD (exact plan above first come in all four); second part CONTRADICTED in I4 (12.9 points
+       from the model's gain; the other three within 8.7 points).
+  RP2  CONTRADICTED as written: requests of 1 or 2 memories delivered 6.9% to 42.5% less per memory than a
+       5-memory request; 12 of 16 fall inside 10-30%. One-memory three-hop requests are the worst (18-43% less).
+  RP3  HELD: no planned request was rejected.
+  RP4  CONTRADICTED: the two seeds differ by 5.1% to 5.4% in 3 of 23 plans (I3p4, I4p2, I4p4); under 5% in 20.
+  RP5  HELD, but EMPTY: in all four instances relax-and-round and the exact plan are the same plan, so the replay
+       cannot tell them apart. It tests the planning model against the simulator, not one rule against another.
+  WHAT THE REPLAY SHOWS: the ordering first come < exact holds in the simulator in all four instances. The
+  planning model overstates plans that use small requests: the plan built for the fairest shares in I4 (requests
+  of 1 and 2 memories) simulated 19.1% under the model and BELOW the best first-come order (451.5 against 479.5).
+  The model's assumption that pairs scale in proportion to memories is wrong below 3 memories in this simulator.
+  Limits: four hand-built instances on one 8-router network, two seeds, SeQUeNCe 1.0.0 only.
+ADDED CASE M (2-3:5, start application only, coherence 0.05 s; with B2 = case B re-run after the script change):
+   M   1.0.0  89 / 91      1.3.1  89 / 91        B2  50 / 49 on both (equal to case B, so the new option changed
+   nothing at its default). Expectation "100 +- 3" CONTRADICTED: halving the coherence time raised the count
+   from 50 / 49 to 89 / 91, not to 100. Identical across versions: HELD. So the count without a destination
+   application rises as coherence falls, and "memories x window / coherence" is an upper figure, not the count.
