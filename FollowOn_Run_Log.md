@@ -632,3 +632,93 @@ STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over 
   replay of the OPT policy agrees with its computed value.
   Limits known beforehand: slots and binomial draws are a simplification; in SeQUeNCe a booking is fixed for its
   window, so P3 and OPT are not available there without changing the booking protocol; P2 is.
+
+2026-12-24 12:46 IST STEP 3 (stochastic), before the run. step3_stochastic/stoch_model.py written; test_stoch_model.py passed on 24
+  instances (optimum at least every method; the optimal policy re-evaluated returns the optimum; a held plan
+  evaluated as a policy equals its closed form; a one-slot window gives optimum = best static plan; ample memory
+  gives optimum = best static plan) and a Monte Carlo replay agreed (optimal policy computed 3.6994, replayed
+  3.6992; rolling computed 3.6989, replayed 3.7006; 200,000 runs each).
+  Two points the design left open, settled now and before any result: (1) in each setting instances 0-14 have 3
+  customers and 15-29 have 4; even-numbered instances are small-world, odd are random; (2) "best of P0..P4" in
+  the gate is taken per instance.
+
+2026-12-24 12:49 IST STEP 3 (stochastic): RESULT. step3_stochastic/run_stoch.py, 720 instances, out/stoch_headroom.csv. Exact values, no sampling.
+  Gap = (best possible - method) / best possible, median within a setting.
+  GATE: NOT PASSED. Largest setting-median gap between the best possible controller and the best classical method
+  is 0.10% (limit 5%); largest single instance 4.47%.
+  What produces that: the ROLLING RE-PLAN (P3) is within 0.10% at the median in every setting; 1.7% of instances
+  are more than 1% off.
+  Without re-planning (plans held for the whole window) the best static method is up to 8.70% below the best
+  possible at the median (medium chance level, flat ratio, 6 memories, need 1) and up to 23.15% on one instance;
+  26.9% of instances are more than 5% off. So reacting to what has already been delivered IS worth something in
+  this model, and a simple classical re-planner takes nearly all of it.
+  Chance-blind plan (P1, the mean-rate objective of the earlier step 3): median gap up to 26.44% (medium, steep,
+  6 memories, need 1). Probability-aware static plan (P2): up to 8.70%.
+  Expectations:
+   S1 CONTRADICTED. Chance-blind at least 10% off in the hard, steep settings: medians 11.5%, 7.3%, 0.0%, 0.6%
+      (one of four). The large chance-blind gaps are at the MEDIUM level, not the hard one.
+   S2 CONTRADICTED on both parts. Static within 5% in all hard settings: two are at 5.90% and 5.52%. More than
+      10% in an easy 6-memory setting: the largest is 2.74%.
+   S3 HELD. Rolling within 1% at the median everywhere (0.10%), worst instance 4.47% (limit 5%).
+   S4 HELD. Gate not passed.
+   S5 HELD. Random multipath is not above the static plan in any setting or instance.
+  LIMITS. (1) First come, first served looks very poor here (up to 66.6%) for a reason of the design: a 5-memory
+  request needs 10 memories at a relay, so with 6 memories per node it can only ever use one-hop routes. That
+  figure must not be set beside the 17 to 37% of the earlier step 3. (2) 8 nodes, 3 or 4 customers, 5 slots,
+  binomial draws: a small model, solved exactly; nothing here says what happens at 20 nodes or 20 customers,
+  where the exact optimum is out of reach. (3) Planning model only; the simulator fixes a booking for its window,
+  so the rolling re-plan cannot be run there without changing the booking protocol. (4) The 5% gate is a
+  detectability figure of mine, not a figure from practice.
+
+2026-12-24 12:51 IST STEP 4 OF THE SEQUENCE: THE CHANGING-NETWORK (ADMISSION) PROBLEM ON LARGER NETWORKS, WITH A TIGHTER UPPER BOUND.
+  Design and expectations BEFORE any code runs. Planning model only, no learning.
+  Why: on 22 December the exact optimum was only available for the 8-router network (27 or 159 states); the outside
+  assessment asked for larger topologies and a bound tighter than the mean-rate one.
+  Model (as step3/mdp_dynamic.py): requests of K classes arrive at random (Poisson, rate lambda per class); an
+  accepted request holds 5 memories at its ends and 10 at each relay for a random time (exponential, mean 1 s) and
+  earns the pairs its route delivers (559.5 / 480.5 / 434.5 for 1 / 2 / 3 hops). On arrival the controller picks a
+  route or rejects. Objective: value per second in the long run.
+  UPPER BOUNDS on what ANY controller can earn:
+   U1  mean-rate (fluid) linear programme, the standard bound in network revenue management
+       (Gallego and van Ryzin 1997, Operations Research 45(1) 24-41; record checked at Crossref, paper not read).
+   U2  node-by-node decomposition: split each route's value over its nodes, let every node decide alone, solve
+       each node exactly, add up; minimise over the split by a subgradient method. Any split gives a valid bound.
+       (Lagrangian relaxation of the dynamic programme: Adelman 2007, Operations Research 55(4) 647-661;
+       Topaloglu 2009, Operations Research 57(3) 637-649. Records checked at Crossref; the papers were NOT read,
+       the method is written from my memory of it, and the validity argument is my own: any real policy is one
+       where all nodes take the same decision, so it is allowed in the relaxed problem and earns the same there.)
+  CLASSICAL POLICIES (lower bounds), value estimated by simulating the chain (batch means, 20 batches):
+   A0  first come, first served on the shortest route only
+   A1  first come, first served, next route if the first does not fit
+   R   reserve rule: a request of 2 or more hops is taken only if every relay on its route keeps r units free
+       afterwards; r in 5, 10, 15, 20 chosen on one random seed and scored on another
+       (trunk reservation; Key 1990, Probab. Eng. Inf. Sci. 4(2) 203-242, record checked, paper not read)
+   B   fixed bid prices from the linear programme's duals (Talluri and van Ryzin 1998, Management Science 44(11)
+       1577-1593, record checked, paper not read)
+   D   state-dependent bid prices from the node problems of U2
+  Checks before any reading: on the ten 8-router cases of 22 December, U2 and U1 must not be below the exact
+  optimum, and the simulator's value for a reserve rule must agree with the exact evaluation.
+  Networks: 20 nodes, small-world and random, 10 or 20 classes with up to 3 routes each (at most 3 hops),
+  20 or 40 memories per node, lambda = 0.5, 1, 2, 4. 16 settings x 10 instances, base seed 20261226.
+  GATE, fixed now: with gap = (U2 - best classical policy) / U2 at the median of a setting,
+   - under 5% in every setting  -> NO ROOM for a learner in this problem at this size (a firm reading);
+   - 5% or more in some setting -> NOT SETTLED (the bound may be loose or there may be room; the test cannot tell).
+  The test can therefore close the question but cannot open it. 5% is the same detectability figure as before.
+  Expectations:
+   D1  On the ten 8-router cases U2 is within 3% of the exact optimum (60%); U1 is more than 10% above it in at
+       least five (70%).
+   D2  On the 20-node networks the gap is under 5% at lambda = 0.5 in every such setting, and 5% or more in at
+       least one heavier setting (60%).
+   D3  Policy D is the best classical policy, or within 1% of it, at the median in every setting (60%).
+   D4  The tuned reserve rule beats A1 by 5% or more at the median at lambda = 4 (75%).
+   D5  Gate reading: NOT SETTLED (55%).
+
+2026-12-24 12:55 IST STEP 4, CHECKS on the ten 8-router cases (step4_dynamic/check_8router.py, out/check_8router.csv):
+  Neither bound is below the exact optimum in any case. Decomposition bound (U2): 0.00% to 2.71% above the exact
+  optimum. Mean-rate bound (U1): 0.44% to 46.68% above; more than 10% above in 8 of 10.
+  D1 HELD on both parts (U2 within 3% in all ten; U1 more than 10% above in at least five).
+  Policy D simulated: between 0.23% above and 0.45% below the exact optimum (within simulation noise of it).
+  Simulator against the exact value of accept-all: nine of ten within 1.6 standard errors, one at -2.77. Followed
+  up on eight more seeds in three cases: relative difference -0.19%, -0.11%, +0.03% (z of the mean -1.98, -2.02,
+  +0.24). So the simulator agrees to about 0.2%; a small downward bias at the larger capacity is possible and
+  not explained. It is far below the 5% gate and, if real, makes policies look slightly worse, never better.
