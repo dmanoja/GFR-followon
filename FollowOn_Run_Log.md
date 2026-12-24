@@ -1019,3 +1019,53 @@ GATE B VERSION 2 written and hashed; the first version is kept unchanged. No thr
   to 0.9508) and differ at the counting line: 1.0.0 drops a PURIFIED memory, 1.3.1 counts it. 1.0.0 handed
   over 36 where 1.3.1 handed over 140, which fits the uncounted memories not being released on 1.0.0; that
   last point is an inference from the numbers, not something the trace recorded.
+
+2026-12-24 14:47 IST EVENT TRACE, case J on 1.3.1 read (sim_check/out_trace_v131/trace_J_seed42.json; seed 42 only).
+  The start node's application was handed 110 memories, all PURIFIED at 0.8603, and counted all 110. The
+  destination was handed 178 ENTANGLED at 0.8236 and 110 PURIFIED at 0.8603. T3 HELD.
+  So for both cases, on the one seed traced: both versions purify end-to-end pairs that are below the request
+  (0.9311 to 0.9508; 0.8236 to 0.8603); 1.0.0 hands the purified memory to the application, which drops it;
+  1.3.1 counts it. This is now an observation, with two limits: one seed per case, and the number of
+  purification rounds started and failed was not recorded.
+ADDED CASES on 1.0.0 (same path, identical requests; pairs counted, seeds 42 / 43):
+   K  no offset     473 + 0 / 495 + 0       second delivers nothing: HELD; first "380-460": CONTRADICTED (higher)
+   L  with offset   431 + 431 / 417 + 442   both deliver: HELD (all four values inside 380-460)
+  In K the surviving request delivers MORE than a single such request does alone (423 / 446), where in case C
+  (two different paths) it delivered less (372). I have no explanation for either and do not offer one.
+  The 1.3.1 runs of K and L are still going.
+
+2026-12-24 15:09 IST A FOURTH OUTSIDE REVIEW (pasted by the author) points out that my message said the two versions "differ only
+  at the counting line", while the hand-over counts themselves differ (36 against 140; 37 against 110).
+  ACCEPTED: that sentence claimed more than was observed. What is observed:
+   - Both versions hand end-to-end pairs to the start node's application in state PURIFIED at the same fidelity.
+   - 1.0.0 does not count them; 1.3.1 does. One seed per case.
+   - The number handed over differs between versions. Cause not established.
+   - New, read from the two trace files already on disk: in BOTH cases the FIRST hand-over happens at the same
+     picosecond on the two versions (case H: 1,001,419,612,510 ps; case J: 1,017,900,112,510 ps) and the
+     histories part after it. So the versions run the same events up to the first purified pair, and diverge
+     from the moment the counting line first acts.
+  HYPOTHESIS (mine, not yet tested): the line that counts a memory is also the line that releases it. On 1.0.0
+  an uncounted purified memory stays occupied until it expires, so fewer pairs follow. If so, the different
+  hand-over counts are a consequence of the same line and not a second difference.
+  TEST, expectations before the run: sim_check/trace_events2.py, three arms for H and J at seed 42: 1.0.0 plain,
+  1.3.1 plain, and 1.0.0 with the application's get_memory replaced AT RUN TIME by the 1.3.1 logic (nothing in
+  site-packages edited). It also records every update each protocol sends to the resource manager (generation,
+  swapping, purification), which the first pass failed to record.
+   Y1  1.0.0 with the 1.3.1 logic counts exactly 140 (H) and 110 (J), with hand-over times identical to 1.3.1 (80%).
+   Y2  The protocol update counts of that arm equal those of 1.3.1, class by class (70%; class names may differ
+       between versions, in which case the comparison is by role).
+  If Y1 fails, there is a second difference between the versions that I have not found.
+  STORED GRID, method of the recount (asked for by the review): 624 of the 5,116 files have no swap value and 124
+  have no threshold. The runner passes "no value" through to the simulator, which then uses its default; the
+  default swap quality is 0.95 (read today in 1.0.0 topology/node.py, line 351 region, and stated in
+  src/surrogate.py) and the runner's default threshold is 0.85 (src/grid_runner.py, --floor). End-to-end
+  fidelity was then RECONSTRUCTED as 0.99^hops x swap^(hops-1); it is not a stored field. Cross-check: for all
+  1,858 episodes with a pair accepted, the stored mean accepted fidelity equals the formula to 3e-16, including
+  the 460 of them that have no swap value recorded. The formula has no storage-decay term, which matches the
+  expiry-only model of these runs.
+
+2026-12-24 15:09 IST CORRECTION to the entry just above, on where the default swap quality comes from. I named
+  topology/node.py; that file sets the node's value to None. The 0.95 is the default of the swapping protocol
+  itself, used when the node passes None (1.0.0: entanglement_management/swapping/swapping_circuit.py line 53,
+  degradation=0.95; resource_management/action_condition_set.py lines 344-347 pass a value on only if it is not
+  None). The recount is unchanged, and the cross-check against 1,858 stored fidelities stands.
