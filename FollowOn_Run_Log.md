@@ -722,3 +722,20 @@ STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over 
   up on eight more seeds in three cases: relative difference -0.19%, -0.11%, +0.03% (z of the mean -1.98, -2.02,
   +0.24). So the simulator agrees to about 0.2%; a small downward bias at the larger capacity is possible and
   not explained. It is far below the 5% gate and, if real, makes policies look slightly worse, never better.
+
+2026-12-24 12:56 IST STEP 5 OF THE SEQUENCE: THE GATE FOR BUILDING A GFLOWNET, written while the step 4 run is still going and
+  before its result has been read.
+  A learner is built only if ALL of these hold:
+   (1) ROOM IS PROVEN. In some setting the best classical method is 5% or more, at the median, below a PROVEN
+       optimum (an exact solution), not below an upper bound. A gap to an upper bound alone does not pass,
+       because the bound may be loose; what it triggers is a tighter bound or an exact solution at a middle size.
+   (2) THE ROOM IS NOT TAKEN BY A SIMPLE CLASSICAL METHOD of the same kind of information (for example a
+       re-planner that looks at the current state).
+   (3) THE GAIN CAN BE SHOWN in the simulator with the computing time there is: 5 points of success rate needs
+       about 900 requests per arm.
+   (4) THE SETTING IS ONE A PROVIDER COULD FACE (memory scarce, several customers at once).
+  Where this stands before the step 4 result: the static problem failed (1) on 22 December and again today on
+  3,600 new instances (relax and round within 1.34% at the median). The stochastic finite-window problem failed
+  (1)-(2) today (re-planner within 0.10%). Step 4 can only add a failure of (1) ("no room") or a "not settled";
+  it cannot by itself pass (1), because no exact optimum exists at 20 nodes. So the gate CANNOT pass today
+  whatever step 4 shows. I record this now so that the reading of step 4 is not bent afterwards.
