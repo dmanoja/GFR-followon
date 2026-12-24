@@ -1,0 +1,513 @@
+{
+ "I1": {
+  "relay": 20,
+  "customers": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "routes": [
+   "0-2-3-4 (customer 0)",
+   "0-6-7-4 (customer 0)",
+   "1-2-3-5 (customer 1)",
+   "1-2-3-4 (customer 2)"
+  ],
+  "alone_model": [
+   434.5,
+   434.5,
+   434.5
+  ],
+  "plans": [
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     5,
+     0,
+     5,
+     0
+    ],
+    "model_total": 869.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.3333333333333333,
+    "submit_full": true,
+    "label": "I1p0",
+    "requests": "0-2-3-4:5,1-2-3-5:5,1-2-3-4:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     5,
+     0,
+     0,
+     5
+    ],
+    "model_total": 869.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.3333333333333333,
+    "submit_full": true,
+    "label": "I1p1",
+    "requests": "0-2-3-4:5,1-2-3-4:5,1-2-3-5:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     0,
+     0,
+     5,
+     5
+    ],
+    "model_total": 869.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.3333333333333333,
+    "submit_full": true,
+    "label": "I1p2",
+    "requests": "1-2-3-5:5,1-2-3-4:5,0-2-3-4:5"
+   },
+   {
+    "tags": [
+     "greedy"
+    ],
+    "x": [
+     5,
+     0,
+     5,
+     0
+    ],
+    "model_total": 869.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I1p3",
+    "requests": "0-2-3-4:5,1-2-3-5:5"
+   },
+   {
+    "tags": [
+     "lpround",
+     "exact_total",
+     "exact_minshare"
+    ],
+    "x": [
+     0,
+     5,
+     5,
+     5
+    ],
+    "model_total": 1303.5,
+    "model_minshare": 1.0,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I1p4",
+    "requests": "0-6-7-4:5,1-2-3-5:5,1-2-3-4:5"
+   }
+  ],
+  "model_fcfs_mean": 868.9999999999999,
+  "model_exact": 1303.5
+ },
+ "I2": {
+  "relay": 15,
+  "customers": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "routes": [
+   "0-2-3-4 (customer 0)",
+   "0-6-7-4 (customer 0)",
+   "1-2-3-5 (customer 1)"
+  ],
+  "alone_model": [
+   434.5,
+   434.5
+  ],
+  "plans": [
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     5,
+     0,
+     0
+    ],
+    "model_total": 434.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.5,
+    "submit_full": true,
+    "label": "I2p0",
+    "requests": "0-2-3-4:5,1-2-3-5:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     0,
+     0,
+     5
+    ],
+    "model_total": 434.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.5,
+    "submit_full": true,
+    "label": "I2p1",
+    "requests": "1-2-3-5:5,0-2-3-4:5"
+   },
+   {
+    "tags": [
+     "greedy"
+    ],
+    "x": [
+     5,
+     0,
+     2
+    ],
+    "model_total": 608.3,
+    "model_minshare": 0.4,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I2p2",
+    "requests": "0-2-3-4:5,1-2-3-5:2"
+   },
+   {
+    "tags": [
+     "lpround",
+     "exact_total"
+    ],
+    "x": [
+     0,
+     5,
+     5
+    ],
+    "model_total": 869.0,
+    "model_minshare": 1.0,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I2p3",
+    "requests": "0-6-7-4:5,1-2-3-5:5"
+   },
+   {
+    "tags": [
+     "exact_minshare"
+    ],
+    "x": [
+     2,
+     3,
+     5
+    ],
+    "model_total": 869.0,
+    "model_minshare": 1.0,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I2p4",
+    "requests": "0-2-3-4:2,0-6-7-4:3,1-2-3-5:5"
+   }
+  ],
+  "model_fcfs_mean": 434.5,
+  "model_exact": 869.0
+ },
+ "I3": {
+  "relay": 20,
+  "customers": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "routes": [
+   "0-2-3-5 (customer 0)",
+   "1-2-3-4 (customer 1)",
+   "2-3 (customer 2)"
+  ],
+  "alone_model": [
+   434.5,
+   434.5,
+   559.5
+  ],
+  "plans": [
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     5,
+     5,
+     0
+    ],
+    "model_total": 869.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.3333333333333333,
+    "submit_full": true,
+    "label": "I3p0",
+    "requests": "0-2-3-5:5,1-2-3-4:5,2-3:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     5,
+     0,
+     5
+    ],
+    "model_total": 994.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.3333333333333333,
+    "submit_full": true,
+    "label": "I3p1",
+    "requests": "0-2-3-5:5,2-3:5,1-2-3-4:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     0,
+     5,
+     5
+    ],
+    "model_total": 994.0,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.3333333333333333,
+    "submit_full": true,
+    "label": "I3p2",
+    "requests": "1-2-3-4:5,2-3:5,0-2-3-5:5"
+   },
+   {
+    "tags": [
+     "greedy"
+    ],
+    "x": [
+     5,
+     2,
+     5
+    ],
+    "model_total": 1167.8,
+    "model_minshare": 0.4,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I3p3",
+    "requests": "0-2-3-5:5,1-2-3-4:2,2-3:5"
+   },
+   {
+    "tags": [
+     "lpround",
+     "exact_total"
+    ],
+    "x": [
+     2,
+     5,
+     5
+    ],
+    "model_total": 1167.8,
+    "model_minshare": 0.4,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I3p4",
+    "requests": "0-2-3-5:2,1-2-3-4:5,2-3:5"
+   },
+   {
+    "tags": [
+     "exact_minshare"
+    ],
+    "x": [
+     4,
+     4,
+     4
+    ],
+    "model_total": 1142.8000000000002,
+    "model_minshare": 0.8,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I3p5",
+    "requests": "0-2-3-5:4,1-2-3-4:4,2-3:4"
+   }
+  ],
+  "model_fcfs_mean": 952.3333333333333,
+  "model_exact": 1167.8
+ },
+ "I4": {
+  "relay": 10,
+  "customers": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "routes": [
+   "0-2-3-5 (customer 0)",
+   "1-2-3-4 (customer 1)",
+   "1-2-3 (customer 2)",
+   "2-3-4 (customer 3)"
+  ],
+  "alone_model": [
+   434.5,
+   434.5,
+   480.5,
+   480.5
+  ],
+  "plans": [
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     5,
+     0,
+     0,
+     0
+    ],
+    "model_total": 434.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.25,
+    "submit_full": true,
+    "label": "I4p0",
+    "requests": "0-2-3-5:5,1-2-3-4:5,1-2-3:5,2-3-4:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     0,
+     5,
+     0,
+     0
+    ],
+    "model_total": 434.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.25,
+    "submit_full": true,
+    "label": "I4p1",
+    "requests": "1-2-3-4:5,0-2-3-5:5,1-2-3:5,2-3-4:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     0,
+     0,
+     5,
+     0
+    ],
+    "model_total": 480.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.25,
+    "submit_full": true,
+    "label": "I4p2",
+    "requests": "1-2-3:5,0-2-3-5:5,1-2-3-4:5,2-3-4:5"
+   },
+   {
+    "tags": [
+     "fcfs"
+    ],
+    "x": [
+     0,
+     0,
+     0,
+     5
+    ],
+    "model_total": 480.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0.25,
+    "submit_full": true,
+    "label": "I4p3",
+    "requests": "2-3-4:5,0-2-3-5:5,1-2-3-4:5,1-2-3:5"
+   },
+   {
+    "tags": [
+     "greedy"
+    ],
+    "x": [
+     0,
+     0,
+     5,
+     0
+    ],
+    "model_total": 480.5,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I4p4",
+    "requests": "1-2-3:5"
+   },
+   {
+    "tags": [
+     "lpround",
+     "exact_total"
+    ],
+    "x": [
+     0,
+     0,
+     3,
+     3
+    ],
+    "model_total": 576.5999999999999,
+    "model_minshare": 0.0,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I4p5",
+    "requests": "1-2-3:3,2-3-4:3"
+   },
+   {
+    "tags": [
+     "exact_minshare"
+    ],
+    "x": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "model_total": 558.2,
+    "model_minshare": 0.2,
+    "fcfs_weight": 0,
+    "submit_full": false,
+    "label": "I4p6",
+    "requests": "0-2-3-5:1,1-2-3-4:1,1-2-3:2,2-3-4:2"
+   }
+  ],
+  "model_fcfs_mean": 457.5,
+  "model_exact": 576.5999999999999
+ }
+}

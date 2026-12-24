@@ -583,3 +583,52 @@ STEP 2 PRE-SPECIFICATION written before any confirmation instance or replay epis
   protocol/Step2_Confirmation_PreSpecification_2026-12-24.md  sha256 95a9f09566c7d20c3da5ffc12e80253342694232dd8b11556f33d1a9a1a48cc0
   Part A: 3,600 new instances, base 20261231, criteria K1-K6. Part B: four hand-built instances replayed in the
   simulator, seeds 44 and 45, expectations RP1-RP5. My expectation for part A: all six criteria hold, 85%.
+
+2026-12-24 12:44 IST STEP 2, PART A: RESULT. step3/confirm_static.py, 3,600 new instances (base 20261231), step3/out/confirm_static.csv.
+  K1 HELD  relax and round feasible on 3,600 of 3,600.
+  K2 HELD  largest median gap over the 36 settings 1.34% (limit 2.0%; development 1.30%).
+  K3 HELD  worst single instance 9.15% (limit 12%; development 7.2%). Mean gap over all instances 0.44%.
+  K4 HELD  first come, first served: median gap 16.1% to 39.9% in the 20 settings that qualified (limit: at least 12%).
+  K5 HELD  plain greedy: largest median gap 11.24% (limit 12%; development 9.93%). Close to the limit.
+  K6 HELD  every optimum proven; slowest 0.73 s.
+  The planning-model result is CONFIRMED on unseen instances. My expectation (all six hold) held.
+  Read-out for the notes: in settings with equal weights the optimum is 19.8% to 50.0% above first come, first
+  served where memory is scarce (development: 20 to 49%); with unequal weights up to 66%.
+STEP 2, PART B launched: sim_check/replay_plans.py built 23 distinct plans over I1-I4 (sim_check/out_replay/plans.json);
+  46 episodes on seeds 44 and 45, sequence 1.0.0, running in the background with the two regression matrices.
+
+2026-12-24 12:44 IST STEP 3 OF THE SEQUENCE: SMALL STOCHASTIC, FINITE-WINDOW CLASSICAL TEST. Design and expectations BEFORE any code runs.
+  Question: when pair generation is a matter of chance and a request succeeds only if it gets its pairs inside the
+  window, how much can ANY state-aware controller (learned or not) gain over strong classical methods?
+  Model (planning model only, no simulator): a window of T = 5 slots. K = 3 or 4 customers on an 8-node graph
+  (small-world or random, mean degree 4), every node with R memories; a request with m memories books m at the
+  ends and 2m at relays, as before. In each slot a request with m memories on a route of h hops gets
+  Binomial(m, p_h) pairs. A request succeeds when it has collected its need (1 or 2 pairs) by the end of the
+  window. Each customer uses one of its two shortest routes (at most 3 hops) and 0 to 5 memories per slot.
+  Objective: expected number of successful requests. Everything is computed EXACTLY (no sampling).
+  Settings: chance level hard / medium / easy (a 5-memory, 3-hop request expects 0.5 / 2 / 8 pairs in the window:
+  p_3 = 0.02 / 0.08 / 0.32); hop ratio flat (1.288 : 1.106 : 1, from step 2) or steep (4 : 2 : 1, capped at 0.95);
+  R = 6 or 10; need 1 or 2. 24 settings x 30 instances, base seed 20261225.
+  Methods:
+   P0  first come, first served, 5 memories, shortest route, all or nothing, held for the window (mean over orders)
+   P1  chance-blind plan: maximise expected PAIRS (the mean-rate objective of step 3), held for the window
+   P2  probability-aware static plan: maximise expected SUCCESSES, held for the window (exact by enumeration)
+   P3  rolling re-plan: at every slot solve P2 for the requests still open and the slots left (classical, no learning)
+   P4  random multipath in the spirit of Mishra and Cheong (abstract read only): each request picks a route with
+       probability proportional to exp(-beta x hops), then first come, first served; best beta of 0, 0.5, 1, 2, 4
+   OPT exact dynamic programme over (slot, open needs): the best any controller could do in this model
+  GATE, fixed now. "Room for a learner" = in at least one setting the median of (OPT - best of P0..P4) / OPT is 5%
+  or more. Basis of the 5%: a 5-point difference in success rate needs about 900 requests per arm to show in a
+  simulator (two-sample proportions, 90% power, rates near 0.9); smaller differences cost more than this study
+  can pay. It is a detectability figure, not a figure from practice.
+  Expectations:
+   S1  P1 (chance-blind) is at least 10% below OPT at the median in the hard, steep settings. 70%.
+   S2  P2 (static, probability-aware) is within 5% of OPT at the median in all 8 hard settings, and more than 10%
+       below in at least one easy setting with R = 6. 65%.
+   S3  P3 (rolling re-plan) is within 1% of OPT at the median in every setting; worst instance within 5%. 70%.
+   S4  The gate is NOT passed. 85%.
+   S5  P4 is not above P2 at the median in any setting. 85%.
+  Checks built into the script: OPT at least every method on every instance; T = 1 gives OPT = P2; a Monte Carlo
+  replay of the OPT policy agrees with its computed value.
+  Limits known beforehand: slots and binomial draws are a simplification; in SeQUeNCe a booking is fixed for its
+  window, so P3 and OPT are not available there without changing the booking protocol; P2 is.

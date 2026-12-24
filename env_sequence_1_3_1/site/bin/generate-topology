@@ -1,8 +1,0 @@
-#!/bin/sh
-'''exec' "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/bin/python" "$0" "$@"
-' '''
-import sys
-from sequence.utils.config_generator_cli import app
-if __name__ == '__main__':
-    sys.argv[0] = sys.argv[0].removesuffix('.exe')
-    sys.exit(app())
