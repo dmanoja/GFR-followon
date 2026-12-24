@@ -978,3 +978,44 @@ GATE B VERSION 2 written and hashed; the first version is kept unchanged. No thr
      these settings, in which link pairs are created at a fidelity above the one requested." The conclusion holds
      for the stored grid; the reason that matters is that END-TO-END pairs are above the request, not link pairs.
      Rev 7 does not state a hop ceiling or the 0 of 50 (searched).
+
+2026-12-24 14:34 IST THE AUTHOR SAID: "yes, trace one Experiment B episode". This lifts the November ruling (no further thesis
+  simulation) for this one diagnostic episode only.
+  THE EPISODE, read from data/exp_abc.sh and the stored result file data/grid/er_20n_seed42/9-11/t2_1_memo10/
+  9-0-16-3-11__seed42.json: topology er_20n_seed42, route 9-0-16-3-11 (four hops), seed 42, coherence 1.0 s,
+  10 memories, raw fidelity 0.99, requested fidelity 0.85, default swap quality, one-second window. Stored
+  outcome on 19 September: 0 pairs accepted (cpu 2,509 s).
+  HOW: sim_check/trace_thesis_expB.py calls the thesis function surrogate.run_episode_on with exactly those
+  arguments. That function writes no file; nothing under data/ or src/ is written or changed, and the trace
+  output goes to followon/sim_check/out_trace_expB_*/ only. Two methods are wrapped at run time on their base
+  classes (the application's get_memory; the protocols' update_resource_manager); site-packages is not edited.
+  The same single episode is run on 1.0.0 (the thesis version) and on 1.3.1.
+  EXPECTATIONS, before the run:
+   X1  1.0.0 reproduces the stored outcome: 0 accepted (97%).
+   X2  1.0.0: the start node's application is handed at least one memory in state PURIFIED at fidelity 0.8603
+       and does not count it (75%). If so, this episode's zero was the application not counting purified
+       pairs, and the 19 September explanation ("it never fires") is wrong for it.
+   X3  1.0.0: between 1 and 10 such memories (60%), because an uncounted memory is not released and the thesis
+       runner has no application on the destination.
+   X4  1.3.1: at least one pair is accepted, at 0.8603 (70%).
+  What one episode cannot show: how many of the 50 would have been "rescued"; it shows the mechanism for one.
+  CORRECTION to my entry on the stored grid earlier today: my table dropped the 624 episodes that have no swap
+  value recorded (they ran at the default swap quality). The statement that every stored route at the 0.85
+  threshold is above the request covered only the episodes run at swap quality 0.98. Recounted below.
+
+2026-12-24 14:34 IST STORED GRID RECOUNTED (data/grid, 5,116 episodes; a missing swap value read as the default 0.95, a missing
+  threshold as 0.85). Episodes on routes whose end-to-end fidelity (0.99^hops x swap^(hops-1)) is below the
+  requested fidelity: 60, all on er_20n_seed42 pair 9-11, four hops at 0.8236 against 0.85: 50 at coherence
+  1.0 s and 10 at 0.1 s. These are exactly the 60 episodes of Experiment B. None of the 60 has a pair accepted.
+  The other 5,056 episodes are on routes at or above the request (the 90 swap-sweep episodes because their
+  threshold was 0.5), so the purification rule has nothing to act on in them. Whatever the trace shows, it
+  concerns Experiment B and no other stored result.
+  Experiment B trace launched on both versions (background).
+
+2026-12-24 14:35 IST EVENT TRACE, case H on 1.3.1 read (sim_check/out_trace_v131/trace_H_seed42.json; seed 42 only).
+  The start node's application was handed 140 memories, all in state PURIFIED at 0.9508, and counted all 140
+  (the regression count for this seed). The destination was handed 200 ENTANGLED at 0.9311 and 140 PURIFIED.
+  T1 HELD. The two versions therefore do the same thing up to the hand-over (purify end-to-end pairs from 0.9311
+  to 0.9508) and differ at the counting line: 1.0.0 drops a PURIFIED memory, 1.3.1 counts it. 1.0.0 handed
+  over 36 where 1.3.1 handed over 140, which fits the uncounted memories not being released on 1.0.0; that
+  last point is an inference from the numbers, not something the trace recorded.

@@ -1,0 +1,24 @@
+{
+ "label": "H",
+ "seed": 42,
+ "attenuation": 3.0,
+ "relay_memo": 50,
+ "responder_app": true,
+ "target_fidelity": 0.95,
+ "offset_same_pair": true,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/followon/env_sequence_1_3_1/site/sequence/__init__.py",
+ "sequence_version": "unknown",
+ "per_request": [
+  {
+   "identity": 1,
+   "route": "0-2-3",
+   "hops": 2,
+   "memo": 5,
+   "approved": true,
+   "accepted": 140,
+   "mean_fidelity": 0.9508064618572876,
+   "first_s": 0.00141961251
+  }
+ ],
+ "cpu_s": 802.8
+}
