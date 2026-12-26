@@ -1272,3 +1272,5 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
   a job starts and exit non-zero if any job fails.
 
 2026-12-26 13:03 IST NEW CHECKSUM LIST protocol/MANIFEST_sha256_2026-12-26.txt written (every tracked file except itself and this log's later lines; the log is hashed as it stood just before this entry). The list of 24 Dec is kept unchanged. Plain-language note: notes/Code_Review_2026-12-26.md. Thesis side: chair report section 164, thesis run log entry of 26 Dec.
+
+2026-12-26 13:20 IST GITHUB. On the author's word, this folder was pushed as a new private repository, dmanoja/GFR-followon (branch main, 16 commits, latest 0974f4b at the time of the push). Checked before the push: no PDF, no licensed export, no credential and no e-mail address among the tracked files; two open-source wheels and the raw OpenAlex / arXiv responses are tracked. env_sequence_1_3_1/site/ is ignored. The thesis repository dmanoja/GFR was brought level the same day (commit ae3d228: the k=4 support check of 20 December and the second reading order of 28 November). No run, no result changed.

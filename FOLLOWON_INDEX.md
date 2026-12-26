@@ -106,3 +106,5 @@ may be cited until the author has read the passage in the paper.
 6. The expert panel: chair's decision and ethics clearance.
 7. Citation checks listed in the literature notes (RELiQ's year; one author name; venues; one placeholder DOI;
    the 40 to 71% range attributed to Jain et al.).
+
+**Added 26 December 2026 (GitHub):** on the author's word ("push both to github, follow-on as a new private repository") this folder is now the private repository `dmanoja/GFR-followon` on GitHub (branch `main`). This supersedes the two earlier lines above that say the folder is "not in the GitHub repository" and "a local git repository with no remote"; open item 5 in the list above is settled. Not tracked there: `env_sequence_1_3_1/site/` (the unpacked simulator package), caches. The thesis repository `dmanoja/GFR` is separate and was brought level the same day (commit ae3d228).
