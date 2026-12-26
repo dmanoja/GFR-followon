@@ -1,5 +1,9 @@
 """Sequence step 1, diagnostic: what happens, event by event, behind the counts of regression cases H and J.
 Nothing in site-packages is edited; three methods are wrapped at run time to write down what they are given.
+KNOWN FAULT (found 24 Dec, confirmed in the review of 26 Dec 2026): the two purification wrappers attach to
+BBPSSW_BDS, and the class the simulator instantiates under its default formalism is BBPSSWCircuit. So the
+"purification" lists this script writes are ALWAYS EMPTY and must not be read as "no rounds". Only the
+application hand-over record is valid. Use trace_events2.py, which wraps the base class, for purification.
 usage: trace_events.py <label> <requests> <target fidelity> <seed> <out-subdir>"""
 import collections, json, sys
 from pathlib import Path

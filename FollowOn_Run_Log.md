@@ -1154,3 +1154,121 @@ ADDED CASE M (2-3:5, start application only, coherence 0.05 s; with B2 = case B 
    nothing at its default). Expectation "100 +- 3" CONTRADICTED: halving the coherence time raised the count
    from 50 / 49 to 89 / 91, not to 100. Identical across versions: HELD. So the count without a destination
    application rises as coherence falls, and "memories x window / coherence" is an upper figure, not the count.
+
+2026-12-26 12:25 IST CODE REVIEW OF THE FOLLOW-ON SCRIPTS (asked by the author: "review all the files for any technical glitches").
+  Three independent AI reviewers read the scripts in three groups (sim_check; step3 + step3_stochastic + business;
+  step4_dynamic + the literature search script). They were given the code and not my conclusions. Their scratch
+  work is outside the project. Findings below are those I then confirmed myself, unless marked "reviewer only".
+  THE MOST SERIOUS, confirmed at source and by an attribute read on both versions:
+   update_memory_params("raw_fidelity", 0.99) sets memory.raw_fidelity (the TRACKED fidelity that applications
+   compare and that result files report) and does NOT change memory.encoding["raw_fidelity"], which stays at the
+   default 0.85 and is what the BSM uses to build the actual two-qubit state (components/memory.py lines 116-118
+   and 240; components/bsm.py lines 489-492; identical in 1.0.0 and 1.3.1). After the two calls I read:
+   raw_fidelity 0.99, encoding["raw_fidelity"] 0.85, on both versions. The same call is in the thesis runner
+   (src/surrogate.py line 110). So in every episode, thesis and follow-on, fidelity is book-kept from 0.99 while
+   the simulated states are those of 0.85 links. Where no purification runs, the real state is never consulted
+   (swaps always succeed), so counts should not move; where purification runs, its success or failure is decided
+   by a circuit on the real states (purification/bbpssw_circuit.py), so those COUNTS depend on the defect, while
+   the reported 0.9508 / 0.8603 are bookkeeping.
+  TEST, expectations before the run. New option --fix-encoding in sim_check/route_capacity.py (off by default;
+  default behaviour unchanged). Cases A, E, H, J, seeds 42 and 43, both versions, into out_fidfix_v100/ and
+  out_fidfix_v131/.
+   Z1  A and E (no purification): counts identical to the runs without the option, both versions (90%).
+   Z2  1.3.1, H and J: more pairs than without the option (H 140 / 147; J 110 / 86): H 160-200, J 120-165 (65%).
+   Z3  1.0.0, H and J: still 0 counted (97%).
+
+2026-12-26 12:34 IST CODE REVIEW, the other confirmed findings (each re-checked by me unless marked "reviewer only").
+MECHANICAL CHECKS (mine): 30 Python scripts compile; 362 JSON files parse; no CSV has ragged rows; result files hold
+  3,600 / 720 / 160 / 30 rows; all 120 simulator outputs record the simulator copy of their folder; no run log has
+  a traceback; both test scripts pass. The manifest of 24 Dec lists 264 files and the folder now tracks more than
+  600, so a new dated manifest is written at the end of this pass.
+REPRODUCTION (reviewers): all rows of confirm_static.csv, headroom_static.csv and stoch_headroom.csv regenerate
+  bit for bit from the recorded seeds; U1 and U2 reproduce for 160 of 160 twenty-node instances and exact, U1, U2
+  and policy D for 30 of 30 mid-size instances. (Mine: U2 at 300 steps reproduces the stored value in 160 of 160.)
+A. CORRECTIONS TO WHAT I LOGGED ON 24 DECEMBER
+ A1 Step 3, chance-blind plan (P1). "Median gap up to 26.44%" depends on which of several plans with the same mean
+    number of pairs is taken; the code takes the first. 329 of 720 instances have such ties and in 242 the tied
+    plans differ in value. Largest setting median: 15.08% under the kindest tie-break, 27.29% under the harshest;
+    in the setting quoted (medium, steep, 6, need 1) 11.25% to 27.29%. THE FIGURE IS A RANGE, 15% TO 27%, NOT 26.44%.
+    S1 stays contradicted either way (hard steep settings 8.0-12.6%, 5.8-10.2%, 0.0%, 0.6%). The gate is decided by
+    the re-planner and is unaffected. Script: step3_stochastic/analyse_stoch.py ties.
+ A2 Step 4, the decomposition bound U2 was NOT CONVERGED at 300 subgradient steps. Any step count gives a valid
+    upper bound; more steps tighten it. At 1,500 steps (step4_dynamic/u2_convergence.py, all 160 instances) U2 is
+    lower by 0.92% at the median (0.04% to 5.73%). With the policy values of the original runs:
+       settings with a median gap of 5% or more: 11 of 16 at 300 steps, 10 of 16 at 1,500;
+       largest 10.69% -> 9.71%; smallest 0.62% -> 0.46%;
+       by arrival rate 0.5 / 1 / 2 / 4: 2.94 / 6.45 / 7.27 / 7.74% -> 2.16 / 5.25 / 6.28 / 6.80%.
+    The reading "NOT SETTLED" stands. The reviewer reports the bound still falling at 1,500 steps in 33 of 160, so
+    these are not converged values either and the count could fall further.
+ A3 Step 4b, 10 nodes. U2 above the exact optimum, median by arrival rate 1 / 2 / 4: 4.91 / 7.98 / 4.40% at 300
+    steps, 3.90 / 6.25 / 1.85% at 3,000 (mine); the reviewer gives 3.66 / 5.90 / 1.73% at 8,000. The largest stays
+    near 12.4%, and U2 is never below the exact optimum (smallest margin 0.31% at 3,000). So part of what I called
+    "looseness of the bound" on 24 Dec was unfinished optimisation, most of all at arrival rate 4, and my sentence
+    that looseness "grew to 4 to 8%" overstated it. Policy D against the exact optimum is unchanged
+    (0.09 / 0.53 / 0.77%, worst 3.13%), which is the figure the conclusion rests on.
+ A4 Step 4, "possible small downward bias of the chain simulator" (logged as unexplained). check_8router.py uses
+    seed 1 for all ten accept-all runs and seed 2 for all ten policy D runs (lines 21-22, read today), so the ten
+    z values share one random stream and are not independent. Reviewer only: with 60 to 150 fresh seeds the
+    simulator agrees with Erlang B and with exact evaluation (+0.003% +- 0.025%; +0.02 to +0.045% +- 0.03-0.04%),
+    and the batch-means standard error matches the spread across seeds. I have not repeated those runs. The
+    "bias" entry is withdrawn as a finding about the simulator; it was an artefact of my seed choice.
+ A5 Regression case C on 1.0.0 (two paths, same pair, no offset). "372 + 0" is a split between REQUEST LABELS, not
+    between routes. In C seed 43 the 372 pairs first arrive at 0.00434131251 s, which is the first arrival of route
+    0-6-7-4 in case D to the picosecond, and they are labelled 0-2-3-4. Reviewer only: in a short run every swap
+    was at nodes 6 and 7. So what delivers in case C is the SECOND route, credited to the first request. This
+    explains my "oddity" that the surviving request delivered 372 where alone it delivers 423 / 446: 372 / 390 is
+    what route 0-6-7-4 delivers. Counts are unchanged; the sentence "the second request delivers nothing" should
+    read "all pairs are credited to one request". Case K (473 / 495) remains unexplained.
+ A6 The word "exact" for the static optimum has two limits now written into step3/alloc_model.py: the route list
+    is cut to 8 per customer, and the solver's default relative gap is 1e-4. Reviewer only: at gap zero the 7,200
+    twenty-node optima differ by at most 2.3e-9; with the uncut route list the optimum is higher in 36 of 3,600
+    confirmation instances (mean +0.021%, largest +15.5%) and the setting medians are unchanged (1.34%, 11.24%).
+    In the timing table the 500-node "exact" values are within 0.01% and one 1,000-node row is a time-limited
+    incumbent (status 1), which analyse_step3.py already prints.
+B. SCRIPT FAULTS, FIXED TODAY (none changes a stored result)
+ B1 sim_check/read_regression.py listed cases A-J only: now also K, L, M, B2, and it refuses a file whose recorded
+    simulator copy does not match its folder.
+ B2 sim_check/trace_events.py: docstring now says its purification lists are always empty (wrong class wrapped).
+ B3 step3/check_reward_structure.py: docstring now says its "recursion" is a path enumeration and does not test
+    the Bellman-Ford claim (reviewer only: the true recursion gives 300 of 300 on the same cases).
+ B4 business/break_even.py printed the median headroom where its own inequality needs the mean. Two mean columns
+    added; original columns unchanged. Median headroom is zero in 14 of 18 settings and the mean is above zero in
+    9 of those; largest mean 1.22%, largest median 0.99%. The conclusion "headroom is small" stands.
+ B5 No saved analysis code existed for the figures of steps 2A, 3, 4 and 4b (they came from inline code). Added:
+    step3/analyse_confirm.py, step3_stochastic/analyse_stoch.py, step4_dynamic/analyse_dynamic.py. All figures
+    logged on 24 Dec reproduce from them (K1-K6; gate 0.0985% and 4.47%; 8.70%, 23.15%, 26.9%; 11 of 16; the
+    by-lambda medians; 160 of 160; 146; the 10-node medians).
+C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
+  sequence_version is "unknown" in every output (the package does not expose it in either copy; sequence_file
+  identifies the version); the tests of alloc_model score with the module's own bookkeeping (the reviewer's
+  independent enumeration on 358 small instances found no disagreement); best-of-five policies on one random
+  draw is slightly optimistic (reviewer: well under 0.3 points); the literature search script would cut a result
+  set above 600 (OpenAlex) or 300 (arXiv) records, which did not happen in the run of 22 Dec (reviewer), and the
+  code that made records_unique.csv is not in the folder.
+
+2026-12-26 13:02 IST THE HALF-APPLIED LINK FIDELITY: RESULT of the controlled check (sim_check/out_fidfix_v100/, out_fidfix_v131/;
+  16 episodes, all exit 0; same cases, seeds and settings as the regression runs, with --fix-encoding).
+  Pairs counted, seed 42 / seed 43, WITHOUT the option -> WITH it:
+     case                         1.0.0                        1.3.1
+     A  one hop                   553 / 566 -> 553 / 566       553 / 566 -> 553 / 566
+     E  two requests, 3 hops      407+414 / 418+423 -> same    407+414 / 418+423 -> same
+     H  2 hops, requested 0.95    0 / 0 -> 0 / 0               140 / 147 -> 189 / 212
+     J  4 hops, requested 0.85    0 / 0 -> 0 / 0               110 / 86  -> 168 / 169
+  Z1 HELD: without purification the counts are identical, 8 of 8 comparisons. The reported fidelities are also
+     identical (0.99; 0.8757), as expected, since they are bookkeeping from the tracked value.
+  Z2 direction HELD, ranges CONTRADICTED on the high side: H 189 / 212 (I wrote 160-200), J 168 / 169 (120-165).
+     With the real states made at the fidelity that is book-kept, purification delivers 35 to 44% more pairs in
+     case H and 53 to 97% more in case J.
+  Z3 HELD: 1.0.0 still counts nothing.
+  WHAT THIS MEANS
+   - Every purification count logged on 24 December (H, J, the three-arm tables, the Experiment B episode) was
+     produced with link states at 0.85 and fidelities book-kept from 0.99. The counts are those of that mixed
+     configuration. The mechanism finding (1.0.0 hands over purified pairs and does not count them; replacing
+     one method reproduces 1.3.1 exactly) does not depend on it.
+   - Results without purification do not move in these checks. That is evidence for the thesis's main results
+     only by analogy: the check ran on my 8-router script, not on the thesis runner or its networks.
+   - Fidelity in this simulator is a book-kept number in all these runs. It is not measured from the state.
+  Also fixed now that no run is in progress: run_jobs.py and run_regression.py delete an earlier result file before
+  a job starts and exit non-zero if any job fails.
+
+2026-12-26 13:03 IST NEW CHECKSUM LIST protocol/MANIFEST_sha256_2026-12-26.txt written (every tracked file except itself and this log's later lines; the log is hashed as it stood just before this entry). The list of 24 Dec is kept unchanged. Plain-language note: notes/Code_Review_2026-12-26.md. Thesis side: chair report section 164, thesis run log entry of 26 Dec.

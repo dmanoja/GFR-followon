@@ -20,11 +20,17 @@ for seed in (42, 43):
 
 def go(job):
     label, seed, cmd = job
+    stale = HERE / out / f"{label}_seed{seed}.json"      # review of 26 Dec 2026: a crashed job must not leave an
+    if stale.exists():                                   # earlier result behind for the readers to pick up
+        stale.unlink()
     with open(HERE / out / f"log_{label}_{seed}.txt", "w") as fh:
         rc = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT, env=env).returncode
     return label, seed, rc
 
+failed = 0
 with ThreadPoolExecutor(14) as ex:
     for label, seed, rc in ex.map(go, jobs):
+        failed += rc != 0
         print(label, seed, "exit", rc, flush=True)
-print("finished")
+print("finished;", failed, "of", len(jobs), "jobs failed")
+sys.exit(1 if failed else 0)

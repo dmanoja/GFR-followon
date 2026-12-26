@@ -21,6 +21,8 @@ may be cited until the author has read the passage in the paper.
 | The business strand: break-even rule, draft panel questions | `notes/Step7_Business_Strand_2026-12-22.md` |
 | The dated record of every run, with predictions written first and outcomes beside them | `FollowOn_Run_Log.md` |
 
+**State on 26 December 2026:** code review done; read `notes/Code_Review_2026-12-26.md` before the note of 24 December, which it corrects.
+
 **State on 24 December 2026, after the sequence of six steps:** no gate passed, no learner built; read `notes/Sequence_0_to_5_Results_2026-12-24.md` first. The table below is the state of 22 December and is kept as it was.
 
 ## The seven steps: state on 22 December 2026
@@ -38,6 +40,8 @@ may be cited until the author has read the passage in the paper.
 ## Every file
 
 ### Notes (plain language)
+
+**Added 26 December 2026:** `notes/Code_Review_2026-12-26.md`: review of all follow-on scripts by three AI reviewers, re-checked; the half-applied link-quality setting (also in the thesis runner; chair report section 164); five corrections to the note of 24 December; script faults fixed; new analysis scripts (`step3/analyse_confirm.py`, `step3_stochastic/analyse_stoch.py`, `step4_dynamic/analyse_dynamic.py`, `step4_dynamic/u2_convergence.py`); new checksum list `protocol/MANIFEST_sha256_2026-12-26.txt`.
 
 **Added 24 December 2026 (sequence of six steps):** `notes/Sequence_0_to_5_Results_2026-12-24.md`: what each of the six steps did and found, in plain words; the simulator-version comparison (1.0.0 against 1.3.1), the purified-pair finding and the one traced episode of the thesis's Experiment B; the replay of plans in the simulator; the gates; my own corrections; what is still open. Its last table lists every new file and folder of the day (`protocol/` manifest, provenance and gate documents; `env_sequence_1_3_1/`; `sim_check/out_reg_*`, `out_trace*`, `out_replay`; `step3/confirm_static.py`; `step3_stochastic/`; `step4_dynamic/`). The folder is now a local git repository with no remote.
 

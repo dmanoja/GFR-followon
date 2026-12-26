@@ -44,7 +44,7 @@ def write_topology(path, relay_memo, atten):
 
 
 def run(label, requests, relay_memo, atten, seed, responder_app=False, fidelity=0.85, offset_same_pair=True,
-        out="out_step2", coherence=0.1):
+        out="out_step2", coherence=0.1, fix_encoding=False):
     out_dir = HERE / out
     out_dir.mkdir(exist_ok=True)
     topo_path = out_dir / f"topo_{label}_seed{seed}.json"
@@ -63,6 +63,13 @@ def run(label, requests, relay_memo, atten, seed, responder_app=False, fidelity=
         ma = r.get_components_by_type("MemoryArray")[0]
         ma.update_memory_params("coherence_time", coherence)
         ma.update_memory_params("raw_fidelity", 0.99)
+        if fix_encoding:
+            # Review of 26 Dec 2026: update_memory_params sets memory.raw_fidelity (the tracked fidelity) but not
+            # the copy in memory.encoding, from which the BSM builds the actual two-qubit state (components/
+            # memory.py line 240, bsm.py lines 489-492, both versions). Off by default: the default is the
+            # configuration of every earlier run, in the thesis and here.
+            for m in ma.memories:
+                m.encoding["raw_fidelity"] = 0.99
     by_name = {r.name: r for r in routers}
     apps, launcher = {}, Launcher(routers)
     c0 = time.process_time()
@@ -90,7 +97,7 @@ def run(label, requests, relay_memo, atten, seed, responder_app=False, fidelity=
                             first_s=((min(rec["times"]) - cc.REQ_START) / 1e12) if rec["times"] else None))
     import sequence as _seq
     res = dict(label=label, seed=seed, attenuation=atten, relay_memo=relay_memo, responder_app=responder_app,
-               target_fidelity=fidelity, offset_same_pair=offset_same_pair, coherence_s=coherence,
+               target_fidelity=fidelity, offset_same_pair=offset_same_pair, coherence_s=coherence, fix_encoding=fix_encoding,
                sequence_file=str(_seq.__file__), sequence_version=str(getattr(_seq, "__version__", "not exposed")),
                per_request=sorted(per, key=lambda r: r["identity"]), cpu_s=round(time.process_time() - c0, 1))
     (out_dir / f"{label}_seed{seed}.json").write_text(json.dumps(res, indent=1))
@@ -109,10 +116,11 @@ if __name__ == "__main__":
     ap.add_argument("--no-offset", action="store_true")
     ap.add_argument("--out", default="out_step2")
     ap.add_argument("--coherence", type=float, default=0.1)
+    ap.add_argument("--fix-encoding", action="store_true")
     a = ap.parse_args()
     reqs = []
     for item in a.requests.split(","):
         route, memo = item.split(":")
         reqs.append(([int(x) for x in route.split("-")], int(memo)))
-    r = run(a.label, reqs, a.relay, a.atten, a.seed, a.responder_app, a.fidelity, not a.no_offset, a.out, a.coherence)
+    r = run(a.label, reqs, a.relay, a.atten, a.seed, a.responder_app, a.fidelity, not a.no_offset, a.out, a.coherence, a.fix_encoding)
     print(json.dumps({k: r[k] for k in ("label", "seed", "per_request", "cpu_s")}))

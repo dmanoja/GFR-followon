@@ -7,6 +7,13 @@ Model (matches what SeQUeNCe 1.0.0 does at booking; see FollowOn_Run_Log.md, sim
   - a route of h hops delivers RATE[h] pairs per second per memory.
 Decision: whole numbers of memories per (customer, route).
 No learning anywhere in this file.
+Two limits on the word "exact" (review of 26 Dec 2026):
+  - each customer's candidate list is cut to its MAX_ROUTES = 8 best routes, so the optimum is over that list;
+  - the integer programs run at the solver's default relative gap (HiGHS, 1e-4) unless rel_gap is passed, so a
+    status-0 "optimum" is proven to within 0.01%. The reviewer re-solved the 7,200 twenty-node instances at gap
+    zero and reports a largest difference of 2.3e-9; at 500 nodes the difference is about 7e-5 relative.
+  - solve_maxmin returns the solver's bound variable as "minshare", which can exceed the plan's own smallest
+    share by up to about 1e-6.
 """
 import json, time
 from pathlib import Path

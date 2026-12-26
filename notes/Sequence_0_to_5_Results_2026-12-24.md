@@ -1,5 +1,9 @@
 # The sequence of six steps: what was done and what came out
 
+> **Read with `notes/Code_Review_2026-12-26.md`.** A code review on 26 December corrected five statements in this
+> note (the 26.44% figure, the 20-node and 10-node bound figures, the case C wording) and found that the purification
+> counts in step 1 were produced with link states at 0.85. The text below is left as written on 24 December.
+
 Written 24 December 2026. Follow-on study, **outside the dissertation**. Everything here was produced by an AI
 assistant; no other person has checked the scripts. Every figure below is read from `FollowOn_Run_Log.md` or from
 the output file named beside it. The log also holds what I expected before each run and whether it held.

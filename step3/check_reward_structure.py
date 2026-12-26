@@ -6,6 +6,10 @@ with a fidelity floor that depends on the hop count h only. It is not a sum over
 with P whenever alpha, gamma, c_kgr, c_lat >= 0. So the best route is, for some h, the route of exactly h hops with
 the largest P, and that is found exactly by a hop-layered shortest-path recursion (Bellman-Ford on -log p).
 This script checks the claim against full enumeration on random graphs. Parameters are arbitrary positive numbers.
+CORRECTION (review of 26 Dec 2026): the "recursion" below keys its state on (node, set of visited nodes), which is
+itself an enumeration of simple paths. Its agreement with full enumeration therefore does NOT test a Bellman-Ford
+recursion over walks, which is what the paragraph above describes. The reviewer ran the plain node-only recursion
+on the same 300 cases and reports 300 of 300 equal; that run is not in this folder and I have not repeated it.
 """
 import math
 import networkx as nx

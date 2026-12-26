@@ -14,6 +14,12 @@ could break even, for a perfect learner (captures all the headroom) and a learne
 It also prints what the plain first-come-first-served booking loses against the best plan, which is the gain a
 classical planner already offers.
 Revenue and cost are left as inputs for the reader: none is known to this study.
+
+CORRECTION (review of 26 Dec 2026): the inequality above scales with the MEAN headroom over the instances a
+provider meets, and the first version of this table printed the MEDIAN only, which is zero in most settings even
+where some instances have room. The mean is now printed beside it in two added columns; the original columns are
+unchanged. The file read is the development set (headroom_static.csv), and "best rule" is the best of three rules
+taken instance by instance.
 """
 import csv, statistics, sys
 from pathlib import Path
@@ -36,11 +42,14 @@ if __name__ == "__main__":
         w = csv.writer(f)
         w.writerow(["network", "node_memories", "customers", "median_headroom_over_best_classical",
                     "max_cost_to_revenue_perfect_learner", "max_cost_to_revenue_half_capture",
-                    "median_loss_of_first_come_first_served", "gain_of_optimum_over_first_come_first_served"])
+                    "median_loss_of_first_come_first_served", "gain_of_optimum_over_first_come_first_served",
+                    "mean_headroom_over_best_classical", "mean_loss_of_first_come_first_served"])
         for key in sorted(cells):
             h = statistics.median(a for a, _ in cells[key])
             n = statistics.median(b for _, b in cells[key])
-            w.writerow([*key, round(h, 4), round(h, 4), round(h / 2, 4), round(n, 4), round(1 / (1 - n) - 1, 4)])
+            w.writerow([*key, round(h, 4), round(h, 4), round(h / 2, 4), round(n, 4), round(1 / (1 - n) - 1, 4),
+                        round(statistics.mean(a for a, _ in cells[key]), 4),
+                        round(statistics.mean(b for _, b in cells[key]), 4)])
             print(key, "headroom over best classical", round(h, 4), "| first come first served loses", round(n, 4),
                   "| optimum gains", round(1 / (1 - n) - 1, 4))
     print("wrote", out)

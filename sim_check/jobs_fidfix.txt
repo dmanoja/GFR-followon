@@ -1,0 +1,4 @@
+A 2-3:5 50 --responder-app --fix-encoding
+E 0-2-3-4:5,1-2-3-5:5 20 --responder-app --fix-encoding
+H 0-2-3:5 50 --responder-app --fidelity 0.95 --fix-encoding
+J 6-0-2-3-4:5 50 --responder-app --fix-encoding
