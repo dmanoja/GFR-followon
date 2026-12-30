@@ -1470,3 +1470,14 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
 2026-12-30 13:51 IST COMMIT AND PUSH on the author's word ("yes, commit and push to the follow-on repository"): the sampler
   final-draws script, its 40 result files, logs and summary, the index and this log, to the private repository
   dmanoja/GFR-followon.
+
+2026-12-30 14:50 IST THESIS-SIDE RE-ANALYSIS kept here (not follow-on science): Experiment 3 under fixed hash seeds.
+  Commands, from GFR_Implementation/src, for h in 0 1 2:
+    PYTHONHASHSEED=$h ../.venv/bin/python tournament.py --pool ../data/grid/er_20n_seed42/9-11/t2_0.1_memo10_swap0.98 --out ../followon/sim_check/out_hashseed/tournament_er_hash$h.csv
+    PYTHONHASHSEED=$h ../.venv/bin/python tournament.py --pool ../data/grid/ws_20n_seed42/5-8/t2_0.1_memo10_swap0.98 --out ../followon/sim_check/out_hashseed/tournament_ws_hash$h.csv
+  then .venv/bin/python followon/sim_check/tournament_hashseed_check.py > followon/sim_check/out_hashseed/compare.txt
+  Prediction and result are in the thesis run log (same date); write-up in chair report section 171.3. NOT committed.
+
+2026-12-30 15:05 IST COMMIT AND PUSH on the author's word ("yes, add both to the chair note, commit and push"): the Experiment 3
+  hash-seed comparison script, its six re-run files, logs and compare.txt, the index and this log, to the private
+  repository dmanoja/GFR-followon.
