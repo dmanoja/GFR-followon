@@ -1,0 +1,93 @@
+18 trainings; workers 9
+  k=5 seed=1 final 0.2147297289 training best 0.2147297289 near 7 34s
+  k=5 seed=2 final 0.2147297289 training best 0.2147297289 near 6 34s
+  k=5 seed=3 final 0.2147297289 training best 0.2147297289 near 7 33s
+  k=5 seed=4 final 0.2147297289 training best 0.2147297289 near 6 34s
+  k=5 seed=5 final 0.2147297289 training best 0.2147297289 near 7 33s
+  k=5 seed=6 final 0.2147297289 training best 0.2147297289 near 6 33s
+  k=5 seed=7 final 0.2147297289 training best 0.2147297289 near 7 34s
+  k=5 seed=8 final 0.2147297289 training best 0.2147297289 near 7 33s
+  k=5 seed=9 final 0.2147297289 training best 0.2147297289 near 6 33s
+  k=6 seed=1 final 0.1935401907 training best 0.2139517226 near 14 41s
+  k=6 seed=2 final 0.2139517226 training best 0.2139517226 near 1 42s
+  k=6 seed=3 final 0.1945015660 training best 0.2139517226 near 14 42s
+  k=6 seed=4 final 0.1983915973 training best 0.2139517226 near 7 42s
+  k=6 seed=5 final 0.1983915973 training best 0.2139517226 near 9 42s
+  k=6 seed=6 final 0.2012428760 training best 0.2139517226 near 4 42s
+  k=6 seed=7 final 0.1983915973 training best 0.2139517226 near 7 42s
+  k=6 seed=8 final 0.1985850407 training best 0.2139517226 near 6 42s
+  k=6 seed=9 final 0.1985850407 training best 0.2139517226 near 7 42s
+
+k = 3  reference 0.2022816286 (certified optimum)  runs 10
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2022816286 0.2022816286   0.2022816286      yes       743     2          776  16
+     1   0.2022816286 0.2022816286   0.2022816286      yes       648     2          837  19
+     2   0.2022816286 0.2022816286   0.2022816286      yes       600     2          897  19
+     3   0.2022816286 0.2022816286   0.2022816286      yes       738     2          744  19
+     4   0.2022816286 0.2022816286   0.2022816286      yes       631     2          857  19
+     5   0.2022816286 0.2022816286   0.2022816286      yes       730     2          778  19
+     6   0.2022816286 0.2022816286   0.2022816286      yes       683     2          720  19
+     7   0.2022816286 0.2022816286   0.2022816286      yes       733     2          771  19
+     8   0.2022816286 0.2022816286   0.2022816286      yes       725     2          766  19
+     9   0.2022816286 0.2022816286   0.2022816286      yes       691     2          840  19
+  final-only hits 10/10   training-best hits 10/10   larger-of-two equal to stored 10/10   mean final 0.2022816286   mean near 2.0
+  REINFORCE row   final draws at epsilon 0.0: 2/10   Fisher exact two-sided p = 0.0007
+  REINFORCE row   final draws at epsilon 0.1: 5/10   Fisher exact two-sided p = 0.0325
+  REINFORCE batch final draws at epsilon 0.0: 3/10   Fisher exact two-sided p = 0.0031
+  REINFORCE batch final draws at epsilon 0.1: 4/10   Fisher exact two-sided p = 0.0108
+
+k = 4  reference 0.2100616913 (certified optimum)  runs 10
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2100616913 0.2100616913   0.2100616913      yes      2655     5          194  21
+     1   0.2100616913 0.2100616913   0.2100616913      yes      2460     5          227  26
+     2   0.2100616913 0.2100616913   0.2100616913      yes      2570     5          210  26
+     3   0.2100616913 0.2100616913   0.2100616913      yes      2634     5          212  26
+     4   0.2100616913 0.2100616913   0.2100616913      yes      2549     5          203  26
+     5   0.2100616913 0.2100616913   0.2100616913      yes      2582     5          209  26
+     6   0.2100616913 0.2100616913   0.2100616913      yes      2567     5          160  26
+     7   0.2100616913 0.2100616913   0.2100616913      yes      2682     5          211  26
+     8   0.2100616913 0.2100616913   0.2100616913      yes      2610     5          197  26
+     9   0.2100616913 0.2100616913   0.2100616913      yes      2539     5          218  26
+  final-only hits 10/10   training-best hits 10/10   larger-of-two equal to stored 10/10   mean final 0.2100616913   mean near 5.0
+  REINFORCE row   final draws at epsilon 0.0: 5/10   Fisher exact two-sided p = 0.0325
+  REINFORCE row   final draws at epsilon 0.1: 6/10   Fisher exact two-sided p = 0.0867
+  REINFORCE batch final draws at epsilon 0.0: 4/10   Fisher exact two-sided p = 0.0108
+  REINFORCE batch final draws at epsilon 0.1: 5/10   Fisher exact two-sided p = 0.0325
+
+k = 5  reference 0.2147297289 (best on record)  runs 10
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2147297289 0.2147297289   0.2147297289      yes      3989     6            7  27
+     1   0.2147297289 0.2147297289   0.2147297289      yes      3967     7           12  34
+     2   0.2147297289 0.2147297289   0.2147297289      yes      3983     6            6  34
+     3   0.2147297289 0.2147297289   0.2147297289      yes      3978     7           11  33
+     4   0.2147297289 0.2147297289   0.2147297289      yes      3968     6           12  34
+     5   0.2147297289 0.2147297289   0.2147297289      yes      3988     7            7  33
+     6   0.2147297289 0.2147297289   0.2147297289      yes      3990     6            8  33
+     7   0.2147297289 0.2147297289   0.2147297289      yes      3948     7           13  34
+     8   0.2147297289 0.2147297289   0.2147297289      yes      3964     7            8  33
+     9   0.2147297289 0.2147297289   0.2147297289      yes      3941     6           14  33
+  final-only hits 10/10   training-best hits 10/10   larger-of-two equal to stored 10/10   mean final 0.2147297289   mean near 6.5
+  REINFORCE row   final draws at epsilon 0.0: 4/10   Fisher exact two-sided p = 0.0108
+  REINFORCE row   final draws at epsilon 0.1: 4/10   Fisher exact two-sided p = 0.0108
+  REINFORCE batch final draws at epsilon 0.0: 0/10   Fisher exact two-sided p = 0.0000
+  REINFORCE batch final draws at epsilon 0.1: 1/10   Fisher exact two-sided p = 0.0001
+
+k = 6  reference 0.2139517226 (best on record)  runs 10
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2025911380 0.2139517226   0.2139517226      yes      4095     5            0  32
+     1   0.1935401907 0.2139517226   0.2139517226      yes      4096    14            0  41
+     2   0.2139517226 0.2139517226   0.2139517226      yes      4095     1            1  42
+     3   0.1945015660 0.2139517226   0.2139517226      yes      4095    14            0  42
+     4   0.1983915973 0.2139517226   0.2139517226      yes      4093     7            0  42
+     5   0.1983915973 0.2139517226   0.2139517226      yes      4096     9            0  42
+     6   0.2012428760 0.2139517226   0.2139517226      yes      4094     4            0  42
+     7   0.1983915973 0.2139517226   0.2139517226      yes      4095     7            0  42
+     8   0.1985850407 0.2139517226   0.2139517226      yes      4092     6            0  42
+     9   0.1985850407 0.2139517226   0.2139517226      yes      4095     7            0  42
+  final-only hits 1/10   training-best hits 10/10   larger-of-two equal to stored 10/10   mean final 0.1998172367   mean near 7.4
+  REINFORCE row   final draws at epsilon 0.0: 8/10   Fisher exact two-sided p = 0.0055
+  REINFORCE row   final draws at epsilon 0.1: 8/10   Fisher exact two-sided p = 0.0055
+  REINFORCE batch final draws at epsilon 0.0: 9/10   Fisher exact two-sided p = 0.0011
+  REINFORCE batch final draws at epsilon 0.1: 9/10   Fisher exact two-sided p = 0.0011
+
+GATE (larger of two equals the stored value, every run so far): PASS   runs 40

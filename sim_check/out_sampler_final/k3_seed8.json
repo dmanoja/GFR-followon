@@ -1,0 +1,30 @@
+{
+ "k": 3,
+ "seed": 8,
+ "routes": 140,
+ "final": 0.2022816286349308,
+ "final_set": "0-13-19-12+0-14-4-12+0-8-15-12",
+ "draws_on_final_best": 766,
+ "train_best": 0.2022816286349308,
+ "larger_of_two": 0.2022816286349308,
+ "distinct_final": 725,
+ "near_final": 2,
+ "near_reference": 2,
+ "draws_at_reference": 766,
+ "iters": 12000,
+ "batch": 64,
+ "samples": 4096,
+ "lam": 100.0,
+ "torch_threads": 1,
+ "seconds": 18.8,
+ "torch": "2.13.0",
+ "python": "3.12.14",
+ "thesis_commit": "42ce4003f46817449451be4dd064dbef64b15cbc",
+ "sha256": {
+  "enumfree.py": "22d87c4e302d3f15e1735620dc5e0b10452c2a6efed26b52bfc8f1aa1da71e2b",
+  "portfolio_gfn.py": "6442975200f7f34c8e0d252c304d79b541f8d9b24da6fc8820d1b41b2997460a",
+  "tournament.py": "2a0209b19a4b7985c2f5ad4c10cbe6c995e840c00a6895265c30c578dc177b89",
+  "failover.py": "34aadfcb641ff13f579bf43d8510093e338e7d9dd0dc2d1af043f9fcac6d2b1c"
+ },
+ "script_sha256": "2fc5ad662e6eac1dfd366696fe718e0c36e42a2eef7e7b04020e75ab81996918"
+}

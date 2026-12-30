@@ -25,6 +25,8 @@ may be cited until the author has read the passage in the paper.
 
 **Added 30 December 2026 (solver evidence for the thesis record; chair report section 169.3):** `sim_check/lp_reference_check.py`, `sim_check/out_lp/`: the two Experiment 3 reference values and the three weighted-share values, each solved by two methods and proved by a matching dual bound. Stored tables only.
 
+**Added 30 December 2026 (supplementary run for the thesis record, after submission; chair report section 170):** `sim_check/sampler_final_only.py`, `sim_check/out_sampler_final/`: the thesis portfolio sampler trained again (40 runs, thesis code imported unchanged) and scored on its final draws alone, beside REINFORCE scored the same way. Protocol, predictions and outcomes are in `FollowOn_Run_Log.md`.
+
 **State on 26 December 2026:** code review done; read `notes/Code_Review_2026-12-26.md` before the note of 24 December, which it corrects.
 
 **State on 24 December 2026, after the sequence of six steps:** no gate passed, no learner built; read `notes/Sequence_0_to_5_Results_2026-12-24.md` first. The table below is the state of 22 December and is kept as it was.

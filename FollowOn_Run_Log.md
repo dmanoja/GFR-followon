@@ -1408,3 +1408,65 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
 
 2026-12-30 13:30 IST COMMIT AND PUSH on the author's word ("yes, commit and push to the follow-on repository"): the solver-evidence
   script, its output, the index and this log, to the private repository dmanoja/GFR-followon.
+
+2026-12-30 13:45 IST SAMPLER FINAL-DRAWS-ONLY RUN: PROTOCOL AND PREDICTIONS, written before any run.
+  AUTHORITY. The author lifted the no-training ruling for this run on 30 Dec ("yes, run the 40 sampler trainings").
+  QUESTION. Scored on its final 4,096 draws alone, does the portfolio sampler still find the reference value, and how
+    does that compare with REINFORCE scored the same way?
+  FOUND IN THE RECORD FIRST (I had told the author these scores were never stored; that was wrong at the level of
+    totals). Before the scoring change of 25 Oct the sampler WAS scored on final draws only, and those files are kept:
+    data/enumfree_dense_postfix.csv (25 Oct 15:17) and exp_enumfree_postfix.log: 3 routes 10/10, mean = best =
+    0.2022816286349308; 4 routes 10/10, mean = best = 0.21006169127473584; 5 routes mean = best = 0.21472972885861888;
+    6 routes mean 0.1998172366722631, best 0.21395172259463835. With training credit (enumfree_dense_symmetric.csv,
+    25 Oct 18:40) mean = best at all four sizes. Thesis run log, entry of 25 Oct: "the GFlowNet reported only the best
+    of its final samples". Those files predate the repository (first commit 28 Nov), so they carry no code identity
+    and no per-seed values; where mean = best exactly, every seed is implied equal.
+  DESIGN. Thesis code unchanged and not edited: enumfree.train_tracking_best then portfolio_gfn.sample_portfolios,
+    called in the order enumfree.run_gfn calls them (same random stream). Table er_20n_seed55_deg8/0-12/
+    t2_0.1_memo10_swap0.98, 140 routes, lam 100; 12,000 iterations x batch 64; 4,096 final draws at epsilon 0; seeds
+    0-9; k = 3, 4, 5, 6; one torch thread a run (as the REINFORCE re-run). Script sim_check/sampler_final_only.py;
+    one JSON a run in sim_check/out_sampler_final/. Three scores kept apart: final (PRIMARY), training best
+    (diagnostic), larger of the two (reproduction check only).
+  ORDER AND GATE. (1) seed 0 at each k (pilots; they count). (2) seeds 1-9 at k = 3, 4. (3) GATE: every run's larger-
+    of-two score must equal the stored value of enumfree_dense_symmetric.csv to 1e-12. If any differs: stop, report,
+    change nothing. (4) seeds 1-9 at k = 5, 6; the same check applies there (stored mean = best, so each seed is
+    implied). No run is replaced or dropped.
+  COMPARISON, FIXED NOW. REINFORCE figures are those already stored (data/reinforce_evalprotocol_2026-12-26.csv):
+    primary = row-wise exploration, final draws at epsilon 0.0 (hits 2, 5, 4, 8 of 10); also shown = batch exploration
+    at 0.0 (3, 4, 0, 9) and both at 0.1. Hit = final score within 1e-9 of the reference. Fisher exact test, two-sided,
+    one per k, never pooled; not a paired test (a seed sets each method's own random start, the table is shared).
+    k = 3, 4 are the result (certified optimum); k = 5, 6 are descriptive (reference = best value on record).
+  PREDICTIONS.
+    R1 every one of the 40 larger-of-two scores equals the stored value for its k (gate passes).
+    R2 mean count of near-optimal portfolios among final draws: 2.0, 5.0, 6.5, 7.4 (stored log).
+    F1 final-only hits: 10 of 10 at k = 3; 10 of 10 at k = 4; 10 of 10 at k = 5; between 1 and 4 of 10 at k = 6, with
+       mean final score 0.1998 there (the 25 Oct final-only file).
+    F2 final-only is below the larger-of-two score only at k = 6.
+    C1 against REINFORCE on final draws (row-wise, 0.0): sampler ahead at k = 3, 4 and 5; REINFORCE ahead at k = 6.
+    WHAT WOULD CONTRADICT ME: any gate failure (the stored results do not reproduce under today's code); final-only
+    below 10 of 10 at k = 3 or 4 (then the 25 Oct file was not final-only scoring, or the code has moved).
+    IF C1 HOLDS, the correction drafted for the chair ("difference not established") is true only of the scoring that
+    credits both methods with training; on final draws the sampler would be ahead at three and four routes.
+  COST. Not known for the sampler; the pilots measure it. Only basis so far: REINFORCE at 62.5 s a training.
+
+2026-12-30 13:50 IST SAMPLER FINAL-DRAWS-ONLY RUN: RESULT (sim_check/out_sampler_final/, 40 JSON, four logs, summary.csv; thesis
+  commit 42ce400; no run failed, none replaced). Pilots 13:45-13:46, k=3,4 13:46-13:47, gate, k=5,6 13:47-13:48.
+  R1 HELD: larger-of-two score equals the stored value in 40 of 40 runs (gate PASS at 20, and at 40).
+  R2 HELD: mean near-optimal among final draws 2.0, 5.0, 6.5, 7.4.
+  F1 HELD: final-only hits 10, 10, 10 of 10 at k = 3, 4, 5; 1 of 10 at k = 6 (seed 2), mean final score
+     0.1998172366722631 there, equal to the 25 Oct final-only file to the last digit.
+  F2 HELD: final below larger-of-two only at k = 6 (nine of ten runs).
+  C1 HELD: against REINFORCE final draws, row-wise, epsilon 0.0 (2, 5, 4, 8 of 10): Fisher two-sided p = 0.0007,
+     0.033, 0.011, 0.0055; the sampler ahead at 3, 4, 5 and REINFORCE ahead at 6. Against the stored REINFORCE
+     (batch, 0.1: 4, 5, 1, 9): p = 0.011, 0.033, 0.0001, 0.0011, same directions.
+  NOT PREDICTED, SEEN: share of the 4,096 final draws that land on the reference set falls fast with size: mean 799,
+     204, 9.8 and 0.1 draws at k = 3, 4, 5, 6. The trained sampler keeps most of its draws elsewhere.
+  COST, MEASURED: 18.6, 25.5, 32.8, 40.6 s a training at k = 3, 4, 5, 6 (one thread); 1,175 CPU-s in all; about three
+     minutes of wall time. My only prior basis (REINFORCE 62.5 s) was about twice too high.
+  WHAT IT MEANS. The manuscript's "ten of ten against four and five" is, in numbers, a final-draws comparison on both
+     sides: the sampler's ten and ten do not depend on the training credit at three and four routes. My statement of
+     26 Dec that the like-for-like figures are "seven and seven" described one of two consistent scoring rules only.
+
+2026-12-30 13:51 IST COMMIT AND PUSH on the author's word ("yes, commit and push to the follow-on repository"): the sampler
+  final-draws script, its 40 result files, logs and summary, the index and this log, to the private repository
+  dmanoja/GFR-followon.

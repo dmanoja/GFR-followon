@@ -1,0 +1,27 @@
+4 trainings; workers 4
+  k=3 seed=0 final 0.2022816286 training best 0.2022816286 near 2 16s
+  k=4 seed=0 final 0.2100616913 training best 0.2100616913 near 5 21s
+  k=5 seed=0 final 0.2147297289 training best 0.2147297289 near 6 27s
+  k=6 seed=0 final 0.2025911380 training best 0.2139517226 near 5 32s
+
+k = 3  reference 0.2022816286 (certified optimum)  runs 1
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2022816286 0.2022816286   0.2022816286      yes       743     2          776  16
+  final-only hits 1/1   training-best hits 1/1   larger-of-two equal to stored 1/1   mean final 0.2022816286   mean near 2.0
+
+k = 4  reference 0.2100616913 (certified optimum)  runs 1
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2100616913 0.2100616913   0.2100616913      yes      2655     5          194  21
+  final-only hits 1/1   training-best hits 1/1   larger-of-two equal to stored 1/1   mean final 0.2100616913   mean near 5.0
+
+k = 5  reference 0.2147297289 (best on record)  runs 1
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2147297289 0.2147297289   0.2147297289      yes      3989     6            7  27
+  final-only hits 1/1   training-best hits 1/1   larger-of-two equal to stored 1/1   mean final 0.2147297289   mean near 6.0
+
+k = 6  reference 0.2139517226 (best on record)  runs 1
+  seed   final        training best  larger of two  = stored?  distinct  near  draws at ref  s
+     0   0.2025911380 0.2139517226   0.2139517226      yes      4095     5            0  32
+  final-only hits 0/1   training-best hits 1/1   larger-of-two equal to stored 1/1   mean final 0.2025911380   mean near 5.0
+
+GATE (larger of two equals the stored value, every run so far): PASS   runs 4
