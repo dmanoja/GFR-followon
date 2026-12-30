@@ -1389,3 +1389,22 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
 2026-12-30 11:27 IST COMMIT AND PUSH on the author's word ("yes, commit and push to the follow-on repository"): calibration check
   (26 Dec) and state-fidelity check (30 Dec), with their outputs, the index and this log, to the private repository
   dmanoja/GFR-followon.
+
+2026-12-30 13:21 IST SOLVER EVIDENCE FOR THE THESIS RECORD (no simulation; stored tables only). An outside register lists the
+  Experiment 3 and weighted-share solver checks as archived in commit 46fd575. They are not: both were run inline on
+  30 Dec and only their results were written down (chair report 167.5, 168.1). Script sim_check/lp_reference_check.py
+  now repeats them and keeps the commands, versions, statuses, residuals and an optimality certificate that does not
+  rest on the solver's own success flag (a dual-feasible point whose bound equals the primal value).
+  PREDICTION (before the run): P1 Experiment 3 values 0.199064426 and 0.291902980 by both methods; P2 weighted values
+  0.221534, 0.210815, 0.217842; P3 primal value and dual bound agree to 1e-8 in every program; P4 no whole-percent
+  cell of the 100 changes.
+
+2026-12-30 13:22 IST SOLVER EVIDENCE: RESULT (sim_check/out_lp/lp_reference_check.json and log.txt). P1 HELD: 0.199064426 and
+  0.291902980 by dual simplex and by interior point, status 0. P2 HELD: 0.221533987, 0.210814601, 0.217841754.
+  P3 HELD: dual bound minus primal value at most 1.7e-16 in all ten solutions; largest constraint violation 2.8e-17.
+  P4 HELD: 0 of 100 cells change as a whole percentage (7 in the third decimal, all on the random graph).
+  The best sets of three and four routes are pairwise link-disjoint, so their values also follow from the closed form.
+  Versions and file digests are in the JSON. Not committed (no word from the author yet).
+
+2026-12-30 13:30 IST COMMIT AND PUSH on the author's word ("yes, commit and push to the follow-on repository"): the solver-evidence
+  script, its output, the index and this log, to the private repository dmanoja/GFR-followon.

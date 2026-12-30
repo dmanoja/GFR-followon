@@ -1,0 +1,227 @@
+{
+ "made_by": "followon/sim_check/lp_reference_check.py",
+ "thesis_repository_commit": "42ce4003f46817449451be4dd064dbef64b15cbc",
+ "python": "3.12.14",
+ "numpy": "2.5.1",
+ "scipy": "1.18.0",
+ "thesis_file_sha256": {
+  "tournament.py": "2a0209b19a4b7985c2f5ad4c10cbe6c995e840c00a6895265c30c578dc177b89",
+  "analysis_m3_weighted_support.py": "07feca7e1afbbbb45bc494f2b716b37f98f1832fbd3d152b253512fda589d3d8"
+ },
+ "experiment3": [
+  {
+   "condition": "er_20n_seed42/9-11/t2_0.1_memo10_swap0.98",
+   "result_file": "tournament_er.csv",
+   "result_file_sha256": "83395703824b0378c5916ba70ffc3c5817a0d474d2d94285f7b3810c85f2e526",
+   "solutions": [
+    {
+     "method": "highs-ds",
+     "status": 0,
+     "success": true,
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "objective": 0.1990644257938186,
+     "worst_case_value_of_the_shares": 0.1990644257938186,
+     "largest_constraint_violation": 0.0,
+     "shares_sum": 1.0,
+     "routes_with_a_share": 3,
+     "dual_bound": 0.1990644257938186,
+     "gap_dual_minus_primal": 0.0,
+     "routes": 45,
+     "links": 35
+    },
+    {
+     "method": "highs-ipm",
+     "status": 0,
+     "success": true,
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "objective": 0.19906442579381858,
+     "worst_case_value_of_the_shares": 0.19906442579381856,
+     "largest_constraint_violation": 1.3877787807814457e-17,
+     "shares_sum": 0.9999999999999999,
+     "routes_with_a_share": 3,
+     "dual_bound": 0.19906442579381864,
+     "gap_dual_minus_primal": 5.551115123125783e-17,
+     "routes": 45,
+     "links": 35
+    }
+   ],
+   "exact_value": 0.1990644257938186,
+   "value_used_in_stored_file": [
+    0.198952724981
+   ],
+   "stored_as_share_of_exact": 0.9994388710470332,
+   "best_single_route_value": 0.37344300671064157,
+   "cells": 50,
+   "cells_changing_as_whole_percent": 0,
+   "cells_changing_in_third_decimal": 7
+  },
+  {
+   "condition": "ws_20n_seed42/5-8/t2_0.1_memo10_swap0.98",
+   "result_file": "tournament_ws.csv",
+   "result_file_sha256": "33e2c306881070db8b2144866bf6debd5aa867ae5f467bec72b466b06ee8e869",
+   "solutions": [
+    {
+     "method": "highs-ds",
+     "status": 0,
+     "success": true,
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "objective": 0.29190297988402736,
+     "worst_case_value_of_the_shares": 0.29190297988402736,
+     "largest_constraint_violation": 0.0,
+     "shares_sum": 1.0,
+     "routes_with_a_share": 2,
+     "dual_bound": 0.29190297988402736,
+     "gap_dual_minus_primal": 0.0,
+     "routes": 29,
+     "links": 23
+    },
+    {
+     "method": "highs-ipm",
+     "status": 0,
+     "success": true,
+     "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+     "objective": 0.29190297988402736,
+     "worst_case_value_of_the_shares": 0.29190297988402736,
+     "largest_constraint_violation": 0.0,
+     "shares_sum": 1.0,
+     "routes_with_a_share": 2,
+     "dual_bound": 0.29190297988402736,
+     "gap_dual_minus_primal": 0.0,
+     "routes": 29,
+     "links": 23
+    }
+   ],
+   "exact_value": 0.29190297988402736,
+   "value_used_in_stored_file": [
+    0.291894214907
+   ],
+   "stored_as_share_of_exact": 0.9999699729785875,
+   "best_single_route_value": 0.5838059597680547,
+   "cells": 50,
+   "cells_changing_as_whole_percent": 0,
+   "cells_changing_in_third_decimal": 0
+  }
+ ],
+ "weighted": {
+  "condition": "er_20n_seed55_deg8/0-12/t2_0.1_memo10_swap0.98",
+  "routes": 140,
+  "routes_with_value": 120,
+  "programs": [
+   {
+    "what": "all routes (ceiling)",
+    "solutions": [
+     {
+      "method": "highs-ds",
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.22153398703173646,
+      "worst_case_value_of_the_shares": 0.22153398703173646,
+      "largest_constraint_violation": 0.0,
+      "shares_sum": 1.0,
+      "routes_with_a_share": 5,
+      "dual_bound": 0.22153398703173655,
+      "gap_dual_minus_primal": 8.326672684688674e-17,
+      "routes": 120,
+      "links": 74
+     },
+     {
+      "method": "highs-ipm",
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.22153398703173646,
+      "worst_case_value_of_the_shares": 0.22153398703173643,
+      "largest_constraint_violation": 1.3877787807814457e-17,
+      "shares_sum": 0.9999999999999999,
+      "routes_with_a_share": 5,
+      "dual_bound": 0.22153398703173663,
+      "gap_dual_minus_primal": 1.6653345369377348e-16,
+      "routes": 120,
+      "links": 74
+     }
+    ]
+   },
+   {
+    "what": "exact best set of 3 routes",
+    "set": "0-14-4-12+0-13-19-12+0-8-15-12",
+    "pairwise_link_disjoint": true,
+    "closed_form_value": 0.21081460056245888,
+    "routes_that_could_matter": 5,
+    "programs_solved_in_search": 6,
+    "solutions": [
+     {
+      "method": "highs-ds",
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.21081460056245888,
+      "worst_case_value_of_the_shares": 0.21081460056245888,
+      "largest_constraint_violation": 0.0,
+      "shares_sum": 0.9999999999999999,
+      "routes_with_a_share": 3,
+      "dual_bound": 0.2108146005624589,
+      "gap_dual_minus_primal": 2.7755575615628914e-17,
+      "routes": 3,
+      "links": 9
+     },
+     {
+      "method": "highs-ipm",
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.21081460056245888,
+      "worst_case_value_of_the_shares": 0.21081460056245888,
+      "largest_constraint_violation": 0.0,
+      "shares_sum": 0.9999999999999999,
+      "routes_with_a_share": 3,
+      "dual_bound": 0.2108146005624589,
+      "gap_dual_minus_primal": 2.7755575615628914e-17,
+      "routes": 3,
+      "links": 9
+     }
+    ]
+   },
+   {
+    "what": "exact best set of 4 routes",
+    "set": "0-14-4-12+0-13-19-12+0-8-15-12+0-3-6-12",
+    "pairwise_link_disjoint": true,
+    "closed_form_value": 0.21784175391454083,
+    "routes_that_could_matter": 120,
+    "programs_solved_in_search": 258,
+    "solutions": [
+     {
+      "method": "highs-ds",
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.21784175391454091,
+      "worst_case_value_of_the_shares": 0.21784175391454086,
+      "largest_constraint_violation": 2.7755575615628914e-17,
+      "shares_sum": 1.0,
+      "routes_with_a_share": 4,
+      "dual_bound": 0.2178417539145409,
+      "gap_dual_minus_primal": -2.7755575615628914e-17,
+      "routes": 4,
+      "links": 12
+     },
+     {
+      "method": "highs-ipm",
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.21784175391454091,
+      "worst_case_value_of_the_shares": 0.21784175391454086,
+      "largest_constraint_violation": 2.7755575615628914e-17,
+      "shares_sum": 1.0,
+      "routes_with_a_share": 4,
+      "dual_bound": 0.2178417539145409,
+      "gap_dual_minus_primal": -2.7755575615628914e-17,
+      "routes": 4,
+      "links": 12
+     }
+    ]
+   }
+  ]
+ }
+}

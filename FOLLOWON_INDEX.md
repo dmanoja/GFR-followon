@@ -23,6 +23,8 @@ may be cited until the author has read the passage in the paper.
 
 **Added 30 December 2026 (two checks made for the thesis record; results in chair report sections 166.7 and 168.3):** `sim_check/calib_check.py`, `sim_check/jobs_calib.txt`, `sim_check/out_calib/`: the link calibration re-built, 21 episodes (26 December). `sim_check/state_fidelity_check.py`, `sim_check/out_statefid/`: the states of new link pairs read directly in two stored thesis episodes, as run and corrected (30 December). Predictions and outcomes are in `FollowOn_Run_Log.md`.
 
+**Added 30 December 2026 (solver evidence for the thesis record; chair report section 169.3):** `sim_check/lp_reference_check.py`, `sim_check/out_lp/`: the two Experiment 3 reference values and the three weighted-share values, each solved by two methods and proved by a matching dual bound. Stored tables only.
+
 **State on 26 December 2026:** code review done; read `notes/Code_Review_2026-12-26.md` before the note of 24 December, which it corrects.
 
 **State on 24 December 2026, after the sequence of six steps:** no gate passed, no learner built; read `notes/Sequence_0_to_5_Results_2026-12-24.md` first. The table below is the state of 22 December and is kept as it was.

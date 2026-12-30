@@ -1,0 +1,17 @@
+er_20n_seed42/9-11/t2_0.1_memo10_swap0.98
+  highs-ds  status 0 success True  value 0.199064426  dual bound 0.199064426  gap 0.0e+00  violation 0.0e+00  routes 45 links 35
+  highs-ipm status 0 success True  value 0.199064426  dual bound 0.199064426  gap 5.6e-17  violation 1.4e-17  routes 45 links 35
+  stored [0.198952724981]  share of exact 0.99944  cells 50  whole-percent changes 0  third-decimal changes 7
+ws_20n_seed42/5-8/t2_0.1_memo10_swap0.98
+  highs-ds  status 0 success True  value 0.291902980  dual bound 0.291902980  gap 0.0e+00  violation 0.0e+00  routes 29 links 23
+  highs-ipm status 0 success True  value 0.291902980  dual bound 0.291902980  gap 0.0e+00  violation 0.0e+00  routes 29 links 23
+  stored [0.291894214907]  share of exact 0.99997  cells 50  whole-percent changes 0  third-decimal changes 0
+all routes (ceiling)  
+  highs-ds  status 0 success True  value 0.221533987  dual bound 0.221533987  gap 8.3e-17  violation 0.0e+00
+  highs-ipm status 0 success True  value 0.221533987  dual bound 0.221533987  gap 1.7e-16  violation 1.4e-17
+exact best set of 3 routes 0-14-4-12+0-13-19-12+0-8-15-12 disjoint
+  highs-ds  status 0 success True  value 0.210814601  dual bound 0.210814601  gap 2.8e-17  violation 0.0e+00
+  highs-ipm status 0 success True  value 0.210814601  dual bound 0.210814601  gap 2.8e-17  violation 0.0e+00
+exact best set of 4 routes 0-14-4-12+0-13-19-12+0-8-15-12+0-3-6-12 disjoint
+  highs-ds  status 0 success True  value 0.217841754  dual bound 0.217841754  gap -2.8e-17  violation 2.8e-17
+  highs-ipm status 0 success True  value 0.217841754  dual bound 0.217841754  gap -2.8e-17  violation 2.8e-17
