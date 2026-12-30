@@ -1,0 +1,19 @@
+{
+ "tag": "a3_m50_one_orig",
+ "atten": 3.0,
+ "memo": 50,
+ "both": false,
+ "reseed": null,
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "app_counter_A": 50,
+ "entangled_B_end": 50,
+ "entangled_A_end": 0,
+ "calibration_style_rate": 1.0,
+ "attempts_primary": 70672,
+ "succeed_primary": 50,
+ "fail_primary": 70622,
+ "succeed_all": 100,
+ "fail_all": 141244,
+ "per_attempt_success": 0.0007074937740547883,
+ "cpu_s": 1159.66
+}

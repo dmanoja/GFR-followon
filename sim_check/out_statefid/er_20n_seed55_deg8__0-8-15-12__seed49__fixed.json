@@ -1,0 +1,48 @@
+{
+ "stored_file": "data/grid/er_20n_seed55_deg8/0-12/t2_0.1_memo10_swap0.98/0-8-15-12__seed49.json",
+ "variant": "fixed",
+ "sequence_version": "1.0.0",
+ "sequence_file": "/Users/manu/Desktop/GGU-DBA-Gen AI/Immersion/Topic Proposal/GFR_Implementation/.venv/lib/python3.12/site-packages/sequence/__init__.py",
+ "runner_source": "a4df19e38b32646e153d5121aea7382be67893762b00220c73601333961b0c52",
+ "stored": {
+  "accepted": 2,
+  "kgr": 2.0,
+  "fidelity": 0.9318751596,
+  "latency": 0.65496056251,
+  "cpu_s": 1975.083327
+ },
+ "rerun": {
+  "accepted": 2,
+  "kgr": 2.0,
+  "fidelity": 0.9318751596,
+  "latency": 0.65496056251,
+  "cpu_s": 1051.535197
+ },
+ "rerun_equals_stored": {
+  "accepted": true,
+  "kgr": true,
+  "fidelity": true,
+  "latency": true
+ },
+ "formalism": {
+  "ket_vector": 6620
+ },
+ "link_pair_states_built": 6620,
+ "fidelity_argument_given": {
+  "0.99": 6620
+ },
+ "pairs_given_the_intended_bell_state": 6559,
+ "share_intended": 0.990785498489426,
+ "detail": [
+  {
+   "fidelity_argument": 0.99,
+   "overlap_with_intended": 0.0,
+   "times": 61
+  },
+  {
+   "fidelity_argument": 0.99,
+   "overlap_with_intended": 1.0,
+   "times": 6559
+  }
+ ]
+}

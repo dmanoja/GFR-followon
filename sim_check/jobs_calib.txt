@@ -1,0 +1,20 @@
+--atten 5.0 --memo 50
+--atten 5.3 --memo 50
+--atten 6.0 --memo 50
+--atten 5.0 --memo 50 --reseed 1
+--atten 5.0 --memo 50 --reseed 2
+--atten 5.0 --memo 50 --reseed 3
+--atten 5.0 --memo 50 --reseed 4
+--atten 5.0 --memo 50 --reseed 5
+--atten 5.3 --memo 50 --reseed 1
+--atten 5.3 --memo 50 --reseed 2
+--atten 5.3 --memo 50 --reseed 3
+--atten 5.3 --memo 50 --reseed 4
+--atten 5.3 --memo 50 --reseed 5
+--atten 6.0 --memo 50 --reseed 1
+--atten 6.0 --memo 50 --reseed 2
+--atten 6.0 --memo 50 --reseed 3
+--atten 6.0 --memo 50 --reseed 4
+--atten 6.0 --memo 50 --reseed 5
+--atten 5.3 --memo 50 --both
+--atten 3.0 --memo 50 --both

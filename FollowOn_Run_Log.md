@@ -1274,3 +1274,118 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
 2026-12-26 13:03 IST NEW CHECKSUM LIST protocol/MANIFEST_sha256_2026-12-26.txt written (every tracked file except itself and this log's later lines; the log is hashed as it stood just before this entry). The list of 24 Dec is kept unchanged. Plain-language note: notes/Code_Review_2026-12-26.md. Thesis side: chair report section 164, thesis run log entry of 26 Dec.
 
 2026-12-26 13:20 IST GITHUB. On the author's word, this folder was pushed as a new private repository, dmanoja/GFR-followon (branch main, 16 commits, latest 0974f4b at the time of the push). Checked before the push: no PDF, no licensed export, no credential and no e-mail address among the tracked files; two open-source wheels and the raw OpenAlex / arXiv responses are tracked. env_sequence_1_3_1/site/ is ignored. The thesis repository dmanoja/GFR was brought level the same day (commit ae3d228: the k=4 support check of 20 December and the second reading order of 28 November). No run, no result changed.
+
+2026-12-26 13:34 IST OUTSIDE REVIEW OF THE THESIS REPOSITORY (pasted by the author, no words of their own; a source-level review of dmanoja/GFR at ae3d228, nothing executed by that reviewer). Nine findings. I am checking each against the code and the stored data. One needs a run: finding 2 says the thesis's two-node link calibration (src/link_calibration.py) counts memories left ENTANGLED at Node_B, which the reviewer suspects is a leftover count and not the accepted count.
+  WHAT I READ FIRST (no run): the calibration has an application at Node_A only. In 1.0.0 app/request_app.py lines 132-141 the application resets a memory to RAW only on the node where it is installed; node.py line 476 hands memories to an application only if the node has one. So Node_B never frees a memory in that episode, and with coherence_time -1 nothing expires. src/capture_findings.py lines 69-73: the five recorded points used memo_size 50, a window from 1.0 to 2.0 s, one seed (41, 28 and 5 of 50 at attenuation 5.0, 5.3, 6.0).
+  PREDICTIONS, written before any run of sim_check/calib_check.py (thesis venv, sequence 1.0.0, my own script, two nodes):
+   C1. With the application at Node_A only, the application's counter at Node_A equals the number of memories ENTANGLED at Node_B at the end, in every episode (difference 0).
+   C2. With the calibration's own seeding, attenuation 5.0 / 5.3 / 6.0 and memo 50 give 41 / 28 / 5 of 50 again (same code path, same seeds); if not exactly, within 5 of 50.
+   C3. The success probability of ONE generation attempt at attenuation 5.3 is below 0.01. My arithmetic: optical_channel.py line 115 gives a transmission of 10^(-5*5.3/10) = 0.0022 per half link, and the recorded 0.82 / 0.56 / 0.10 fit 1 - exp(-c * transmission^2) (0.81 / 0.56 / 0.15), which is the shape of many attempts each with a small chance. So 0.56 is the share of memory pairs formed within one second, not a per-attempt probability.
+   C4. With reseeded replicates (5 seeds) at 5.3 the share varies by more than 0.05 between seeds (28 of 50 has a 95% Wilson interval of about 0.42 to 0.69).
+   C5. With applications at both ends and low attenuation (3.0), the counter at Node_A exceeds memo_size (memories recycle), so that count is not a share of pairs.
+
+2026-12-26 14:07 IST CALIBRATION CHECK, FIRST EPISODE OF 21 (sim_check/out_calib/a3_m50_one_orig.json; attenuation 3.0, 50 memories,
+  application at Node_A only, the calibration's own seeding; 1,160 s CPU, 23 min wall).
+    application counter at Node_A 50; ENTANGLED at Node_B at the end 50; ENTANGLED at Node_A at the end 0.
+    attempts on the initiating side 70,672, of which 50 succeeded: 0.000707 per attempt.
+  Against the predictions written above, as far as one episode goes:
+    C1 HOLDS in this episode (50 = 50).
+    C2, C4: not yet (those episodes are running).
+    C3 (per-attempt success at 5.3 below 0.01): not yet measured at 5.3, but at 3.0, where the link is far better,
+       it is already 0.0007. So "1.00" in the calibration table is a share of memory pairs filled in the window
+       and nothing like a per-attempt probability.
+    C5 (apps at both ends, counter above the memory size): not yet.
+  Observation the predictions did not cover: with the application at one end only and no memory expiry, a
+    two-node link cannot deliver more than memo_size pairs in a window, because nothing frees the memories at
+    Node_B. The 50 successes equal the 50 memories. So the calibration's rate is capped at 1.00 by construction.
+  ESTIMATE for the rest, with its basis: the 20 remaining episodes do not fill their memories, so they attempt for
+    the whole one-second window. A stored thesis episode on a three-hop route with 10 memories took 2,709 s CPU
+    (data/grid/er_20n_seed42/9-11/t2_0.01_memo10/9-0-1-11__seed42.json); scaled by memories times links (50
+    against 30) that is about 75 min CPU each. Twelve run at a time, so roughly 2.5 hours of wall time in all.
+    This is an estimate from one stored episode, not a measurement.
+  The thesis-side work of the same day (four code corrections, the REINFORCE re-run) is in the thesis run log and
+  chair report section 165; it is not follow-on work and is not repeated here.
+
+2026-12-26 14:33 IST CALIBRATION CHECK, 4 OF 21 EPISODES (sim_check/out_calib/; application at Node_A only; 50 memories).
+    tag                 app count A   ENTANGLED at B   share    attempts    per attempt   CPU s
+    a3_m50_one_orig          50             50          1.00       70,672    7.1e-4        1,160
+    a5_m50_one_orig          41             41          0.82    7,720,926    5.3e-6        2,601
+    a5_m50_one_rs1           38             38          0.76    8,016,905    4.7e-6        2,638
+    a5_m50_one_rs5           40             40          0.80    8,060,911    5.0e-6        2,665
+  C1 holds in 4 of 4 so far. C2 holds at 5.0 (41 of 50, the recorded value, exactly). C3 is not yet measured at
+  5.3; at 5.0 the per-attempt success is 5e-6, three orders of magnitude below the 0.01 I wrote as the bound.
+  My CPU estimate (about 75 min an episode) was too high: these took 43 to 44 min. The other 17 are running.
+  A second outside review (of thesis commit e860d32) asked that the completed record show, for each episode, both
+  counts, the attenuation, how the nodes were seeded and the window; the result files already hold the first
+  three, and the window is fixed at 1.0 to 2.0 s in calib_check.py.
+
+2026-12-26 15:16 IST CALIBRATION CHECK COMPLETE: 21 of 21 episodes, no error in any log (sim_check/out_calib/; 50 memories; window
+  1.0 to 2.0 s; "orig" = the calibration's own seeding, timeline seed 42 and node seeds from the JSON; "rsN" = every
+  node, BSM node included, reseeded with N*100003 + index as src/surrogate.py does).
+  ONE-ENDED (application at Node_A only): count at A / ENTANGLED at B / share of 50 / attempts / per attempt
+    3.0 orig   50 / 50 / 1.00 /     70,672 / 7.1e-4
+    5.0 orig   41 / 41 / 0.82 /  7,720,926 / 5.3e-6      rs1..5: 38, 33, 33, 33, 40  (0.66 to 0.80)
+    5.3 orig   28 / 28 / 0.56 / 11,152,505 / 2.5e-6      rs1..5: 20, 24, 24, 27, 25  (0.40 to 0.54)
+    6.0 orig    5 /  5 / 0.10 / 13,737,082 / 3.6e-7      rs1..5:  4,  5,  5,  2,  7  (0.04 to 0.14)
+  BOTH ENDS (application at Node_A and Node_B), orig seeding:
+    3.0        count at A 5,528; ENTANGLED at B at the end 0; 13,856,207 attempts; 4.0e-4 per attempt
+    5.3        count at A    32; ENTANGLED at B at the end 0; 14,113,743 attempts; 2.3e-6 per attempt
+  AGAINST THE PREDICTIONS (written 13:34, above):
+    C1 HELD: the application's count at Node_A equals the ENTANGLED memories at Node_B in 19 of 19 one-ended
+       episodes. The calibration's figure is not a leftover count; the outside review's finding 2 does not hold.
+    C2 HELD exactly: 41, 28 and 5 of 50, the three recorded values.
+    C3 HELD by a wide margin: 2.5e-6 per attempt at 5.3 (I wrote "below 0.01").
+    C4 HELD: at 5.3 the five reseeded shares run from 0.40 to 0.54, a spread of 0.14 (I wrote "more than 0.05").
+    C5 HELD: with applications at both ends at 3.0 the count is 5,528, far above the 50 memories.
+  WHAT THE PREDICTIONS DID NOT COVER
+   - All five reseeded replicates fall below the recorded single value at 5.0 (0.82) and at 5.3 (0.56). Pooled:
+     5.0: 177/250 = 0.708 (95% Wilson 0.649 to 0.761); 5.3: 120/250 = 0.480 (0.419 to 0.542); 6.0: 23/250 = 0.092
+     (0.062 to 0.134). The recorded points are each one episode of 50 memories (their own intervals: 0.69 to 0.90,
+     0.42 to 0.69, 0.04 to 0.21), so each is compatible with the pooled value as a single draw, but both sat on
+     the high side. If the pooled values replace the three middle points of the curve in src/topology_gen.py
+     (same piecewise-linear interpolation), the attenuations chosen for nominal targets of 0.3 / 0.5 / 0.7
+     correspond to shares of about 0.26 / 0.43 / 0.60. Five replicates a point and an interpolation: an estimate.
+   - With an application at both ends, memories are freed and reused, so the count is a throughput (5,528 pairs
+     in one second at 3.0), not a share. The one-ended count is capped at the memory size.
+   - Per-attempt success falls with attenuation roughly as the square of the half-link transmission:
+     5.0 -> 5.3 by a factor 1.9 (10^0.3 = 2.0); 5.3 -> 6.0 by 6.4 (10^0.7 = 5.0).
+  COST: 2,167 to 3,435 CPU-seconds an episode at 5.0 to 6.0 (my estimate of about 75 minutes was too high by
+  roughly half); about 1 h 40 min of wall time for the batch.
+  NOT COMMITTED: calib_check.py, jobs_calib.txt, out_calib/ and today's lines of this log are in the working tree
+  only; no commit of this folder was asked for after 0543850.
+
+2026-12-30 11:05 IST STATE-FIDELITY CHECK ON THE THESIS RUNNER: PREDICTIONS, written before any run. Asked for by the author on
+  30 December ("close the open checks"). Script sim_check/state_fidelity_check.py; output sim_check/out_statefid/.
+  Two stored thesis episodes, each run twice through surrogate.run_episode_on with the stored arguments (as the
+  thesis runs it; and with the link-fidelity value also written to the copy used to build states):
+    E1 data/grid/er_20n_seed55_deg8/0-12/t2_0.1_memo10_swap0.98/0-8-15-12__seed49.json (stored: 2 pairs, 0.9318751596)
+    E2 data/grid/ws_20n_seed42/5-8/t2_0.1_memo10/5-6-8__seed63.json (stored: 6 pairs, 0.931095)
+  One episode was named to the author; a second, on the other network behind the main results, is added at my own
+  choice because it costs no extra wall-clock time. Cost basis: stored cpu_s 1,975 s and 1,298 s, so about
+  1.8 CPU-hours for the four runs, about 35 minutes of wall-clock time in parallel.
+  S1. The as-is run reproduces the stored record exactly (pairs, fidelity, latency) in both episodes.
+  S2. As-is, every state is built with the value 0.85; with the correction, 0.99. The share of link pairs given the
+      intended Bell state should be near those values (the count of pairs built is not known in advance, so the
+      share will be noisy).
+  S3. The corrected run gives the same pairs, fidelity and latency as the as-is run, in both episodes. Mechanism:
+      no purification on these routes (0.9319 and 0.9311 against a request of 0.85); the state-building call draws
+      one random number whatever the value (numpy Generator.choice with p, as I understand it: one uniform draw;
+      not re-verified in numpy's source), and a swap draws one number for its measurement whatever the state.
+      If S3 fails, the state does enter the main results and section 164's "no reason to think" is wrong.
+
+2026-12-30 11:24 IST STATE-FIDELITY CHECK ON THE THESIS RUNNER: RESULT (sim_check/out_statefid/, four files; no errors).
+  E1 dense network, route 0-8-15-12, seed 49: as-is 2 pairs, fidelity 0.9318751596, first delivery 0.65496056251 s;
+     corrected: the same three values. 6,620 link-pair states built in each run; value given 0.85 in all 6,620 as-is
+     (5,653 got the intended Bell state, 0.854) and 0.99 in all 6,620 corrected (6,559, 0.991).
+  E2 small world, route 5-6-8, seed 63: as-is 6 pairs, 0.931095, 0.36780393751 s; corrected: the same. 5,572 states
+     built; 0.85 as-is (4,739 intended, 0.851); 0.99 corrected (5,514, 0.990). Formalism: ket vector in all four.
+  S1 HELD: both as-is runs equal the stored record in pairs, fidelity and latency, digit for digit.
+  S2 HELD: 0.85 as-is, 0.99 corrected, shares 0.854/0.851 and 0.991/0.990.
+  S3 HELD: corrected equals as-is in both episodes.
+  My cost estimate was too high: 1,051 and 787 CPU-s an episode against the stored 1,975 and 1,298 (the stored runs
+  shared the machine with many others). Limits: two episodes, two routes (three hops and two hops), one seed each;
+  no purification on either; the storage-decay runner (bds_screen) not examined.
+
+2026-12-30 11:27 IST COMMIT AND PUSH on the author's word ("yes, commit and push to the follow-on repository"): calibration check
+  (26 Dec) and state-fidelity check (30 Dec), with their outputs, the index and this log, to the private repository
+  dmanoja/GFR-followon.
