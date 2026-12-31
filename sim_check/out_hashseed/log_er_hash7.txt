@@ -1,0 +1,15 @@
+arena: 67 routes, 67 eligible, 776 stored episodes
+calm oracle   0.3734  (single route 9-0-1-11)
+robust oracle 0.1991  (spread over 3 routes)
+  seed 0 done
+  seed 1 done
+  seed 2 done
+  seed 3 done
+  seed 4 done
+  seed 5 done
+  seed 6 done
+  seed 7 done
+  seed 8 done
+  seed 9 done
+[written] ../followon/sim_check/out_hashseed/tournament_er_hash7.csv  (500 rows)
+oracle_calm=0.373443 oracle_robust=0.199064

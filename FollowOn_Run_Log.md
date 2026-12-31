@@ -1481,3 +1481,9 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
 2026-12-30 15:05 IST COMMIT AND PUSH on the author's word ("yes, add both to the chair note, commit and push"): the Experiment 3
   hash-seed comparison script, its six re-run files, logs and compare.txt, the index and this log, to the private
   repository dmanoja/GFR-followon.
+
+2026-12-30 15:47 IST sim_check/out_hashseed extended: tournament_{er,ws}_hash{3..9}.csv and logs (thesis src/tournament.py, unchanged, stored
+  episodes, PYTHONHASHSEED 3..9). Pooled with 0..2 = 100 runs per cell. 0 of 2,000 sampler runs above the shortest-path rule
+  on either network. Details and the prediction U1-U3 (all held): thesis run log, same date; chair report section 172.
+  NOT committed. Correction: "CPU-s" in the 30 Dec entry on the 40 sampler trainings is elapsed wall time.
+  Note: this repository is PUBLIC as of today's check (gh repo view); earlier entries here call it private.
