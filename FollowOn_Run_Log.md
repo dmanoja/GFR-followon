@@ -1487,3 +1487,10 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
   on either network. Details and the prediction U1-U3 (all held): thesis run log, same date; chair report section 172.
   NOT committed. Correction: "CPU-s" in the 30 Dec entry on the 40 sampler trainings is elapsed wall time.
   Note: this repository is PUBLIC as of today's check (gh repo view); earlier entries here call it private.
+
+2027-01-01 17:38 IST THESIS SUPPLEMENT FROZEN on the author's word ("add a checksum list for the 30 and 31 December outputs to the
+  follow-on repository, commit it and tag it"). protocol/MANIFEST_sha256_2027-01-01.txt lists the SHA-256 of every tracked
+  file except itself; protocol/THESIS_SUPPLEMENT_MAP_2027-01-01.md maps the five output sets (out_calib, out_statefid,
+  out_lp, out_sampler_final, out_hashseed) to Table 4, Table 5 and Table 7 of the working draft of 1 January 2027.
+  Tag: thesis-supplement-2027-01-01. No run, no output changed. NOT pushed: the author asked for commit and tag only.
+  The repository was PUBLIC at the check of 1 January 2027.
