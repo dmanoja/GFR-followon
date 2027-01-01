@@ -1494,3 +1494,14 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
   out_lp, out_sampler_final, out_hashseed) to Table 4, Table 5 and Table 7 of the working draft of 1 January 2027.
   Tag: thesis-supplement-2027-01-01. No run, no output changed. NOT pushed: the author asked for commit and tag only.
   The repository was PUBLIC at the check of 1 January 2027.
+
+2027-01-01 21:33 IST THESIS SUPPLEMENT, DQN COMPARISON: PROTOCOL FROZEN AND COMMITTED BEFORE ANY CODE.
+  Owed from earlier today: commit 312c497 and tag thesis-supplement-2027-01-01 were PUSHED on 1 January 2027 on the author's word.
+  protocol/Thesis_Supplement_DQN_Comparison_PreSpecification_2027-01-01.md, frozen 2027-01-01 21:27 IST on the author's word
+  ("yes, accept the reward and the settings search, freeze the protocol").
+  SHA-256 539442a5d982e60d4c41b25d5714780dc95f30643dcc3949ed61879c1150e1de
+  The two drafts are committed beside it. At this commit no DQN code exists, nothing has been trained, and no method has been
+  scored on held-out episodes. The author lifted the no-further-training ruling for this supplement only ("lift the ruling for
+  the DQN supplement"): DQN code, unit tests, the settings search of section 5.2, and the one supplementary run.
+  This log is a tracked file, so the manifest of 1 January (MANIFEST_sha256_2027-01-01.txt) no longer matches it; a new dated
+  manifest follows with the outputs. Thesis run log and chair report sections 179 to 182 hold the reasoning.
