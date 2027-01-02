@@ -1,0 +1,245 @@
+Rows: 2200. Largest difference between a stored held-out score and the score recomputed from its allocation: 1.11e-16
+DQN settings chosen on generated networks: {'lr': 0.001, 'gsteps': 1, 'gamma': 0.99} (setting 2 of 0 to 7)
+Mean score of the eight settings on the 200 generated networks: 0.3642, 0.3594, 0.4368, 0.4284, 0.3819, 0.3744, 0.4042, 0.4170
+
+====================================================================================================
+WS-30: 30 routes, training seeds 42 to 51, held-out seeds 52 to 61
+Highest held-out value of any single route (a ceiling, used in no choice): 0.6487
+Training score at budget 200 (means of ten algorithm seeds):
+   samplers: gfr_a0.1 0.2263, gfr_a1.0 0.2654, gfr_a3.0 0.3635, gfr_a10.0 0.5848   -> gfr_a10.0
+   learned baselines: dqn 0.5553, qlearning 0.5999, epsilon_greedy 0.6487, ucb1 0.6487, thompson 0.6487   -> epsilon_greedy
+
+Held-out value when nothing fails, means of ten algorithm seeds
+method                      10        25        50       100       200
+shortest_path           0.5838    0.5838    0.5838    0.5838    0.5838
+exhaustive_greedy       0.3855    0.5189    0.5189    0.5189    0.5189
+epsilon_greedy          0.5189    0.5189    0.5189    0.5189    0.5189
+ucb1                    0.3855    0.5189    0.5189    0.5189    0.5189
+thompson                0.5189    0.5189    0.5189    0.5189    0.5189
+qlearning               0.1917    0.3124    0.4016    0.5257    0.5257
+gfr_a0.1                0.2224    0.2231    0.2233    0.2237    0.2238
+gfr_a1.0                0.2433    0.2485    0.2544    0.2581    0.2598
+gfr_a3.0                0.3086    0.3202    0.3406    0.3432    0.3476
+gfr_a10.0               0.4885    0.5083    0.5209    0.5185    0.5194
+dqn                     0.1419    0.2323    0.4607    0.5002    0.5423
+
+Held-out value under the worst single link failure (reported separately; never the endpoint)
+method                      10        25        50       100       200
+shortest_path           0.2595    0.2595    0.2595    0.2595    0.2595
+exhaustive_greedy       0.0000    0.0000    0.0000    0.0000    0.0000
+epsilon_greedy          0.0000    0.0000    0.0000    0.0000    0.0000
+ucb1                    0.0000    0.0000    0.0000    0.0000    0.0000
+thompson                0.0000    0.0000    0.0000    0.0000    0.0000
+qlearning               0.0000    0.0000    0.0000    0.0000    0.0000
+gfr_a0.1                0.1368    0.1369    0.1372    0.1372    0.1373
+gfr_a1.0                0.1421    0.1435    0.1486    0.1526    0.1540
+gfr_a3.0                0.1557    0.1587    0.1759    0.1808    0.1834
+gfr_a10.0               0.1315    0.1229    0.1478    0.1481    0.1491
+dqn                     0.0000    0.0000    0.0000    0.0000    0.0000
+
+Gain of the sampler (gfr_a10.0) over the DQN
+   budget  10: sampler 0.4885, comparator 0.1419, gain +244.2%; shortest-path 0.5838, exhaustive greedy 0.3855
+               95% interval, both sources +72.0% to +1307.8%, p = 0.0000; algorithm seeds only +73.9% to +1184.9%; d over algorithm seeds = 1.70; resamples with an undefined or infinite gain: 0 and 1
+   budget  25: sampler 0.5083, comparator 0.2323, gain +118.8%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources +48.8% to +302.1%, p = 0.0002; algorithm seeds only +52.3% to +281.1%; d over algorithm seeds = 1.56
+   budget  50: sampler 0.5209, comparator 0.4607, gain +13.1%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -17.9% to +59.6%, p = 0.4296; algorithm seeds only -7.8% to +45.3%; d over algorithm seeds = 0.34
+   budget 100: sampler 0.5185, comparator 0.5002, gain +3.6%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -17.0% to +33.0%, p = 0.7928; algorithm seeds only -10.0% to +24.0%; d over algorithm seeds = 0.14
+   budget 200: sampler 0.5194, comparator 0.5423, gain -4.2%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -19.0% to +14.8%, p = 0.5300; algorithm seeds only -14.8% to +13.1%; d over algorithm seeds = -0.18
+
+Gain of the sampler (gfr_a10.0) over the best learned baseline by training score (epsilon_greedy)
+   budget  10: sampler 0.4885, comparator 0.5189, gain -5.9%; shortest-path 0.5838, exhaustive greedy 0.3855
+               95% interval, both sources -16.5% to +13.9%, p = 0.4088; algorithm seeds only -11.8% to -0.8%; d over algorithm seeds = -0.62
+   budget  25: sampler 0.5083, comparator 0.5189, gain -2.0%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -7.2% to +11.9%, p = 0.6126; algorithm seeds only -3.5% to -0.7%; d over algorithm seeds = -0.85
+   budget  50: sampler 0.5209, comparator 0.5189, gain +0.4%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -6.1% to +18.5%, p = 0.8770; algorithm seeds only +0.0% to +0.8%; d over algorithm seeds = 0.62
+   budget 100: sampler 0.5185, comparator 0.5189, gain -0.1%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -6.6% to +18.3%, p = 0.9114; algorithm seeds only -0.4% to +0.2%; d over algorithm seeds = -0.20
+   budget 200: sampler 0.5194, comparator 0.5189, gain +0.1%; shortest-path 0.5838, exhaustive greedy 0.5189
+               95% interval, both sources -6.5% to +18.4%, p = 0.9618; algorithm seeds only +0.0% to +0.1%; d over algorithm seeds = 1.01
+
+====================================================================================================
+ER-20: 20 routes, training seeds 42 to 51, held-out seeds 52 to 61
+Highest held-out value of any single route (a ceiling, used in no choice): 0.3734
+Training score at budget 200 (means of ten algorithm seeds):
+   samplers: gfr_a0.1 0.1985, gfr_a1.0 0.2072, gfr_a3.0 0.2264, gfr_a10.0 0.2836   -> gfr_a10.0
+   learned baselines: dqn 0.3285, qlearning 0.3361, epsilon_greedy 0.3734, ucb1 0.3734, thompson 0.3734   -> epsilon_greedy
+
+Held-out value when nothing fails, means of ten algorithm seeds
+method                      10        25        50       100       200
+shortest_path           0.2801    0.2801    0.2801    0.2801    0.2801
+exhaustive_greedy       0.3734    0.2988    0.3361    0.3734    0.3734
+epsilon_greedy          0.3734    0.3408    0.3688    0.3734    0.3734
+ucb1                    0.3734    0.2895    0.3734    0.3734    0.3734
+thompson                0.3268    0.3128    0.3734    0.3734    0.3734
+qlearning               0.3734    0.3237    0.3501    0.3501    0.3314
+gfr_a0.1                0.2088    0.2088    0.2090    0.2090    0.2090
+gfr_a1.0                0.2149    0.2134    0.2164    0.2160    0.2169
+gfr_a3.0                0.2252    0.2241    0.2313    0.2310    0.2339
+gfr_a10.0               0.2676    0.2679    0.2698    0.2805    0.2824
+dqn                     0.2423    0.2243    0.2476    0.2848    0.3330
+
+Held-out value under the worst single link failure (reported separately; never the endpoint)
+method                      10        25        50       100       200
+shortest_path           0.1815    0.1815    0.1815    0.1815    0.1815
+exhaustive_greedy       0.0000    0.0000    0.0000    0.0000    0.0000
+epsilon_greedy          0.0000    0.0000    0.0000    0.0000    0.0000
+ucb1                    0.0000    0.0000    0.0000    0.0000    0.0000
+thompson                0.0000    0.0000    0.0000    0.0000    0.0000
+qlearning               0.0000    0.0000    0.0000    0.0000    0.0000
+gfr_a0.1                0.1331    0.1330    0.1329    0.1332    0.1332
+gfr_a1.0                0.1388    0.1361    0.1383    0.1390    0.1396
+gfr_a3.0                0.1392    0.1387    0.1427    0.1442    0.1477
+gfr_a10.0               0.1265    0.1111    0.1265    0.1229    0.1305
+dqn                     0.0000    0.0000    0.0000    0.0000    0.0000
+
+Gain of the sampler (gfr_a10.0) over the DQN
+   budget  10: sampler 0.2676, comparator 0.2423, gain +10.4%; shortest-path 0.2801, exhaustive greedy 0.3734
+               95% interval, both sources -20.3% to +79.7%, p = 0.6000; algorithm seeds only -17.4% to +69.5%; d over algorithm seeds = 0.18
+   budget  25: sampler 0.2679, comparator 0.2243, gain +19.5%; shortest-path 0.2801, exhaustive greedy 0.2988
+               95% interval, both sources -13.9% to +83.9%, p = 0.2792; algorithm seeds only -5.8% to +59.9%; d over algorithm seeds = 0.44
+   budget  50: sampler 0.2698, comparator 0.2476, gain +9.0%; shortest-path 0.2801, exhaustive greedy 0.3361
+               95% interval, both sources -16.1% to +66.2%, p = 0.6046; algorithm seeds only -11.6% to +46.1%; d over algorithm seeds = 0.21
+   budget 100: sampler 0.2805, comparator 0.2848, gain -1.5%; shortest-path 0.2801, exhaustive greedy 0.3734
+               95% interval, both sources -22.0% to +40.4%, p = 0.8778; algorithm seeds only -18.9% to +28.1%; d over algorithm seeds = -0.04
+   budget 200: sampler 0.2824, comparator 0.3330, gain -15.2%; shortest-path 0.2801, exhaustive greedy 0.3734
+               95% interval, both sources -31.9% to +18.9%, p = 0.2728; algorithm seeds only -24.4% to +4.2%; d over algorithm seeds = -0.52
+
+Gain of the sampler (gfr_a10.0) over the best learned baseline by training score (epsilon_greedy)
+   budget  10: sampler 0.2676, comparator 0.3734, gain -28.3%; shortest-path 0.2801, exhaustive greedy 0.3734
+               95% interval, both sources -41.8% to -1.6%, p = 0.0402; algorithm seeds only -32.3% to -24.7%; d over algorithm seeds = -4.39
+   budget  25: sampler 0.2679, comparator 0.3408, gain -21.4%; shortest-path 0.2801, exhaustive greedy 0.2988
+               95% interval, both sources -32.7% to -4.4%, p = 0.0266; algorithm seeds only -27.1% to -12.1%; d over algorithm seeds = -1.32
+   budget  50: sampler 0.2698, comparator 0.3688, gain -26.8%; shortest-path 0.2801, exhaustive greedy 0.3361
+               95% interval, both sources -38.3% to -7.6%, p = 0.0112; algorithm seeds only -29.9% to -23.5%; d over algorithm seeds = -4.51
+   budget 100: sampler 0.2805, comparator 0.3734, gain -24.9%; shortest-path 0.2801, exhaustive greedy 0.3734
+               95% interval, both sources -36.0% to -2.1%, p = 0.0392; algorithm seeds only -25.9% to -24.0%; d over algorithm seeds = -15.06
+   budget 200: sampler 0.2824, comparator 0.3734, gain -24.4%; shortest-path 0.2801, exhaustive greedy 0.3734
+               95% interval, both sources -35.7% to -0.4%, p = 0.0480; algorithm seeds only -24.4% to -24.4%; d over algorithm seeds = -inf
+
+====================================================================================================
+ER-67: 67 routes, training seeds 42 to 45, held-out seeds 46 to 49
+Highest held-out value of any single route (a ceiling, used in no choice): 0.4668
+Training score at budget 200 (means of ten algorithm seeds):
+   samplers: gfr_a0.1 0.0994, gfr_a1.0 0.1122, gfr_a3.0 0.1469, gfr_a10.0 0.2998   -> gfr_a10.0
+   learned baselines: dqn 0.2633, qlearning 0.4668, epsilon_greedy 0.4668, ucb1 0.4668, thompson 0.4668   -> qlearning
+
+Held-out value when nothing fails, means of ten algorithm seeds
+method                      10        25        50       100       200
+shortest_path           0.2440    0.2440    0.2440    0.2440    0.2440
+exhaustive_greedy       0.4668    0.4435    0.3968    0.3734    0.2567
+epsilon_greedy          0.2801    0.2334    0.2334    0.2334    0.2334
+ucb1                    0.4668    0.4435    0.3968    0.2334    0.2334
+thompson                0.3151    0.2334    0.2334    0.2334    0.2334
+qlearning               0.3658    0.4668    0.3968    0.2334    0.2334
+gfr_a0.1                0.1101    0.1102    0.1101    0.1102    0.1103
+gfr_a1.0                0.1160    0.1150    0.1160    0.1174    0.1183
+gfr_a3.0                0.1287    0.1288    0.1322    0.1336    0.1388
+gfr_a10.0               0.1787    0.1827    0.1851    0.2072    0.2130
+dqn                     0.1527    0.1258    0.2648    0.2032    0.2425
+
+Held-out value under the worst single link failure (reported separately; never the endpoint)
+method                      10        25        50       100       200
+shortest_path           0.1485    0.1485    0.1485    0.1485    0.1485
+exhaustive_greedy       0.0000    0.0000    0.0000    0.0000    0.0000
+epsilon_greedy          0.0000    0.0000    0.0000    0.0000    0.0000
+ucb1                    0.0000    0.0000    0.0000    0.0000    0.0000
+thompson                0.0000    0.0000    0.0000    0.0000    0.0000
+qlearning               0.0000    0.0000    0.0000    0.0000    0.0000
+gfr_a0.1                0.0697    0.0697    0.0698    0.0698    0.0699
+gfr_a1.0                0.0734    0.0734    0.0736    0.0738    0.0748
+gfr_a3.0                0.0791    0.0780    0.0797    0.0799    0.0815
+gfr_a10.0               0.0897    0.0802    0.0772    0.0817    0.0835
+dqn                     0.0000    0.0000    0.0000    0.0000    0.0000
+
+Gain of the sampler (gfr_a10.0) over the DQN
+   budget  10: sampler 0.1787, comparator 0.1527, gain +17.1%; shortest-path 0.2440, exhaustive greedy 0.4668; leaving out one held-out seed: +37.4%, +26.0%, -12.7%, +25.8%
+   budget  25: sampler 0.1827, comparator 0.1258, gain +45.3%; shortest-path 0.2440, exhaustive greedy 0.4435; leaving out one held-out seed: +70.9%, +37.4%, +51.1%, +32.3%
+   budget  50: sampler 0.1851, comparator 0.2648, gain -30.1%; shortest-path 0.2440, exhaustive greedy 0.3968; leaving out one held-out seed: -33.3%, -30.1%, -31.1%, -26.8%
+   budget 100: sampler 0.2072, comparator 0.2032, gain +2.0%; shortest-path 0.2440, exhaustive greedy 0.3734; leaving out one held-out seed: +9.3%, -1.9%, +8.4%, -3.4%
+   budget 200: sampler 0.2130, comparator 0.2425, gain -12.2%; shortest-path 0.2440, exhaustive greedy 0.2567; leaving out one held-out seed: -22.4%, +3.4%, -21.3%, -8.3%
+
+Gain of the sampler (gfr_a10.0) over the best learned baseline by training score (qlearning)
+   budget  10: sampler 0.1787, comparator 0.3658, gain -51.1%; shortest-path 0.2440, exhaustive greedy 0.4668; leaving out one held-out seed: -51.4%, -51.3%, -56.0%, -46.2%
+   budget  25: sampler 0.1827, comparator 0.4668, gain -60.9%; shortest-path 0.2440, exhaustive greedy 0.4435; leaving out one held-out seed: -63.7%, -58.3%, -66.0%, -55.4%
+   budget  50: sampler 0.1851, comparator 0.3968, gain -53.4%; shortest-path 0.2440, exhaustive greedy 0.3968; leaving out one held-out seed: -54.6%, -51.6%, -61.7%, -46.6%
+   budget 100: sampler 0.2072, comparator 0.2334, gain -11.2%; shortest-path 0.2440, exhaustive greedy 0.3734; leaving out one held-out seed: +24.0%, -27.7%, +5.6%, -20.8%
+   budget 200: sampler 0.2130, comparator 0.2334, gain -8.7%; shortest-path 0.2440, exhaustive greedy 0.2567; leaving out one held-out seed: +27.2%, -25.6%, +8.5%, -18.5%
+
+====================================================================================================
+WS-30-swapped: 30 routes, training seeds 52 to 61, held-out seeds 42 to 51
+Highest held-out value of any single route (a ceiling, used in no choice): 0.6487
+Training score at budget 200 (means of ten algorithm seeds):
+   samplers: gfr_a0.1 0.2241, gfr_a1.0 0.2629, gfr_a3.0 0.3608, gfr_a10.0 0.5853   -> gfr_a10.0
+   learned baselines: dqn 0.6357, qlearning 0.6357, epsilon_greedy 0.6487, ucb1 0.6487, thompson 0.6487   -> epsilon_greedy
+
+Held-out value when nothing fails, means of ten algorithm seeds
+method                      10        25        50       100       200
+shortest_path           0.5838    0.5838    0.5838    0.5838    0.5838
+exhaustive_greedy       0.4088    0.4644    0.6098    0.5708    0.5579
+epsilon_greedy          0.6227    0.5189    0.5189    0.5189    0.5189
+ucb1                    0.4088    0.4644    0.5189    0.5189    0.5189
+thompson                0.5319    0.5189    0.5189    0.5189    0.5189
+qlearning               0.0867    0.3461    0.4743    0.4603    0.5319
+gfr_a0.1                0.2244    0.2248    0.2254    0.2259    0.2260
+gfr_a1.0                0.2469    0.2492    0.2550    0.2609    0.2619
+gfr_a3.0                0.3167    0.3211    0.3369    0.3459    0.3501
+gfr_a10.0               0.5125    0.5023    0.5185    0.5215    0.5219
+dqn                     0.1928    0.3269    0.5454    0.4374    0.5319
+
+Held-out value under the worst single link failure (reported separately; never the endpoint)
+method                      10        25        50       100       200
+shortest_path           0.2595    0.2595    0.2595    0.2595    0.2595
+exhaustive_greedy       0.0000    0.0000    0.0000    0.0000    0.0000
+epsilon_greedy          0.0000    0.0000    0.0000    0.0000    0.0000
+ucb1                    0.0000    0.0000    0.0000    0.0000    0.0000
+thompson                0.0000    0.0000    0.0000    0.0000    0.0000
+qlearning               0.0000    0.0000    0.0000    0.0000    0.0000
+gfr_a0.1                0.1291    0.1294    0.1298    0.1298    0.1299
+gfr_a1.0                0.1408    0.1451    0.1467    0.1483    0.1491
+gfr_a3.0                0.1450    0.1581    0.1796    0.1849    0.1868
+gfr_a10.0               0.0631    0.1065    0.1539    0.1535    0.1539
+dqn                     0.0000    0.0000    0.0000    0.0000    0.0000
+
+Gain of the sampler (gfr_a10.0) over the DQN
+   budget  10: sampler 0.5125, comparator 0.1928, gain +165.8%; shortest-path 0.5838, exhaustive greedy 0.4088
+               95% interval, both sources +58.1% to +527.9%, p = 0.0000; algorithm seeds only +61.1% to +486.8%; d over algorithm seeds = 1.54
+   budget  25: sampler 0.5023, comparator 0.3269, gain +53.7%; shortest-path 0.5838, exhaustive greedy 0.4644
+               95% interval, both sources +8.2% to +150.9%, p = 0.0174; algorithm seeds only +15.3% to +134.3%; d over algorithm seeds = 0.93
+   budget  50: sampler 0.5185, comparator 0.5454, gain -4.9%; shortest-path 0.5838, exhaustive greedy 0.6098
+               95% interval, both sources -24.7% to +16.4%, p = 0.5760; algorithm seeds only -16.5% to +12.8%; d over algorithm seeds = -0.20
+   budget 100: sampler 0.5215, comparator 0.4374, gain +19.2%; shortest-path 0.5838, exhaustive greedy 0.5708
+               95% interval, both sources +2.6% to +52.3%, p = 0.0136; algorithm seeds only +5.0% to +42.6%; d over algorithm seeds = 0.74
+   budget 200: sampler 0.5219, comparator 0.5319, gain -1.9%; shortest-path 0.5838, exhaustive greedy 0.5579
+               95% interval, both sources -7.1% to +10.5%, p = 0.6560; algorithm seeds only -6.5% to +0.6%; d over algorithm seeds = -0.24
+
+Gain of the sampler (gfr_a10.0) over the best learned baseline by training score (epsilon_greedy)
+   budget  10: sampler 0.5125, comparator 0.6227, gain -17.7%; shortest-path 0.5838, exhaustive greedy 0.4088
+               95% interval, both sources -34.3% to -7.5%, p = 0.0000; algorithm seeds only -22.0% to -12.8%; d over algorithm seeds = -1.94
+   budget  25: sampler 0.5023, comparator 0.5189, gain -3.2%; shortest-path 0.5838, exhaustive greedy 0.4644
+               95% interval, both sources -7.9% to +8.1%, p = 0.4206; algorithm seeds only -5.4% to -1.1%; d over algorithm seeds = -0.86
+   budget  50: sampler 0.5185, comparator 0.5189, gain -0.1%; shortest-path 0.5838, exhaustive greedy 0.6098
+               95% interval, both sources -6.3% to +17.2%, p = 0.9258; algorithm seeds only -0.9% to +0.7%; d over algorithm seeds = -0.05
+   budget 100: sampler 0.5215, comparator 0.5189, gain +0.5%; shortest-path 0.5838, exhaustive greedy 0.5708
+               95% interval, both sources -5.5% to +17.7%, p = 0.8022; algorithm seeds only +0.3% to +0.7%; d over algorithm seeds = 1.42
+   budget 200: sampler 0.5219, comparator 0.5189, gain +0.6%; shortest-path 0.5838, exhaustive greedy 0.5579
+               95% interval, both sources -5.5% to +17.8%, p = 0.7894; algorithm seeds only +0.5% to +0.6%; d over algorithm seeds = 9.37
+
+====================================================================================================
+PRIMARY ENDPOINT: WS-30, budget 200, held-out value when nothing fails
+  against the DQN: gain -4.2% (95% interval -19.0% to +14.8%), p = 0.5300, d = -0.18
+     gain above 40%: not reached;  p below .05: not reached;  d above 0.5: not reached
+  against the best learned baseline by training score (epsilon_greedy): gain +0.1% (95% interval -6.5% to +18.4%), p = 0.9618, d = 1.01
+     gain above 40%: not reached;  p below .05: not reached;  d above 0.5: reached
+  classical references in the same cell: shortest-path 0.5838, exhaustive greedy 0.5189
+
+PREDICTIONS (recorded in the protocol before any code was written)
+  1. Primary gain over the DQN below 40%: held (-4.2%)
+  2. Budgets 10 to 50 on WS-30, gain above 40% and shortest-path above both: did NOT hold (10: +244.2%, shortest-path 0.5838 vs 0.4885; 25: +118.8%, shortest-path 0.5838 vs 0.5083; 50: +13.1%, shortest-path 0.5838 vs 0.5209)
+  3. DQN at or below the per-route learner at 200 on WS-30: did NOT hold (0.5423 vs 0.5257)
+  4. Best learned baseline by training score is not the DQN (epsilon_greedy) and the sampler's gain over it is negative: did NOT hold (+0.1%)
+  5. Sampler setting chosen by training score is 10: held (gfr_a10.0)
+  6. No learned method above the better classical reference at the primary endpoint: held (highest learned dqn 0.5423; better classical 0.5838)

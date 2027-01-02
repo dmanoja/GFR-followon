@@ -116,3 +116,13 @@ may be cited until the author has read the passage in the paper.
    the 40 to 71% range attributed to Jain et al.).
 
 **Added 26 December 2026 (GitHub):** on the author's word ("push both to github, follow-on as a new private repository") this folder is now the private repository `dmanoja/GFR-followon` on GitHub (branch `main`). This supersedes the two earlier lines above that say the folder is "not in the GitHub repository" and "a local git repository with no remote"; open item 5 in the list above is settled. Not tracked there: `env_sequence_1_3_1/site/` (the unpacked simulator package), caches. The thesis repository `dmanoja/GFR` is separate and was brought level the same day (commit ae3d228).
+
+**Added 1 January 2027 (thesis supplement, DQN comparison):** a route-level comparison of the per-route sampler with one
+conventional DQN on the stored episodes of Experiment 3, made on the author's word after the protocol was frozen and pushed.
+- Protocol (frozen before any code): `protocol/Thesis_Supplement_DQN_Comparison_PreSpecification_2027-01-01.md`; its two drafts beside it.
+- Implementation record (before any run): `protocol/Thesis_Supplement_DQN_Comparison_Addendum_1_2027-01-01.md`.
+- Code and tests: `sim_check/dqn_supplement.py`, `sim_check/test_dqn_supplement.py`, `sim_check/dqn_supplement_analysis.py`.
+- Outputs: `sim_check/out_dqn/` (settings search, runs, means, analysis, summary).
+- Result: `notes/Thesis_Supplement_DQN_Comparison_Result_2027-01-01.md`. Primary endpoint: gain of the sampler over the DQN
+  -4.2% (95% interval -19.0% to +14.8%); the 40% threshold is not reached. H1 and H4 keep their recorded status.
+- Checksums: `protocol/MANIFEST_sha256_2027-01-01_dqn_supplement.txt`.

@@ -1,0 +1,9 @@
+  setting 0 {'lr': 0.001, 'gsteps': 4, 'gamma': 0.99}  mean score 0.3642
+  setting 1 {'lr': 0.001, 'gsteps': 4, 'gamma': 0.9}  mean score 0.3594
+  setting 2 {'lr': 0.001, 'gsteps': 1, 'gamma': 0.99}  mean score 0.4368   <- chosen
+  setting 3 {'lr': 0.001, 'gsteps': 1, 'gamma': 0.9}  mean score 0.4284
+  setting 4 {'lr': 0.0003, 'gsteps': 4, 'gamma': 0.99}  mean score 0.3819
+  setting 5 {'lr': 0.0003, 'gsteps': 4, 'gamma': 0.9}  mean score 0.3744
+  setting 6 {'lr': 0.0003, 'gsteps': 1, 'gamma': 0.99}  mean score 0.4042
+  setting 7 {'lr': 0.0003, 'gsteps': 1, 'gamma': 0.9}  mean score 0.4170
+search wall time 30 s

@@ -1505,3 +1505,29 @@ C. KNOWN AND LEFT AS THEY ARE (recorded, not fixed)
   the DQN supplement"): DQN code, unit tests, the settings search of section 5.2, and the one supplementary run.
   This log is a tracked file, so the manifest of 1 January (MANIFEST_sha256_2027-01-01.txt) no longer matches it; a new dated
   manifest follows with the outputs. Thesis run log and chair report sections 179 to 182 hold the reasoning.
+
+2027-01-01 21:44 IST DQN SUPPLEMENT: CODE, TESTS AND ANALYSIS WRITTEN; NOTHING RUN ON STORED EPISODES YET.
+  30 of 30 tests pass; six planted defects caught; agreement with the original functions on 550 comparisons.
+  Implementation record: protocol/Thesis_Supplement_DQN_Comparison_Addendum_1_2027-01-01.md. SHA-256 before the search and the run:
+  e901563e2f1585442ba6529541bb40e919c622f8129331d41543f05286668e36  sim_check/dqn_supplement.py
+  93ab0f19f0b9d4c3bf1b884b81d9f7156256eac8859665c672a4cb0f8266590c  sim_check/test_dqn_supplement.py
+  be73e1d035bc84931ba4c871106a1cb4ef32830b4ad404743c76d6585d54966f  sim_check/dqn_supplement_analysis.py
+  205e026472ac0e3fcf7fbcdfa45dba9f679e42623a9829a75aa104845ef9a79f  protocol/Thesis_Supplement_DQN_Comparison_Addendum_1_2027-01-01.md
+
+2027-01-01 21:48 IST DQN SUPPLEMENT: SETTINGS SEARCH, THE ONE RUN, ANALYSIS. RESULT RECORDED.
+  Search (21:44, 30 s, six processes): chosen learning rate 0.001, 1 gradient step, discount 0.99 (mean 0.4368;
+  eight means 0.3642, 0.3594, 0.4368, 0.4284, 0.3819, 0.3744, 0.4042, 0.4170). Prediction (four steps best) did NOT hold; discount mattered little (held).
+  Run (21:44:57 to 21:45:04, 6 s): 2,200 rows = 4 partitions x 5 budgets x 10 algorithm seeds x 11 methods. One run; nothing re-run.
+  Code hashes at the run equal those logged above (dqn_supplement.py e901563e..., analysis be73e1d0...).
+  PRIMARY ENDPOINT (WS-30, budget 200, held-out seeds 52 to 61): sampler setting 10 0.5194, DQN 0.5423,
+  gain -4.2%, 95% interval -19.0% to +14.8%, p = 0.53, d = -0.18. None of the three H1 conditions reached.
+  Swapped split: gain -1.9%, -7.1% to +10.5%. Shortest-path rule 0.5838, above every learned method.
+  Against the best learned baseline by training score (epsilon-greedy): gain +0.1%, -6.5% to +18.4%; d 1.01 is arithmetic
+  only (spread over algorithm seeds close to zero).
+  Budgets 10 and 25: gain +244.2% and +118.8% over a DQN that has barely trained; simpler methods above both.
+  ER-20 at 200: -15.2% (-31.9% to +18.9%). ER-67 at 200: -12.2%, no interval claimed.
+  Predictions: 1, 5, 6 held; 2 and 4 did not hold in full; 3 did not hold. H1 and H4 keep their recorded status.
+  Result note: notes/Thesis_Supplement_DQN_Comparison_Result_2027-01-01.md. Chair report section 183.
+2027-01-01 21:48 IST NEW CHECKSUM LIST protocol/MANIFEST_sha256_2027-01-01_dqn_supplement.txt: the files of the DQN supplement, the index, and this log as it stood just before this entry.
+2027-01-01 21:48 IST The checksum list was rewritten after three wording corrections to the result note (a p-value shown as 0.00 now 0.0002; a caution on the interval; one sentence on the worst-failure value). No output file changed. The list holds this log as it stood just before this line.
+2027-01-02 07:56 IST COMMIT AND PUSH of the DQN supplement on the author's word ("yes, commit and push to the follow-on repository"): code, tests, analysis script, outputs, implementation record, result note, checksum list, index and this log. The protocol was already in the repository (ab50cbd), pushed before any code existed.
